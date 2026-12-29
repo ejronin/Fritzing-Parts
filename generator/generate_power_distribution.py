@@ -1,51 +1,22 @@
 import sys
-import json
 import pathlib
+import json
 import hashlib
-import zipfile
 import shutil
+import zipfile
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
 
-ROOT = pathlib.Path(sys.argv[1])
-OUT = ROOT / "parts/system-candidates"
-VALIDATION = ROOT / "validation"
-STAMP = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
-BACKUP = ROOT / "rollback" / ("power-distribution-" + STAMP)
-
-# Reuse the existing validated generation engine without
-# executing its previous component production batch.
-
-engine = ROOT / "generator/generate_power_interfaces.py"
-source = engine.read_text(encoding="utf-8-sig")
-boundary = "\nreceipts = []"
-
-if boundary not in source:
-    raise RuntimeError("Existing generator contract changed.")
-
-namespace = {
-    "__name__": "shared_power_engine",
-    "__file__": str(engine)
-}
-
-exec(
-    compile(source.split(boundary, 1)[0], str(engine), "exec"),
-    namespace
+from shared_generation_engine import (
+    GenerationBatch,
+    svg,
+    rect,
+    circle,
+    text,
+    line,
+    endpoint,
+    schematic,
+    pcb_documentation,
 )
-
-svg = namespace["svg"]
-rect = namespace["rect"]
-circle = namespace["circle"]
-text = namespace["text"]
-line = namespace["line"]
-endpoint = namespace["endpoint"]
-schematic = namespace["schematic"]
-pcb_documentation = namespace["pcb_documentation"]
-generate = namespace["generate"]
-
-# These are generic wiring-documentation components.
-# Manufacturer-specific qualification remains separate.
-# No unsupported current ratings or footprints are assigned.
 
 CATALOG = [
     {
@@ -370,9 +341,6 @@ def add_common_bus(package):
 
     temp.replace(package)
 
-# Generic designs do not have manufacturer datasheet hashes.
-# Remove the source fields inherited from the previous engine.
-
 def qualify_generic(package):
     with zipfile.ZipFile(package) as z:
         members = {name: z.read(name) for name in z.namelist()}
@@ -414,108 +382,125 @@ def qualify_generic(package):
 
     temp.replace(package)
 
-# Stage all new packages before touching the candidate directory.
+def main(root):
+    batch = GenerationBatch(
+        root,
+        'power-distribution',
+        staged=True,
+        project=False
+    )
 
-stage = ROOT / "validation" / "power-distribution-stage"
-stage.mkdir(parents=True, exist_ok=True)
+    ROOT = batch.root
+    OUT = batch.out
+    STAGE = batch.stage
+    stage = batch.stage
+    BACKUP = batch.backup
+    VALIDATION = batch.validation
+    receipts = batch.receipts
+    source_receipts = batch.source_receipts
 
-namespace["OUT"] = stage
-namespace["BACKUP"] = BACKUP
+    generate = batch.generate
+    build = batch.build
+    device = batch.device
+    register = batch.register
+    simple = batch.simple
+    common_bus = batch.common_bus
 
-receipts = []
+    for spec in CATALOG:
+        icon, breadboard, w, h = artwork(spec)
 
-for spec in CATALOG:
-    icon, breadboard, w, h = artwork(spec)
+        pins = [
+            (
+                name,
+                spec["gender"][i],
+                "left" if i == 0 else "right",
+                "Documentation connector: " + name
+            )
+            for i, name in enumerate(spec["pins"])
+        ]
 
-    pins = [
-        (
-            name,
-            spec["gender"][i],
-            "left" if i == 0 else "right",
-            "Documentation connector: " + name
-        )
-        for i, name in enumerate(spec["pins"])
-    ]
+        props = dict(spec["properties"])
+        props.update({
+            "family": spec["family"],
+            "manufacturer": "Generic",
+            "part number": spec["id"],
+            "manufacturer qualification": "Not model-specific"
+        })
 
-    props = dict(spec["properties"])
-    props.update({
-        "family": spec["family"],
-        "manufacturer": "Generic",
-        "part number": spec["id"],
-        "manufacturer qualification": "Not model-specific"
-    })
+        module = "fcc.generic." + spec["id"] + ".v1"
 
-    module = "fcc.generic." + spec["id"] + ".v1"
+        result = generate({
+            "module": module,
+            "source": "meanwell",
+            "title": spec["title"],
+            "label": spec["label"],
+            "description":
+                "Generic procedural wiring documentation component. "
+                "Not a qualified manufacturer-specific footprint.",
+            "tags": ["Generic", spec["family"], spec["title"]],
+            "properties": props,
+            "pins": pins,
+            "drawings": {
+                "icon": icon,
+                "breadboard": breadboard,
+                "schematic": schematic(
+                    spec["title"], pins, "Documentation only"
+                ),
+                "pcb": pcb_documentation(spec["title"], w, h)
+            }
+        })
 
-    result = generate({
-        "module": module,
-        "source": "meanwell",
-        "title": spec["title"],
-        "label": spec["label"],
-        "description":
-            "Generic procedural wiring documentation component. "
-            "Not a qualified manufacturer-specific footprint.",
-        "tags": ["Generic", spec["family"], spec["title"]],
-        "properties": props,
-        "pins": pins,
-        "drawings": {
-            "icon": icon,
-            "breadboard": breadboard,
-            "schematic": schematic(
-                spec["title"], pins, "Documentation only"
-            ),
-            "pcb": pcb_documentation(spec["title"], w, h)
-        }
-    })
+        package = stage / result["package"]
 
-    package = stage / result["package"]
+        qualify_generic(package)
 
-    qualify_generic(package)
+        if spec.get("common_bus"):
+            add_common_bus(package)
 
-    if spec.get("common_bus"):
-        add_common_bus(package)
+        result["sha256"] = hashlib.sha256(
+            package.read_bytes()
+        ).hexdigest()
 
-    result["sha256"] = hashlib.sha256(
-        package.read_bytes()
-    ).hexdigest()
+        result["source_qualification"] = "GENERIC"
+        result["common_bus"] = bool(spec.get("common_bus"))
+        receipts.append(result)
 
-    result["source_qualification"] = "GENERIC"
-    result["common_bus"] = bool(spec.get("common_bus"))
-    receipts.append(result)
+    # All packages have passed structural validation.
+    # Promote only changed packages and preserve rollback copies.
 
-# All packages have passed structural validation.
-# Promote only changed packages and preserve rollback copies.
+    for result in receipts:
+        source_package = stage / result["package"]
+        target = OUT / result["package"]
 
-for result in receipts:
-    source_package = stage / result["package"]
-    target = OUT / result["package"]
+        if target.exists():
+            if target.read_bytes() == source_package.read_bytes():
+                result["status"] = "UNCHANGED"
+                continue
 
-    if target.exists():
-        if target.read_bytes() == source_package.read_bytes():
-            result["status"] = "UNCHANGED"
-            continue
+            BACKUP.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(target, BACKUP / target.name)
 
-        BACKUP.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(target, BACKUP / target.name)
+        temp = target.with_suffix(".publish.tmp")
+        shutil.copy2(source_package, temp)
+        temp.replace(target)
 
-    temp = target.with_suffix(".publish.tmp")
-    shutil.copy2(source_package, temp)
-    temp.replace(target)
+        result["status"] = "READY"
 
-    result["status"] = "READY"
+    receipt = VALIDATION / "power-distribution-generation.json"
 
-receipt = VALIDATION / "power-distribution-generation.json"
+    receipt.write_text(
+        json.dumps({
+            "generated": len(receipts),
+            "components": receipts,
+            "qualification": "Generic wiring documentation",
+            "manufacturer_specific_qualification": "Pending",
+            "runtime_validation": "Pending"
+        }, indent=2),
+        encoding="utf-8"
+    )
 
-receipt.write_text(
-    json.dumps({
-        "generated": len(receipts),
-        "components": receipts,
-        "qualification": "Generic wiring documentation",
-        "manufacturer_specific_qualification": "Pending",
-        "runtime_validation": "Pending"
-    }, indent=2),
-    encoding="utf-8"
-)
+    print("PASS: Generated", len(receipts), "components.")
+    print("Receipt:", receipt)
 
-print("PASS: Generated", len(receipts), "components.")
-print("Receipt:", receipt)
+if __name__ == "__main__":
+    main(pathlib.Path(sys.argv[1]))
