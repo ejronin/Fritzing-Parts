@@ -1,0 +1,36 @@
+[
+  {
+    "File": "meanwell-gst60a.pdf",
+    "Source": "https://www.meanwell.com/Upload/PDF/GST60A/GST60A-SPEC.PDF",
+    "Status": "RETRIEVED",
+    "Bytes": 1060041,
+    "SHA256": "7FEEE0CF68D1BEBF76D391F94ABEA327496BA0FA186541E239139DCFD4FFCBB0"
+  },
+  {
+    "File": "pololu-4944.html",
+    "Source": "https://www.pololu.com/product/4944",
+    "Status": "RETRIEVED",
+    "Bytes": 75732,
+    "SHA256": "372AD337F2FE74CC207883E5127E21402E6B0A5FE7D1D1D40C5BA3AC335B7BDF"
+  },
+  {
+    "File": "samesky-pj-011a.pdf",
+    "Source": "https://www.sameskydevices.com/product/resource/pj-011a.pdf",
+    "Status": "RETRIEVED",
+    "Bytes": 362432,
+    "SHA256": "A31259C86CADEAE3F0258B743E2B17396D7F2BC418BB3BA92C2C3C6F76F56E39"
+  },
+  {
+    "File": "tensility-54-00151.pdf",
+    "Source": "https://tensility.s3.us-west-2.amazonaws.com/uploads/pdffiles/54-00151.pdf",
+    "Status": "RETRIEVED",
+    "Bytes": 346241,
+    "SHA256": "9573CD8B3CA1A828BCB17D512B88D85594FDF8A5D975F1FD72258D03BC2E71F3"
+  },
+  {
+    "File": "eaton-p006-006.html",
+    "Source": "https://tripplite.eaton.com/power-cord-10a-18awg-nema-5-15p-iec-320-c13-6ft~P006006",
+    "Status": "FAILED",
+    "Error": "Response status code does not indicate success: 403 (Forbidden)."
+  }
+]

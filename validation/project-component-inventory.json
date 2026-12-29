@@ -1,0 +1,1855 @@
+{
+  "SearchRoots": [
+    "D:\\Engineering",
+    "D:\\FamCommand"
+  ],
+  "EngineeringDocuments": [],
+  "InstalledComponents": [
+    {
+      "ModuleId": "fcc.arduino.tpx00241.system.v1",
+      "Title": "Arduino USB-C Hub (8 in 1)",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.tpx00241.system.v1\\fcc_arduino_tpx00241_system.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "System USB Hubs"
+        },
+        {
+          "Name": "variant",
+          "Value": "TPX00241"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "Arduino"
+        },
+        {
+          "Name": "part number",
+          "Value": "TPX00241"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level logical interfaces"
+        },
+        {
+          "Name": "logical endpoints",
+          "Value": "9"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not supported"
+        },
+        {
+          "Name": "PCB fabrication",
+          "Value": "Not supported"
+        },
+        {
+          "Name": "source",
+          "Value": "https://docs.arduino.cc/resources/datasheets/TPX00241-datasheet.pdf"
+        },
+        {
+          "Name": "runtime qualification",
+          "Value": "Pending"
+        },
+        {
+          "Name": "dimensions",
+          "Value": "119 x 27.8 x 16 mm"
+        },
+        {
+          "Name": "cable length",
+          "Value": "175 mm"
+        },
+        {
+          "Name": "weight",
+          "Value": "60 g"
+        },
+        {
+          "Name": "power delivery",
+          "Value": "65 W"
+        },
+        {
+          "Name": "USB-C data",
+          "Value": "480 Mbps"
+        },
+        {
+          "Name": "USB-A 2.0",
+          "Value": "480 Mbps"
+        },
+        {
+          "Name": "USB-A 3.0",
+          "Value": "5 Gbps"
+        },
+        {
+          "Name": "HDMI",
+          "Value": "3840 x 2160 at 30 Hz maximum"
+        },
+        {
+          "Name": "Ethernet",
+          "Value": "100 Mbps"
+        },
+        {
+          "Name": "artwork qualification",
+          "Value": "Dimensioned enclosure; representative port graphics and cable projection"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.arduino.uno_q.2gb.system.v1",
+      "Title": "Arduino UNO Q 2GB (System)",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.uno_q.2gb.system.v1\\fcc_arduino_uno_q_2gb_system.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "Arduino Q"
+        },
+        {
+          "Name": "variant",
+          "Value": "Arduino UNO Q 2GB System"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "Arduino"
+        },
+        {
+          "Name": "type",
+          "Value": "Development board"
+        },
+        {
+          "Name": "source CAD reference",
+          "Value": "ABX00162"
+        },
+        {
+          "Name": "contacts",
+          "Value": "52"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "RAM",
+          "Value": "2 GB"
+        },
+        {
+          "Name": "processor",
+          "Value": "Qualcomm QRB2210"
+        },
+        {
+          "Name": "dc input voltage",
+          "Value": "7-24 V"
+        },
+        {
+          "Name": "qwiic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "qwiic interface",
+          "Value": "I2C4"
+        },
+        {
+          "Name": "jctl logic voltage",
+          "Value": "1.8 V"
+        },
+        {
+          "Name": "mcu gpio logic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "analog exceptions",
+          "Value": "A0 and A1 are not 5 V tolerant"
+        },
+        {
+          "Name": "spi sharing",
+          "Value": "JSPI and JDIGITAL share SPI2"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Manufacturer vector; compact grouped rear contacts"
+        },
+        {
+          "Name": "artwork license",
+          "Value": "CC BY-SA 4.0 (Arduino, adapted); https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "Name": "simulation scope",
+          "Value": "None"
+        },
+        {
+          "Name": "part number",
+          "Value": "ABX00162"
+        },
+        {
+          "Name": "RAM type",
+          "Value": "LPDDR4X"
+        },
+        {
+          "Name": "eMMC",
+          "Value": "16 GB"
+        },
+        {
+          "Name": "MCU",
+          "Value": "STM32U585"
+        },
+        {
+          "Name": "wireless",
+          "Value": "Wi-Fi 5 / Bluetooth 5.1"
+        },
+        {
+          "Name": "datasheet",
+          "Value": "https://docs.arduino.cc/resources/datasheets/ABX00162-ABX00173-datasheet.pdf"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "53.34 x 68.58 mm"
+        },
+        {
+          "Name": "physical contact scope",
+          "Value": "CAD solder land centroids; rear groups relocated for access"
+        },
+        {
+          "Name": "artwork original",
+          "Value": "ABX00162-full-pinout.pdf"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "source module",
+          "Value": "fcc.arduino.uno_q.2gb.v1"
+        },
+        {
+          "Name": "source sha256",
+          "Value": "7cbea4e4aee6767551f195f9fecce165a886610be80f1df05804bc126fd76570"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.arduino.uno_q.2gb.v1",
+      "Title": "Arduino UNO Q 2GB",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.uno_q.2gb.v1\\fcc_arduino_uno_q_2gb.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "Arduino Q"
+        },
+        {
+          "Name": "variant",
+          "Value": "Arduino UNO Q 2GB"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "Arduino"
+        },
+        {
+          "Name": "type",
+          "Value": "Development board"
+        },
+        {
+          "Name": "source CAD reference",
+          "Value": "ABX00162"
+        },
+        {
+          "Name": "contacts",
+          "Value": "196"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate; runtime pending"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Nominal direct external-net R/C only; no active functions"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Documentation only; not qualified"
+        },
+        {
+          "Name": "RAM",
+          "Value": "2 GB"
+        },
+        {
+          "Name": "processor",
+          "Value": "Qualcomm QRB2210"
+        },
+        {
+          "Name": "dc input voltage",
+          "Value": "7-24 V"
+        },
+        {
+          "Name": "qwiic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "qwiic interface",
+          "Value": "I2C4"
+        },
+        {
+          "Name": "jctl logic voltage",
+          "Value": "1.8 V"
+        },
+        {
+          "Name": "mcu gpio logic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "analog exceptions",
+          "Value": "A0 and A1 are not 5 V tolerant"
+        },
+        {
+          "Name": "spi sharing",
+          "Value": "JSPI and JDIGITAL share SPI2"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Manufacturer vector; compact grouped rear contacts"
+        },
+        {
+          "Name": "artwork license",
+          "Value": "CC BY-SA 4.0 (Arduino, adapted); https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "Name": "simulation scope",
+          "Value": "52 modeled passives; 31 unresolved direct passives omitted"
+        },
+        {
+          "Name": "part number",
+          "Value": "ABX00162"
+        },
+        {
+          "Name": "RAM type",
+          "Value": "LPDDR4X"
+        },
+        {
+          "Name": "eMMC",
+          "Value": "16 GB"
+        },
+        {
+          "Name": "MCU",
+          "Value": "STM32U585"
+        },
+        {
+          "Name": "wireless",
+          "Value": "Wi-Fi 5 / Bluetooth 5.1"
+        },
+        {
+          "Name": "datasheet",
+          "Value": "https://docs.arduino.cc/resources/datasheets/ABX00162-ABX00173-datasheet.pdf"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "53.34 x 68.58 mm"
+        },
+        {
+          "Name": "physical contact scope",
+          "Value": "CAD solder land centroids; rear groups relocated for access"
+        },
+        {
+          "Name": "artwork original",
+          "Value": "ABX00162-full-pinout.pdf"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.arduino.uno_q.4gb.system.v1",
+      "Title": "Arduino UNO Q 4GB (System)",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.uno_q.4gb.system.v1\\fcc_arduino_uno_q_system.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "Arduino Q"
+        },
+        {
+          "Name": "variant",
+          "Value": "Arduino UNO Q 4GB System"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "Arduino"
+        },
+        {
+          "Name": "type",
+          "Value": "Development board"
+        },
+        {
+          "Name": "source CAD reference",
+          "Value": "ABX00162"
+        },
+        {
+          "Name": "contacts",
+          "Value": "52"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "RAM",
+          "Value": "4 GB"
+        },
+        {
+          "Name": "processor",
+          "Value": "Qualcomm QRB2210"
+        },
+        {
+          "Name": "dc input voltage",
+          "Value": "7-24 V"
+        },
+        {
+          "Name": "qwiic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "qwiic interface",
+          "Value": "I2C4"
+        },
+        {
+          "Name": "jctl logic voltage",
+          "Value": "1.8 V"
+        },
+        {
+          "Name": "mcu gpio logic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "analog exceptions",
+          "Value": "A0 and A1 are not 5 V tolerant"
+        },
+        {
+          "Name": "spi sharing",
+          "Value": "JSPI and JDIGITAL share SPI2"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Manufacturer vector; compact grouped rear contacts"
+        },
+        {
+          "Name": "artwork license",
+          "Value": "CC BY-SA 4.0 (Arduino, adapted); https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "Name": "simulation scope",
+          "Value": "None"
+        },
+        {
+          "Name": "part number",
+          "Value": "ABX00173"
+        },
+        {
+          "Name": "RAM type",
+          "Value": "LPDDR4X"
+        },
+        {
+          "Name": "eMMC",
+          "Value": "32 GB"
+        },
+        {
+          "Name": "MCU",
+          "Value": "STM32U585"
+        },
+        {
+          "Name": "wireless",
+          "Value": "Wi-Fi 5 / Bluetooth 5.1"
+        },
+        {
+          "Name": "datasheet",
+          "Value": "https://docs.arduino.cc/resources/datasheets/ABX00162-ABX00173-datasheet.pdf"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "53.34 x 68.58 mm"
+        },
+        {
+          "Name": "physical contact scope",
+          "Value": "CAD solder land centroids; rear groups relocated for access"
+        },
+        {
+          "Name": "artwork original",
+          "Value": "ABX00162-full-pinout.pdf"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "source module",
+          "Value": "fcc.arduino.uno_q.4gb.v1"
+        },
+        {
+          "Name": "source sha256",
+          "Value": "a1d9abc49d6cb82e00dbc8b27d3d9a1a57e1e4777c861b4f103d031453a822d7"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.arduino.uno_q.4gb.v1",
+      "Title": "Arduino UNO Q 4GB",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.uno_q.4gb.v1\\fcc_arduino_uno_q.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "Arduino Q"
+        },
+        {
+          "Name": "variant",
+          "Value": "Arduino UNO Q 4GB"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "Arduino"
+        },
+        {
+          "Name": "type",
+          "Value": "Development board"
+        },
+        {
+          "Name": "source CAD reference",
+          "Value": "ABX00162"
+        },
+        {
+          "Name": "contacts",
+          "Value": "196"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate; runtime pending"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Nominal direct external-net R/C only; no active functions"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Documentation only; not qualified"
+        },
+        {
+          "Name": "RAM",
+          "Value": "4 GB"
+        },
+        {
+          "Name": "processor",
+          "Value": "Qualcomm QRB2210"
+        },
+        {
+          "Name": "dc input voltage",
+          "Value": "7-24 V"
+        },
+        {
+          "Name": "qwiic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "qwiic interface",
+          "Value": "I2C4"
+        },
+        {
+          "Name": "jctl logic voltage",
+          "Value": "1.8 V"
+        },
+        {
+          "Name": "mcu gpio logic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "analog exceptions",
+          "Value": "A0 and A1 are not 5 V tolerant"
+        },
+        {
+          "Name": "spi sharing",
+          "Value": "JSPI and JDIGITAL share SPI2"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Manufacturer vector; compact grouped rear contacts"
+        },
+        {
+          "Name": "artwork license",
+          "Value": "CC BY-SA 4.0 (Arduino, adapted); https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "Name": "simulation scope",
+          "Value": "52 modeled passives; 31 unresolved direct passives omitted"
+        },
+        {
+          "Name": "part number",
+          "Value": "ABX00173"
+        },
+        {
+          "Name": "RAM type",
+          "Value": "LPDDR4X"
+        },
+        {
+          "Name": "eMMC",
+          "Value": "32 GB"
+        },
+        {
+          "Name": "MCU",
+          "Value": "STM32U585"
+        },
+        {
+          "Name": "wireless",
+          "Value": "Wi-Fi 5 / Bluetooth 5.1"
+        },
+        {
+          "Name": "datasheet",
+          "Value": "https://docs.arduino.cc/resources/datasheets/ABX00162-ABX00173-datasheet.pdf"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "53.34 x 68.58 mm"
+        },
+        {
+          "Name": "physical contact scope",
+          "Value": "CAD solder land centroids; rear groups relocated for access"
+        },
+        {
+          "Name": "artwork original",
+          "Value": "ABX00162-full-pinout.pdf"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.arduino.ventuno_q.system.v1",
+      "Title": "Arduino VENTUNO Q (System)",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.ventuno_q.system.v1\\fcc_arduino_ventuno_q_system.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "Arduino Q"
+        },
+        {
+          "Name": "variant",
+          "Value": "Arduino VENTUNO Q System"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "Arduino"
+        },
+        {
+          "Name": "type",
+          "Value": "Development board"
+        },
+        {
+          "Name": "source CAD reference",
+          "Value": "ABX00181"
+        },
+        {
+          "Name": "contacts",
+          "Value": "128"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "processor",
+          "Value": "Qualcomm Dragonwing QCS8275"
+        },
+        {
+          "Name": "dc input voltage",
+          "Value": "7-24 V"
+        },
+        {
+          "Name": "recommended dc input",
+          "Value": "12-24 V"
+        },
+        {
+          "Name": "qwiic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "qwiic interface",
+          "Value": "I2C3"
+        },
+        {
+          "Name": "qwiic current limit",
+          "Value": "2.8 A"
+        },
+        {
+          "Name": "jctl logic voltage",
+          "Value": "1.8 V"
+        },
+        {
+          "Name": "ethernet",
+          "Value": "2.5 GbE"
+        },
+        {
+          "Name": "usb a current",
+          "Value": "1.8 A per connector"
+        },
+        {
+          "Name": "uart bridge requirement",
+          "Value": "Open drain"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Manufacturer vector; compact grouped rear contacts"
+        },
+        {
+          "Name": "artwork license",
+          "Value": "CC BY-SA 4.0 (Arduino, adapted); https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "Name": "simulation scope",
+          "Value": "None"
+        },
+        {
+          "Name": "part number",
+          "Value": "ABX00181"
+        },
+        {
+          "Name": "RAM",
+          "Value": "16 GB"
+        },
+        {
+          "Name": "RAM type",
+          "Value": "LPDDR5"
+        },
+        {
+          "Name": "eMMC",
+          "Value": "64 GB"
+        },
+        {
+          "Name": "MCU",
+          "Value": "STM32H5F5"
+        },
+        {
+          "Name": "wireless",
+          "Value": "Wi-Fi 6 / Bluetooth 5.3"
+        },
+        {
+          "Name": "manufacturer documentation",
+          "Value": "https://docs.arduino.cc/hardware/ventuno-q"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "160 x 100 mm"
+        },
+        {
+          "Name": "physical contact scope",
+          "Value": "CAD solder land centroids; rear groups relocated for access"
+        },
+        {
+          "Name": "artwork original",
+          "Value": "ABX00181-full-pinout.pdf"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "source module",
+          "Value": "fcc.arduino.ventuno_q.v1"
+        },
+        {
+          "Name": "source sha256",
+          "Value": "c9747299575c0a8a96761e3d47944c59339799bb785eb247952e2bd3f381c2d4"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.arduino.ventuno_q.v1",
+      "Title": "Arduino VENTUNO Q",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.ventuno_q.v1\\fcc_arduino_ventuno_q.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "Arduino Q"
+        },
+        {
+          "Name": "variant",
+          "Value": "Arduino VENTUNO Q"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "Arduino"
+        },
+        {
+          "Name": "type",
+          "Value": "Development board"
+        },
+        {
+          "Name": "source CAD reference",
+          "Value": "ABX00181"
+        },
+        {
+          "Name": "contacts",
+          "Value": "539"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate; runtime pending"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Nominal direct external-net R/C only; no active functions"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Documentation only; not qualified"
+        },
+        {
+          "Name": "processor",
+          "Value": "Qualcomm Dragonwing QCS8275"
+        },
+        {
+          "Name": "dc input voltage",
+          "Value": "7-24 V"
+        },
+        {
+          "Name": "recommended dc input",
+          "Value": "12-24 V"
+        },
+        {
+          "Name": "qwiic voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "qwiic interface",
+          "Value": "I2C3"
+        },
+        {
+          "Name": "qwiic current limit",
+          "Value": "2.8 A"
+        },
+        {
+          "Name": "jctl logic voltage",
+          "Value": "1.8 V"
+        },
+        {
+          "Name": "ethernet",
+          "Value": "2.5 GbE"
+        },
+        {
+          "Name": "usb a current",
+          "Value": "1.8 A per connector"
+        },
+        {
+          "Name": "uart bridge requirement",
+          "Value": "Open drain"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Manufacturer vector; compact grouped rear contacts"
+        },
+        {
+          "Name": "artwork license",
+          "Value": "CC BY-SA 4.0 (Arduino, adapted); https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "Name": "simulation scope",
+          "Value": "171 modeled passives; 0 unresolved direct passives omitted"
+        },
+        {
+          "Name": "part number",
+          "Value": "ABX00181"
+        },
+        {
+          "Name": "RAM",
+          "Value": "16 GB"
+        },
+        {
+          "Name": "RAM type",
+          "Value": "LPDDR5"
+        },
+        {
+          "Name": "eMMC",
+          "Value": "64 GB"
+        },
+        {
+          "Name": "MCU",
+          "Value": "STM32H5F5"
+        },
+        {
+          "Name": "wireless",
+          "Value": "Wi-Fi 6 / Bluetooth 5.3"
+        },
+        {
+          "Name": "manufacturer documentation",
+          "Value": "https://docs.arduino.cc/hardware/ventuno-q"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "160 x 100 mm"
+        },
+        {
+          "Name": "physical contact scope",
+          "Value": "CAD solder land centroids; rear groups relocated for access"
+        },
+        {
+          "Name": "artwork original",
+          "Value": "ABX00181-full-pinout.pdf"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.fcc_as7343_qwiic.system.v1",
+      "Title": "SparkFun AS7343 Qwiic (System)",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.fcc_as7343_qwiic.system.v1\\fcc_as7343_qwiic_system.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC Qwiic sensors"
+        },
+        {
+          "Name": "variant",
+          "Value": "SparkFun AS7343 Qwiic System"
+        },
+        {
+          "Name": "voltage",
+          "Value": "3.3V"
+        },
+        {
+          "Name": "I2C address",
+          "Value": "0x39"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "SparkFun Electronics"
+        },
+        {
+          "Name": "sensor manufacturer",
+          "Value": "ams OSRAM"
+        },
+        {
+          "Name": "part number",
+          "Value": "AS7343"
+        },
+        {
+          "Name": "nominal supply voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "interface",
+          "Value": "I2C / Qwiic"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "25.4 x 25.4 mm"
+        },
+        {
+          "Name": "I2C pull-up resistance",
+          "Value": "2.2 kOhm per line"
+        },
+        {
+          "Name": "datasheet",
+          "Value": "https://look.ams-osram.com/m/5f2d27fff9a874d2/original/AS7343-14-Channel-Multi-Spectral-Sensor.pdf"
+        },
+        {
+          "Name": "simulation model",
+          "Value": "Passive equivalent"
+        },
+        {
+          "Name": "simulation model revision",
+          "Value": "1"
+        },
+        {
+          "Name": "simulation coverage",
+          "Value": "External I2C pull-ups and input supply decoupling; closed I2C jumpers assumed."
+        },
+        {
+          "Name": "simulation limitations",
+          "Value": "No optical conversion, digital protocol, sensor current, LED current, internal regulator or MOSFET level-shifter behavior."
+        },
+        {
+          "Name": "fabrication qualification",
+          "Value": "Not qualified"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "simulation scope",
+          "Value": "None"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "contacts",
+          "Value": "8"
+        },
+        {
+          "Name": "source module",
+          "Value": "fcc.fcc_as7343_qwiic.v1"
+        },
+        {
+          "Name": "source sha256",
+          "Value": "0efa12665c5ca28516f28ae3e0d9388c248e569741e048d472c1dbce38431c82"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.fcc_as7343_qwiic.v1",
+      "Title": "SparkFun AS7343 Qwiic",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.fcc_as7343_qwiic.v1\\fcc_as7343_qwiic.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC Qwiic sensors"
+        },
+        {
+          "Name": "variant",
+          "Value": "AS7343"
+        },
+        {
+          "Name": "voltage",
+          "Value": "3.3V"
+        },
+        {
+          "Name": "I2C address",
+          "Value": "0x39"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "SparkFun Electronics"
+        },
+        {
+          "Name": "sensor manufacturer",
+          "Value": "ams OSRAM"
+        },
+        {
+          "Name": "part number",
+          "Value": "AS7343"
+        },
+        {
+          "Name": "nominal supply voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "interface",
+          "Value": "I2C / Qwiic"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "25.4 x 25.4 mm"
+        },
+        {
+          "Name": "I2C pull-up resistance",
+          "Value": "2.2 kOhm per line"
+        },
+        {
+          "Name": "datasheet",
+          "Value": "https://look.ams-osram.com/m/5f2d27fff9a874d2/original/AS7343-14-Channel-Multi-Spectral-Sensor.pdf"
+        },
+        {
+          "Name": "simulation model",
+          "Value": "Passive equivalent"
+        },
+        {
+          "Name": "simulation model revision",
+          "Value": "1"
+        },
+        {
+          "Name": "simulation coverage",
+          "Value": "External I2C pull-ups and input supply decoupling; closed I2C jumpers assumed."
+        },
+        {
+          "Name": "simulation limitations",
+          "Value": "No optical conversion, digital protocol, sensor current, LED current, internal regulator or MOSFET level-shifter behavior."
+        },
+        {
+          "Name": "fabrication qualification",
+          "Value": "Not qualified"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.fcc_veml7700_qwiic.system.v1",
+      "Title": "SparkFun VEML7700 Qwiic (System)",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.fcc_veml7700_qwiic.system.v1\\fcc_veml7700_qwiic_system.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC Qwiic sensors"
+        },
+        {
+          "Name": "variant",
+          "Value": "SparkFun VEML7700 Qwiic System"
+        },
+        {
+          "Name": "voltage",
+          "Value": "3.3V"
+        },
+        {
+          "Name": "I2C address",
+          "Value": "0x10"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "SparkFun Electronics"
+        },
+        {
+          "Name": "sensor manufacturer",
+          "Value": "Vishay"
+        },
+        {
+          "Name": "part number",
+          "Value": "VEML7700-TT"
+        },
+        {
+          "Name": "nominal supply voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "interface",
+          "Value": "I2C / Qwiic"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "25.4 x 25.4 mm"
+        },
+        {
+          "Name": "I2C pull-up resistance",
+          "Value": "2.2 kOhm per line"
+        },
+        {
+          "Name": "datasheet",
+          "Value": "https://www.vishay.com/docs/84286/veml7700.pdf"
+        },
+        {
+          "Name": "simulation model",
+          "Value": "Passive equivalent"
+        },
+        {
+          "Name": "simulation model revision",
+          "Value": "1"
+        },
+        {
+          "Name": "simulation coverage",
+          "Value": "External I2C pull-ups and passive sensor supply filter; closed I2C jumpers assumed."
+        },
+        {
+          "Name": "simulation limitations",
+          "Value": "No optical conversion, digital protocol, sensor current or indicator LED behavior."
+        },
+        {
+          "Name": "fabrication qualification",
+          "Value": "Not qualified"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "simulation scope",
+          "Value": "None"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "contacts",
+          "Value": "6"
+        },
+        {
+          "Name": "source module",
+          "Value": "fcc.fcc_veml7700_qwiic.v1"
+        },
+        {
+          "Name": "source sha256",
+          "Value": "f120d180bd7657e1f8f7b55a77ba418bb44b4f2df41910ef55ecabb152051bd8"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.fcc_veml7700_qwiic.v1",
+      "Title": "SparkFun VEML7700 Qwiic",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.fcc_veml7700_qwiic.v1\\fcc_veml7700_qwiic.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC Qwiic sensors"
+        },
+        {
+          "Name": "variant",
+          "Value": "VEML7700"
+        },
+        {
+          "Name": "voltage",
+          "Value": "3.3V"
+        },
+        {
+          "Name": "I2C address",
+          "Value": "0x10"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "SparkFun Electronics"
+        },
+        {
+          "Name": "sensor manufacturer",
+          "Value": "Vishay"
+        },
+        {
+          "Name": "part number",
+          "Value": "VEML7700-TT"
+        },
+        {
+          "Name": "nominal supply voltage",
+          "Value": "3.3 V"
+        },
+        {
+          "Name": "interface",
+          "Value": "I2C / Qwiic"
+        },
+        {
+          "Name": "board dimensions",
+          "Value": "25.4 x 25.4 mm"
+        },
+        {
+          "Name": "I2C pull-up resistance",
+          "Value": "2.2 kOhm per line"
+        },
+        {
+          "Name": "datasheet",
+          "Value": "https://www.vishay.com/docs/84286/veml7700.pdf"
+        },
+        {
+          "Name": "simulation model",
+          "Value": "Passive equivalent"
+        },
+        {
+          "Name": "simulation model revision",
+          "Value": "1"
+        },
+        {
+          "Name": "simulation coverage",
+          "Value": "External I2C pull-ups and passive sensor supply filter; closed I2C jumpers assumed."
+        },
+        {
+          "Name": "simulation limitations",
+          "Value": "No optical conversion, digital protocol, sensor current or indicator LED behavior."
+        },
+        {
+          "Name": "fabrication qualification",
+          "Value": "Not qualified"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.ac_power.v1",
+      "Title": "AC Power Cable - Generic",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.ac_power.v1\\fcc_system_ac_power.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "ac_power"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "AC supply"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "AC equipment"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.audio_trs.v1",
+      "Title": "3.5 mm TRS Audio Cable",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.audio_trs.v1\\fcc_system_audio_trs.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "audio_trs"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "3.5 mm TRS"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "3.5 mm TRS"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.ethernet.v1",
+      "Title": "Ethernet Cable",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.ethernet.v1\\fcc_system_ethernet.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "ethernet"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "RJ45"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "RJ45"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.hdmi.v1",
+      "Title": "HDMI Cable",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.hdmi.v1\\fcc_system_hdmi.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "hdmi"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "HDMI"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "HDMI"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.qwiic.v1",
+      "Title": "Qwiic Cable",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.qwiic.v1\\fcc_system_qwiic.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "qwiic"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "Qwiic"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "Qwiic"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.usb_a_c.v1",
+      "Title": "USB-A to USB-C Cable",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.usb_a_c.v1\\fcc_system_usb_a_c.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "usb_a_c"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "USB-A"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "USB-C"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.usb_a_extension.v1",
+      "Title": "USB-A Extension Cable",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.usb_a_extension.v1\\fcc_system_usb_a_extension.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "usb_a_extension"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "USB-A male"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "USB-A female"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.usb_c.v1",
+      "Title": "USB-C to USB-C Cable",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.usb_c.v1\\fcc_system_usb_c.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "usb_c"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "USB-C"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "USB-C"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.usb_c_hdmi.v1",
+      "Title": "USB-C to HDMI Adapter",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.usb_c_hdmi.v1\\fcc_system_usb_c_hdmi.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "usb_c_hdmi"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "USB-C"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "HDMI"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.system.vga.v1",
+      "Title": "VGA Cable",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.vga.v1\\fcc_system_vga.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "FCC System Connectivity"
+        },
+        {
+          "Name": "variant",
+          "Value": "vga"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level"
+        },
+        {
+          "Name": "endpoint A",
+          "Value": "VGA"
+        },
+        {
+          "Name": "endpoint B",
+          "Value": "VGA"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "fabrication",
+          "Value": "Not applicable"
+        },
+        {
+          "Name": "qualification",
+          "Value": "Structural candidate"
+        },
+        {
+          "Name": "artwork",
+          "Value": "Representative vector"
+        },
+        {
+          "Name": "electrical mapping",
+          "Value": "None"
+        }
+      ]
+    },
+    {
+      "ModuleId": "fcc.viewsonic.va2447_mh.system.v1",
+      "Title": "ViewSonic VA2447-MH",
+      "Path": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.viewsonic.va2447_mh.system.v1\\fcc_viewsonic_va2447_mh_system.fzp",
+      "Properties": [
+        {
+          "Name": "family",
+          "Value": "System Displays"
+        },
+        {
+          "Name": "variant",
+          "Value": "VA2447-MH"
+        },
+        {
+          "Name": "manufacturer",
+          "Value": "ViewSonic"
+        },
+        {
+          "Name": "part number",
+          "Value": "VA2447-MH"
+        },
+        {
+          "Name": "representation",
+          "Value": "System-level logical interfaces"
+        },
+        {
+          "Name": "logical endpoints",
+          "Value": "5"
+        },
+        {
+          "Name": "simulation",
+          "Value": "Not supported"
+        },
+        {
+          "Name": "PCB fabrication",
+          "Value": "Not supported"
+        },
+        {
+          "Name": "source",
+          "Value": "https://www.viewsonic.com/edu/va2447-mh-24-1080p-100hz-monitor-with-freesync-hdmi-and-vga.html"
+        },
+        {
+          "Name": "runtime qualification",
+          "Value": "Pending"
+        },
+        {
+          "Name": "resolution",
+          "Value": "1920 x 1080"
+        },
+        {
+          "Name": "panel",
+          "Value": "23.8 inch MVA"
+        },
+        {
+          "Name": "orientation",
+          "Value": "Landscape"
+        },
+        {
+          "Name": "dimensions with stand",
+          "Value": "540 x 403 x 206 mm"
+        },
+        {
+          "Name": "dimensions without stand",
+          "Value": "540 x 323 x 48 mm"
+        },
+        {
+          "Name": "active area",
+          "Value": "527.04 x 296.46 mm"
+        },
+        {
+          "Name": "weight with stand",
+          "Value": "3.3 kg"
+        },
+        {
+          "Name": "weight without stand",
+          "Value": "2.9 kg"
+        },
+        {
+          "Name": "power input",
+          "Value": "100-240 VAC; 50-60 Hz"
+        },
+        {
+          "Name": "typical power",
+          "Value": "23 W current specification"
+        },
+        {
+          "Name": "maximum power",
+          "Value": "27 W current specification"
+        },
+        {
+          "Name": "standby power",
+          "Value": "0.3 W"
+        },
+        {
+          "Name": "refresh rate",
+          "Value": "75 or 100 Hz; revision dependent"
+        },
+        {
+          "Name": "VESA",
+          "Value": "100 x 100 mm"
+        },
+        {
+          "Name": "manual",
+          "Value": "https://manuals.viewsonic.com/VA2447-MH"
+        },
+        {
+          "Name": "artwork qualification",
+          "Value": "Dimensioned front projection; representative stand and rear breakout"
+        }
+      ]
+    }
+  ]
+}

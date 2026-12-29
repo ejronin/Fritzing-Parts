@@ -1,0 +1,98 @@
+[
+  {
+    "id": "meanwell.gst60a12_p1j",
+    "manufacturer": "Mean Well",
+    "mpn": "GST60A12-P1J",
+    "title": "Mean Well GST60A12-P1J",
+    "projects": [
+      "HydroHerb"
+    ],
+    "representation": [
+      "electrical",
+      "system"
+    ],
+    "output_voltage_v": 12,
+    "output_current_a": 5,
+    "output_power_w": 60,
+    "source": "https://www.meanwell.com/Upload/PDF/GST60A/GST60A-SPEC.PDF",
+    "filename": "meanwell-gst60a.pdf"
+  },
+  {
+    "id": "meanwell.gst60a05_p1j",
+    "manufacturer": "Mean Well",
+    "mpn": "GST60A05-P1J",
+    "title": "Mean Well GST60A05-P1J",
+    "projects": [
+      "RX-0"
+    ],
+    "representation": [
+      "electrical",
+      "system"
+    ],
+    "output_voltage_v": 5,
+    "output_current_a": 6,
+    "output_power_w": 30,
+    "source": "https://www.meanwell.com/Upload/PDF/GST60A/GST60A-SPEC.PDF",
+    "filename": "meanwell-gst60a.pdf"
+  },
+  {
+    "id": "pololu.4944",
+    "manufacturer": "Pololu",
+    "mpn": "4944",
+    "title": "Pololu 9V Boost Regulator",
+    "projects": [
+      "RX-0"
+    ],
+    "representation": [
+      "electrical"
+    ],
+    "output_voltage_v": 9,
+    "source": "https://www.pololu.com/product/4944",
+    "filename": "pololu-4944.html"
+  },
+  {
+    "id": "samesky.pj_011a",
+    "manufacturer": "Same Sky",
+    "mpn": "PJ-011A",
+    "title": "Same Sky PJ-011A DC Jack",
+    "projects": [
+      "HydroHerb"
+    ],
+    "representation": [
+      "electrical",
+      "system"
+    ],
+    "source": "https://www.sameskydevices.com/product/resource/pj-011a.pdf",
+    "filename": "samesky-pj-011a.pdf"
+  },
+  {
+    "id": "tensility.54_00151",
+    "manufacturer": "Tensility",
+    "mpn": "54-00151",
+    "title": "Tensility 54-00151 DC Jack",
+    "projects": [
+      "RX-0"
+    ],
+    "representation": [
+      "electrical",
+      "system"
+    ],
+    "source": "https://tensility.s3.us-west-2.amazonaws.com/uploads/pdffiles/54-00151.pdf",
+    "filename": "tensility-54-00151.pdf"
+  },
+  {
+    "id": "eaton.p006_006",
+    "manufacturer": "Eaton",
+    "mpn": "P006-006",
+    "title": "NEMA 5-15P to IEC C13 Power Cord",
+    "projects": [
+      "HydroHerb",
+      "RX-0"
+    ],
+    "representation": [
+      "system"
+    ],
+    "source": "https://tripplite.eaton.com/power-cord-10a-18awg-nema-5-15p-iec-320-c13-6ft~P006006",
+    "filename": "eaton-p006-006.html"
+  }
+]

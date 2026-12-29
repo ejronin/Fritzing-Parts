@@ -1,0 +1,850 @@
+{
+  "parts_scanned": 2569,
+  "spice_parts": 175,
+  "parse_errors": [],
+  "elements": {
+    "/module": 2569,
+    "/module/author": 2552,
+    "/module/title": 2570,
+    "/module/label": 2107,
+    "/module/date": 2568,
+    "/module/url": 777,
+    "/module/tags": 2568,
+    "/module/tags/tag": 6782,
+    "/module/properties": 2569,
+    "/module/properties/property": 10365,
+    "/module/description": 2555,
+    "/module/views": 2569,
+    "/module/views/iconView": 2569,
+    "/module/views/iconView/layers": 2569,
+    "/module/views/iconView/layers/layer": 2575,
+    "/module/views/breadboardView": 2568,
+    "/module/views/breadboardView/layers": 2568,
+    "/module/views/breadboardView/layers/layer": 2570,
+    "/module/views/schematicView": 2566,
+    "/module/views/schematicView/layers": 2565,
+    "/module/views/schematicView/layers/layer": 2565,
+    "/module/views/pcbView": 2563,
+    "/module/views/pcbView/layers": 2562,
+    "/module/views/pcbView/layers/layer": 7285,
+    "/module/connectors": 2568,
+    "/module/connectors/connector": 46074,
+    "/module/connectors/connector/description": 46071,
+    "/module/connectors/connector/views": 46074,
+    "/module/connectors/connector/views/breadboardView": 46072,
+    "/module/connectors/connector/views/breadboardView/p": 46072,
+    "/module/connectors/connector/views/schematicView": 45980,
+    "/module/connectors/connector/views/schematicView/p": 45996,
+    "/module/connectors/connector/views/pcbView": 45684,
+    "/module/connectors/connector/views/pcbView/p": 76279,
+    "/module/version": 2485,
+    "/module/buses": 1833,
+    "/module/buses/bus": 3795,
+    "/module/buses/bus/nodeMember": 13786,
+    "/module/property": 1,
+    "/module/taxonomy": 257,
+    "/module/spice": 178,
+    "/module/spice/line": 271,
+    "/module/schematic-subparts": 11,
+    "/module/schematic-subparts/subpart": 47,
+    "/module/schematic-subparts/subpart/connectors": 47,
+    "/module/schematic-subparts/subpart/connectors/connector": 175,
+    "/module/spice/model": 103,
+    "/module/history": 20,
+    "/module/faction": 21,
+    "/module/faction/off": 20,
+    "/module/faction/on": 20,
+    "/module/views/defaultUnits": 23,
+    "/module/connectors/connector/erc": 975,
+    "/module/connectors/connector/erc/current": 25,
+    "/module/connectors/connector/erc/voltage": 17,
+    "/module/not-schematic-subparts": 2,
+    "/module/not-schematic-subparts/subpart": 6,
+    "/module/not-schematic-subparts/subpart/connectors": 6,
+    "/module/not-schematic-subparts/subpart/connectors/connector": 16,
+    "/module/description/br": 5,
+    "/module/faction/values": 1,
+    "/module/faction/values/start": 1,
+    "/module/faction/values/end": 1,
+    "/module/description/p": 3,
+    "/module/properties/url": 1,
+    "/module/views/pcbView/label": 7,
+    "/module/creator": 1,
+    "/module/url2": 1
+  },
+  "attributes": {
+    "/module": {
+      "fritzingVersion": 2537,
+      "moduleId": 2569,
+      "referenceFile": 704
+    },
+    "/module/properties/property": {
+      "name": 10365,
+      "showInLabel": 211,
+      "fdata": 2
+    },
+    "/module/views/iconView/layers": {
+      "image": 2569
+    },
+    "/module/views/iconView/layers/layer": {
+      "layerId": 2575
+    },
+    "/module/views/breadboardView/layers": {
+      "image": 2568
+    },
+    "/module/views/breadboardView/layers/layer": {
+      "layerId": 2570,
+      "sticky": 1
+    },
+    "/module/views/schematicView/layers": {
+      "image": 2565
+    },
+    "/module/views/schematicView/layers/layer": {
+      "layerId": 2565
+    },
+    "/module/views/pcbView/layers": {
+      "image": 2562
+    },
+    "/module/views/pcbView/layers/layer": {
+      "layerId": 7285,
+      "sticky": 51
+    },
+    "/module/connectors/connector": {
+      "id": 46074,
+      "type": 46074,
+      "name": 46074,
+      "replacedby": 479
+    },
+    "/module/connectors/connector/views/breadboardView/p": {
+      "layer": 46072,
+      "svgId": 46072,
+      "terminalId": 5066,
+      "legId": 347,
+      "hybrid": 2,
+      "replacedby": 6
+    },
+    "/module/connectors/connector/views/schematicView/p": {
+      "layer": 45996,
+      "svgId": 45996,
+      "terminalId": 40932,
+      "hybrid": 5330,
+      "replacedby": 4
+    },
+    "/module/connectors/connector/views/pcbView/p": {
+      "layer": 76279,
+      "svgId": 76279,
+      "hybrid": 10958,
+      "terminalId": 32
+    },
+    "/module/buses/bus": {
+      "id": 3795
+    },
+    "/module/buses/bus/nodeMember": {
+      "connectorId": 13786
+    },
+    "/module/property": {
+      "name": 1
+    },
+    "/module/schematic-subparts/subpart": {
+      "id": 47,
+      "label": 47
+    },
+    "/module/schematic-subparts/subpart/connectors/connector": {
+      "id": 175
+    },
+    "/module/history": {
+      "data": 2,
+      "author": 20,
+      "date": 18,
+      "mode": 3
+    },
+    "/module/faction": {
+      "type": 21,
+      "name": 21
+    },
+    "/module/views/breadboardView": {
+      "fliphorizontal": 116,
+      "flipvertical": 115
+    },
+    "/module/views/schematicView": {
+      "flipvertical": 58,
+      "fliphorizontal": 88
+    },
+    "/module/connectors/connector/erc": {
+      "etype": 25,
+      "ignore": 960
+    },
+    "/module/connectors/connector/erc/current": {
+      "flow": 25,
+      "valueMax": 25
+    },
+    "/module/connectors/connector/erc/voltage": {
+      "value": 17
+    },
+    "/module/connectors": {
+      "ignoreTerminalPoints": 6,
+      "IgnoreTerminalPoints": 2
+    },
+    "/module/not-schematic-subparts/subpart": {
+      "id": 6,
+      "label": 6
+    },
+    "/module/not-schematic-subparts/subpart/connectors/connector": {
+      "id": 16
+    },
+    "/module/faction/values": {
+      "unit": 1
+    },
+    "/module/description/p": {
+      "style": 2
+    },
+    "/module/version": {
+      "replacedby": 381
+    }
+  },
+  "property_names": {
+    "family": 2569,
+    "part number": 789,
+    "variant": 1498,
+    "mn": 122,
+    "mpn": 122,
+    "color": 56,
+    "url": 2,
+    "interface": 88,
+    "package": 1590,
+    "layer": 254,
+    "pins": 152,
+    "matrix size": 16,
+    "dot size": 16,
+    "pcb pad": 16,
+    "editable pin labels": 91,
+    "chip label": 120,
+    "pin spacing": 34,
+    "axes": 3,
+    "Chip": 5,
+    "voltage": 81,
+    "internal resistance": 41,
+    "hole size": 44,
+    "devices": 13,
+    "inputs per device": 13,
+    "type": 264,
+    "spacing": 5,
+    "Accelerometer Range": 2,
+    "Degrees of Freedom": 2,
+    "Communication Protocol": 2,
+    "Gyro Range": 2,
+    "gyro range": 1,
+    "accelerometer range": 1,
+    "degrees of freedom": 1,
+    "communication protocol": 1,
+    "size": 65,
+    "common": 14,
+    "Bits": 1,
+    "Voltage Range": 1,
+    "flippedSMD": 3,
+    "Maximum Resistance": 11,
+    "power": 50,
+    "group": 2,
+    "chip": 246,
+    "Range": 2,
+    "Interface": 5,
+    "Type": 3,
+    "model": 3,
+    "max current": 29,
+    "input voltage": 29,
+    "oscillator frequency": 28,
+    "subfamily": 27,
+    "processor": 58,
+    "compatible": 2,
+    "communication": 2,
+    "Voltage": 3,
+    "Digital Pins": 3,
+    "Analog Pins": 3,
+    "view": 17,
+    "layers": 13,
+    "Shape": 13,
+    "filename": 13,
+    "Protocol": 9,
+    "LCD Header": 2,
+    "Servo Outputs": 1,
+    "Analog Inputs": 2,
+    "version": 19,
+    "channels": 36,
+    "contact rating": 5,
+    "switching circuit": 13,
+    "switch status": 7,
+    "contact resistance": 6,
+    "part name": 1,
+    "Input Voltage": 6,
+    "Output Voltage": 6,
+    "Connector": 9,
+    "Prozesseor": 1,
+    "Speicher": 1,
+    " WPAN": 1,
+    "Bluetooth": 1,
+    "motortreiber": 2,
+    "sensoren": 2,
+    "speicher": 2,
+    "flash": 4,
+    "Pins": 76,
+    "Pin Spacing": 77,
+    "capacitance": 17,
+    "Capacitance10mm": 1,
+    "voltageHigh": 7,
+    "Capacitance15mm": 1,
+    "Capacitance22.5mm": 1,
+    "Capacitance27.5mm": 1,
+    "Capacitance37.5mm": 1,
+    "Capacitance5mm": 1,
+    "Capacitance7.5mm": 1,
+    "Capacitance": 29,
+    "resistance": 2,
+    "frequency": 19,
+    "name": 8,
+    "turning circle": 3,
+    "Row": 7,
+    "Position": 4,
+    "Form": 9,
+    "voltage (min)": 4,
+    "voltage (max)": 4,
+    "resistace": 1,
+    "inductance": 6,
+    "initial voltage": 5,
+    "pulsed voltage": 5,
+    "delay time": 9,
+    "rise time": 2,
+    "fall time": 2,
+    "pulse width": 3,
+    "period": 7,
+    "form": 2,
+    "power dissipation": 4,
+    "breakdown voltage": 4,
+    "Layer": 3,
+    "Part Number": 4,
+    "pin order": 10,
+    "polarity": 14,
+    "current": 67,
+    "manufacturer": 12,
+    "obstacle status": 2,
+    "max output current": 4,
+    "layout": 4,
+    "Sensing Area": 2,
+    "Manufacturer": 1,
+    "Datasheet": 1,
+    "Size": 14,
+    "resolution": 12,
+    "Update Rate": 1,
+    "output current": 3,
+    "max voltage": 1,
+    "revision": 12,
+    "connector": 62,
+    "pitch": 56,
+    "label": 2,
+    "Tilt Compensated": 3,
+    "sensing element": 3,
+    "power supply": 3,
+    "output signal": 3,
+    "distance to obstacle": 1,
+    "Supported Protocols": 1,
+    "GPIO": 1,
+    "Analog Outputs(PWM)": 1,
+    "Package": 1,
+    "maximum dropout": 2,
+    "output voltage": 2,
+    "Scales": 1,
+    "Comm. Protocol": 2,
+    "Operating Voltage": 4,
+    "dark resistance @0.01lx": 1,
+    "light resistance @100lx": 1,
+    "luminance": 1,
+    "leg": 5,
+    "rgb": 9,
+    "features": 21,
+    "status": 1,
+    "Dimensions": 1,
+    "Lilypad": 2,
+    "Colors": 2,
+    "technology": 16,
+    "switch": 1,
+    "bit resolution": 1,
+    "sampling rate": 1,
+    "interface ": 1,
+    "Shield Size": 5,
+    "cpu": 6,
+    "ram": 2,
+    "accelerometer": 2,
+    "MP3": 3,
+    "Midi": 3,
+    "Max Output Current": 1,
+    "No. Motors": 1,
+    "ic": 2,
+    "storage": 1,
+    "part": 10,
+    "ch1 volts/div": 1,
+    "ch2 volts/div": 1,
+    "ch3 volts/div": 1,
+    "ch4 volts/div": 1,
+    "time/div": 1,
+    "horizontal position": 1,
+    "ch1 offset": 1,
+    "ch2 offset": 1,
+    "ch3 offset": 1,
+    "ch4 offset": 1,
+    "max input voltage": 1,
+    "track": 14,
+    "maximum resistance": 31,
+    "knob status": 30,
+    "number of pulses": 6,
+    "duty cycle": 1,
+    "offset voltage": 4,
+    "amplitude": 3,
+    "damping factor": 2,
+    "phase": 4,
+    "output connector": 1,
+    "input connector": 1,
+    "Wavelength": 1,
+    "Supply Current": 1,
+    "default state": 3,
+    "Default State": 4,
+    "Switching Circuit": 3,
+    "Steps": 1,
+    "Max LED Supply Voltage": 1,
+    "Channels": 1,
+    "Resistance": 75,
+    "bands": 2,
+    "tolerance": 11,
+    "frequencies": 1,
+    "form factor": 2,
+    "microcontroller": 2,
+    "Bandwidths": 1,
+    "logic family": 1,
+    "connectors": 36,
+    "function": 19,
+    "output": 8,
+    "target": 50,
+    "gender": 15,
+    "capacity": 4,
+    "rating": 1,
+    "digits": 6,
+    "segments": 9,
+    "characters": 5,
+    "has_switch": 2,
+    "poles": 1,
+    "throws": 1,
+    "interace": 1,
+    "mount": 2,
+    "wavelength": 2,
+    "fits": 1,
+    "max_current": 1,
+    "input": 4,
+    "curerrent": 1,
+    "input inductance": 2,
+    "output inductance": 2,
+    "input resistance": 2,
+    "output resistance": 2,
+    "gain": 1,
+    "axis": 33,
+    "sensitivity": 23,
+    "update": 1,
+    "range": 1,
+    "sensitvity": 1,
+    "vcc": 1,
+    "sensors": 1,
+    "shaft": 2,
+    "Stepper Type": 4,
+    "step angle": 2,
+    "detent torque": 2,
+    "holding torque": 2,
+    "I/O voltage": 1,
+    "Ink": 1,
+    "Resistance at 25°": 3,
+    "Thermistor Type": 3,
+    "categorie": 1,
+    "Tilt Mechanism": 1,
+    "max capacitance": 9,
+    "min capacitance": 9,
+    "Connector Shape": 1,
+    "headers": 14,
+    "Hardware PWM pins": 1,
+    "I/O pins": 1,
+    "CAN Bus ports": 1,
+    "I2C/TWI ports": 1,
+    "SPI ports": 1,
+    "series": 1,
+    "Analog input pins": 1,
+    "fritzpart version": 1,
+    "URL": 1,
+    "Regulated voltages": 1,
+    "Serial ports": 1,
+    "Supply voltage": 1,
+    "sex": 1,
+    "Track": 8,
+    "Sensing Area Diameter": 2,
+    "resistance@ dark": 2,
+    "resistance@ luminance": 2,
+    "doping": 2,
+    "Rated Voltage": 27,
+    "Capacitor Type": 17,
+    "Gender": 48,
+    "Hole Shape": 32,
+    "obsoletepackage": 10,
+    "forward voltage": 10,
+    "footprint": 80,
+    "Rated Power": 64
+  },
+  "connector_types": {
+    "male": 25332,
+    "female": 20199,
+    "pad": 542,
+    "unknown": 1
+  },
+  "layer_ids": {
+    "icon": 2571,
+    "breadboard": 2444,
+    "schematic": 2545,
+    "copper0": 1728,
+    "copper1": 2365,
+    "silkscreen": 2513,
+    "keepout": 202,
+    "soldermask": 203,
+    "outline": 202,
+    "breadboardbreadboard": 123,
+    "unknown": 41,
+    "silkscreen0": 20,
+    "board": 21,
+    "partimage": 16,
+    "silkscreen1": 1
+  },
+  "spice_elements": {
+    "spice": 175,
+    "line": 271,
+    "model": 103
+  },
+  "examples": {
+    "/module": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/author": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/title": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/label": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/date": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/url": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/tags": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/tags/tag": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/properties": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/properties/property": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp"
+    ],
+    "/module/description": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/iconView": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/iconView/layers": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/iconView/layers/layer": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/breadboardView": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/breadboardView/layers": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/breadboardView/layers/layer": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/schematicView": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/schematicView/layers": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/schematicView/layers/layer": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/pcbView": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/pcbView/layers": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/views/pcbView/layers/layer": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\3xAAA_Switchable_Battery_Pack_w_Bare_Wire_Connectors__d238f586aa178a4fdedc3c4b9fd923fe_CB.fzp",
+      "fritzing-parts\\contrib\\4xAA_Switchable_Battery_Pack_w_JST_connector__74f0f194e535f309bdb7f7b45398bd99_A4.fzp"
+    ],
+    "/module/connectors/connector": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors/connector/description": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors/connector/views": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors/connector/views/breadboardView": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors/connector/views/breadboardView/p": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors/connector/views/schematicView": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors/connector/views/schematicView/p": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors/connector/views/pcbView": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/connectors/connector/views/pcbView/p": [
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp",
+      "fritzing-parts\\contrib\\2.1mm_DC_Barrel_Jack__0d81611f192da410c39c2b4301ccb3cb_15.fzp"
+    ],
+    "/module/version": [
+      "fritzing-parts\\contrib\\9dof_90b10f11b218911f81b33f905eddb1f2_1_1D.fzp",
+      "fritzing-parts\\contrib\\Adafruit-_00a9cc1788281242feb97932486b36bf_13_23.fzp",
+      "fritzing-parts\\contrib\\Adafruit-_023e7e818b9f1f4a25bc7b8b8475500e_1_8E.fzp"
+    ],
+    "/module/buses": [
+      "fritzing-parts\\contrib\\9dof_90b10f11b218911f81b33f905eddb1f2_1_1D.fzp",
+      "fritzing-parts\\contrib\\Adafruit-_00a9cc1788281242feb97932486b36bf_13_23.fzp",
+      "fritzing-parts\\contrib\\Adafruit-_023e7e818b9f1f4a25bc7b8b8475500e_1_8E.fzp"
+    ],
+    "/module/buses/bus": [
+      "fritzing-parts\\contrib\\9dof_90b10f11b218911f81b33f905eddb1f2_1_1D.fzp",
+      "fritzing-parts\\contrib\\9dof_90b10f11b218911f81b33f905eddb1f2_1_1D.fzp",
+      "fritzing-parts\\contrib\\Adafruit-_00a9cc1788281242feb97932486b36bf_13_23.fzp"
+    ],
+    "/module/buses/bus/nodeMember": [
+      "fritzing-parts\\contrib\\9dof_90b10f11b218911f81b33f905eddb1f2_1_1D.fzp",
+      "fritzing-parts\\contrib\\9dof_90b10f11b218911f81b33f905eddb1f2_1_1D.fzp",
+      "fritzing-parts\\contrib\\9dof_90b10f11b218911f81b33f905eddb1f2_1_1D.fzp"
+    ],
+    "/module/property": [
+      "fritzing-parts\\core\\16-segment_display.fzp"
+    ],
+    "/module/taxonomy": [
+      "fritzing-parts\\core\\23LCV1024_1.fzp",
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp",
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_single.fzp"
+    ],
+    "/module/spice": [
+      "fritzing-parts\\core\\4 x AAA Battery Mount.fzp",
+      "fritzing-parts\\core\\4011_4_x_2_input_NAND_gate_multipart.fzp",
+      "fritzing-parts\\core\\4011_4_x_2_input_NAND_gate_single.fzp"
+    ],
+    "/module/spice/line": [
+      "fritzing-parts\\core\\4 x AAA Battery Mount.fzp",
+      "fritzing-parts\\core\\4 x AAA Battery Mount.fzp",
+      "fritzing-parts\\core\\4011_4_x_2_input_NAND_gate_multipart.fzp"
+    ],
+    "/module/schematic-subparts": [
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp",
+      "fritzing-parts\\core\\4011_4_x_2_input_NAND_gate_multipart.fzp",
+      "fritzing-parts\\core\\4070_4_x_2_input_XOR_gate_multipart.fzp"
+    ],
+    "/module/schematic-subparts/subpart": [
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp",
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp",
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp"
+    ],
+    "/module/schematic-subparts/subpart/connectors": [
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp",
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp",
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp"
+    ],
+    "/module/schematic-subparts/subpart/connectors/connector": [
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp",
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp",
+      "fritzing-parts\\core\\4001_4_x_2_input_NOR_gate_multipart.fzp"
+    ],
+    "/module/spice/model": [
+      "fritzing-parts\\core\\4011_4_x_2_input_NAND_gate_multipart.fzp",
+      "fritzing-parts\\core\\4011_4_x_2_input_NAND_gate_single.fzp",
+      "fritzing-parts\\core\\555timer.fzp"
+    ],
+    "/module/history": [
+      "fritzing-parts\\core\\7segment_13_an.fzp",
+      "fritzing-parts\\core\\7segment_13_cat.fzp",
+      "fritzing-parts\\core\\DIP_Relay_D31A_14fadb0_002.fzp"
+    ],
+    "/module/faction": [
+      "fritzing-parts\\core\\7segment_13_an.fzp",
+      "fritzing-parts\\core\\7segment_13_an.fzp",
+      "fritzing-parts\\core\\7segment_13_an.fzp"
+    ],
+    "/module/faction/off": [
+      "fritzing-parts\\core\\7segment_13_an.fzp",
+      "fritzing-parts\\core\\7segment_13_an.fzp",
+      "fritzing-parts\\core\\7segment_13_an.fzp"
+    ],
+    "/module/faction/on": [
+      "fritzing-parts\\core\\7segment_13_an.fzp",
+      "fritzing-parts\\core\\7segment_13_an.fzp",
+      "fritzing-parts\\core\\7segment_13_an.fzp"
+    ],
+    "/module/views/defaultUnits": [
+      "fritzing-parts\\core\\arduino-intel-galileo-half-pcb-shape.fzp",
+      "fritzing-parts\\core\\arduino-intel-galileo-pcb-shape.fzp",
+      "fritzing-parts\\core\\arduino-mega-r3-shield_one_layer.fzp"
+    ],
+    "/module/connectors/connector/erc": [
+      "fritzing-parts\\core\\battery-AA.fzp",
+      "fritzing-parts\\core\\battery-AA.fzp",
+      "fritzing-parts\\core\\breadboard.fzp"
+    ],
+    "/module/connectors/connector/erc/current": [
+      "fritzing-parts\\core\\battery-AA.fzp",
+      "fritzing-parts\\core\\battery-AA.fzp",
+      "fritzing-parts\\core\\dcpower_pulse.fzp"
+    ],
+    "/module/connectors/connector/erc/voltage": [
+      "fritzing-parts\\core\\battery-AA.fzp",
+      "fritzing-parts\\core\\dcpower_pulse.fzp",
+      "fritzing-parts\\core\\power_supply_dc_5.fzp"
+    ],
+    "/module/not-schematic-subparts": [
+      "fritzing-parts\\core\\lm358.fzp",
+      "fritzing-parts\\core\\SMD_lm358_SO.fzp"
+    ],
+    "/module/not-schematic-subparts/subpart": [
+      "fritzing-parts\\core\\lm358.fzp",
+      "fritzing-parts\\core\\lm358.fzp",
+      "fritzing-parts\\core\\lm358.fzp"
+    ],
+    "/module/not-schematic-subparts/subpart/connectors": [
+      "fritzing-parts\\core\\lm358.fzp",
+      "fritzing-parts\\core\\lm358.fzp",
+      "fritzing-parts\\core\\lm358.fzp"
+    ],
+    "/module/not-schematic-subparts/subpart/connectors/connector": [
+      "fritzing-parts\\core\\lm358.fzp",
+      "fritzing-parts\\core\\lm358.fzp",
+      "fritzing-parts\\core\\lm358.fzp"
+    ],
+    "/module/description/br": [
+      "fritzing-parts\\core\\PocketBeagle.fzp",
+      "fritzing-parts\\core\\PocketBeagle.fzp",
+      "fritzing-parts\\core\\PocketBeagle.fzp"
+    ],
+    "/module/faction/values": [
+      "fritzing-parts\\core\\potentiometer_slider_5.fzp"
+    ],
+    "/module/faction/values/start": [
+      "fritzing-parts\\core\\potentiometer_slider_5.fzp"
+    ],
+    "/module/faction/values/end": [
+      "fritzing-parts\\core\\potentiometer_slider_5.fzp"
+    ],
+    "/module/description/p": [
+      "fritzing-parts\\core\\PowerBoost 500C - Adafruit.fzp",
+      "fritzing-parts\\core\\SL-SHT-25-DIP_0764396493207601fe5d973e55dd9b62_13.fzp",
+      "fritzing-parts\\core\\SL-SHT-25-RealSize_4be6181ca26c416ea6944fbbfc5094eb_2.fzp"
+    ],
+    "/module/properties/url": [
+      "fritzing-parts\\core\\STM32_Nucleo_board.fzp"
+    ],
+    "/module/views/pcbView/label": [
+      "fritzing-parts\\obsolete\\artreeno.fzp",
+      "fritzing-parts\\obsolete\\controller_arduino_diecimila.fzp",
+      "fritzing-parts\\obsolete\\pcb-plain-150x200.fzp"
+    ],
+    "/module/creator": [
+      "fritzing-parts\\obsolete\\controller_arduino_diecimila.fzp"
+    ],
+    "/module/url2": [
+      "fritzing-parts\\obsolete\\PowerSupply-Lipo-v14.fzp"
+    ]
+  }
+}

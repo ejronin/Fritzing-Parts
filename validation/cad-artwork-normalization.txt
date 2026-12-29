@@ -1,0 +1,73 @@
+PASS: UNO-Q | 53.390 x 68.630 mm | 9 registered layers
+PASS: VENTUNO-Q | 100.050 x 160.050 mm | 9 registered layers
+
+VENTUNO warning at line 95563
+95548: 			(stroke
+95549: 				(width 0)
+95550: 				(type default)
+95551: 			)
+95552: 			(fill yes)
+95553: 			(layer "F.Fab")
+95554: 			(uuid "9278461d-47f4-40f7-92e2-552887734019")
+95555: 		)
+95556: 		(pad "" np_thru_hole circle
+95557: 			(at -10 1.496 270)
+95558: 			(size 0 0)
+95559: 			(drill 1.1)
+95560: 			(layers "*.Cu" "*.Mask")
+95561: 			(thermal_bridge_angle 90)
+95562: 			(uuid "d28dabe4-7dbc-4394-88b7-9aa019bd6fab")
+95563: 		)
+95564: 		(pad "" np_thru_hole circle
+95565: 			(at 10 1.496 270)
+95566: 			(size 0 0)
+95567: 			(drill 1.6)
+95568: 			(layers "*.Cu" "*.Mask")
+95569: 			(thermal_bridge_angle 90)
+95570: 			(uuid "d74a5384-dbe8-4417-ac48-733c6e2d3f97")
+95571: 		)
+95572: 		(pad "1" smd rect
+95573: 			(at -9.25 -3.779 270)
+95574: 			(size 0.3 1.55)
+95575: 			(layers "F.Cu" "F.Mask" "F.Paste")
+95576: 			(net "GND")
+95577: 			(solder_mask_margin 0.05)
+95578: 			(uuid "29beb6ee-3ab4-46bd-a275-b82552950ca0")
+
+VENTUNO warning at line 95571
+95556: 		(pad "" np_thru_hole circle
+95557: 			(at -10 1.496 270)
+95558: 			(size 0 0)
+95559: 			(drill 1.1)
+95560: 			(layers "*.Cu" "*.Mask")
+95561: 			(thermal_bridge_angle 90)
+95562: 			(uuid "d28dabe4-7dbc-4394-88b7-9aa019bd6fab")
+95563: 		)
+95564: 		(pad "" np_thru_hole circle
+95565: 			(at 10 1.496 270)
+95566: 			(size 0 0)
+95567: 			(drill 1.6)
+95568: 			(layers "*.Cu" "*.Mask")
+95569: 			(thermal_bridge_angle 90)
+95570: 			(uuid "d74a5384-dbe8-4417-ac48-733c6e2d3f97")
+95571: 		)
+95572: 		(pad "1" smd rect
+95573: 			(at -9.25 -3.779 270)
+95574: 			(size 0.3 1.55)
+95575: 			(layers "F.Cu" "F.Mask" "F.Paste")
+95576: 			(net "GND")
+95577: 			(solder_mask_margin 0.05)
+95578: 			(uuid "29beb6ee-3ab4-46bd-a275-b82552950ca0")
+95579: 		)
+95580: 		(pad "2" smd rect
+95581: 			(at -9 3.771 270)
+95582: 			(size 0.3 1.55)
+95583: 			(layers "F.Cu" "F.Mask" "F.Paste")
+95584: 			(net "NetC224_2")
+95585: 			(solder_mask_margin 0.05)
+95586: 			(uuid "e59312f2-376a-415c-ba20-896663bbfde6")
+
+PASS: CAD artwork normalization completed.
+Receipt: D:\Engineering\Fritzing-Parts\validation\cad-artwork-normalization.json
+Manufacturer CAD unchanged.
+Fritzing packages unchanged.

@@ -1,0 +1,461 @@
+
+=== UNO-Q ===
+Parsing 55,107,739 bytes
+{
+  "board": "UNO-Q",
+  "source_sha256": "01cd538c0680902b03110529de064a7270d603aa998f5bfe8f6ebe817d8cbf27",
+  "footprints": 2485,
+  "nets": 910,
+  "edge_cut_elements": 1,
+  "connector_candidates": 6,
+  "nonplated_hole_candidates": 10,
+  "component_counts": {
+    "OTHER": 1621,
+    "C": 379,
+    "D": 157,
+    "R": 212,
+    "SB": 10,
+    "SOC": 1,
+    "TP": 51,
+    "F": 1,
+    "JDIGITAL": 1,
+    "JCTL": 1,
+    "L": 8,
+    "U": 20,
+    "Y": 4,
+    "RT": 2,
+    "ANT": 1,
+    "JBTN": 1,
+    "QWIIC": 1,
+    "JUSB": 1,
+    "DRAM": 1,
+    "JSPI": 1,
+    "JANALOG": 1,
+    "PMIC": 1,
+    "Q": 5,
+    "JMEDIA": 1,
+    "JMISC": 1,
+    "MCU": 1,
+    "EMMC": 1
+  }
+}
+
+--- Connector candidates ---
+JDIGITAL1                                                          18 pads F.Cu
+JCTL1                                                              10 pads F.Cu
+QWIIC1                                                              6 pads F.Cu
+JUSB1                                                              32 pads F.Cu
+JANALOG1                                                           14 pads F.Cu
+JMEDIA1                                                            62 pads B.Cu
+
+--- Semiconductor candidates ---
+D27019             
+D27072             
+D27401             
+D27037             
+D26006             
+D27042             
+D27080             
+D27078             
+D27039             
+D27066             
+D27024             
+D27010             
+D27040             
+D27007             
+D26102             
+D26008             
+D27091             
+D27013             
+D27302             
+D27062             
+D27088             
+D27003             
+D27101             
+D26003             
+D27001             
+U3001              
+D27070             
+D27081             
+D27089             
+D27058             
+D27059             
+D27054             
+D27094             
+D27044             
+D27056             
+D27005             
+D27098             
+D27103             
+D27097             
+D27055             
+D27018             
+D27074             
+U2803              
+D27041             
+D26104             
+D27049             
+D26009             
+D27053             
+D27043             
+D27047             
+D27036             
+U2602              
+D27050             
+D27033             
+D27071             
+D27020             
+D27104             
+D27084             
+D27021             
+D27201             
+D27008             
+D27014             
+D27015             
+U2901              
+D27301             
+D27028             
+D27075             
+D27004             
+D27025             
+D27060             
+U3004              
+D27027             
+D27032             
+D27076             
+D27090             
+D27073             
+D27402             
+D27026             
+D27035             
+D27012             
+D27045             
+D27016             
+D27087             
+D27083             
+D27086             
+D26007             
+D27048             
+D27011             
+D27052             
+D27030             
+D27067             
+D27102             
+D27063             
+U2601              
+D27095             
+D27006             
+D27022             
+D27082             
+D26105             
+D27017             
+D27069             
+D27068             
+D27100             
+D26103             
+D27023             
+D27002             
+D27064             
+D26005             
+D27096             
+D27051             
+D27079             
+D27034             
+D27099             
+U2604              
+D26017             
+D27009             
+D27061             
+D27038             
+D27077             
+D27031             
+D27093             
+D27046             
+D27057             
+D27092             
+D27029             
+D27065             
+D27085             
+D26073             
+D26071             
+D26088             
+U2609              
+D26093             
+D26099             
+U2611              
+Q2708              
+D26051             
+Q2802              
+D26047             
+D26063             
+U2801              
+D26100             
+D26094             
+D26064             
+D26048             
+U2802              
+D26049             
+D26001             
+U1101              
+D26067             
+D26050             
+D26101             
+D26070             
+U2501              
+D2803              
+D26092             
+Q2801              
+D26201             
+D26066             
+U2612              
+D2802              
+D26072             
+D26089             
+D26046             
+Q2707              
+D26091             
+D26097             
+U2610              
+U2608              
+D26002             
+D26076             
+D26069             
+D2801              
+D26075             
+D26087             
+U2605              
+Q2709              
+U2607              
+D26090             
+U2606              
+D26065             
+D26074             
+U1102              
+
+=== VENTUNO-Q ===
+Parsing 26,064,955 bytes
+{
+  "board": "VENTUNO-Q",
+  "source_sha256": "ad2216011f7a79530243feec7716633a824705ecb286aaf9b44dfa7ca7f98d81",
+  "footprints": 1364,
+  "nets": 1149,
+  "edge_cut_elements": 12,
+  "connector_candidates": 18,
+  "nonplated_hole_candidates": 14,
+  "component_counts": {
+    "D": 101,
+    "C": 397,
+    "R": 531,
+    "LED": 104,
+    "U": 51,
+    "Y": 4,
+    "JSPI": 1,
+    "Q": 7,
+    "OTHER": 6,
+    "L": 21,
+    "DL": 6,
+    "H": 5,
+    "JDIGITAL": 1,
+    "Fiducial": 6,
+    "J": 12,
+    "PB": 2,
+    "MODULE": 1,
+    "JANALOG": 1,
+    "TP": 97,
+    "F": 4,
+    "JCTL": 1,
+    "JFAN": 1,
+    "JMISC": 1,
+    "LOVE": 1,
+    "JMEDIA": 1,
+    "JOMEGA": 1
+  }
+}
+
+--- Connector candidates ---
+JDIGITAL           20TW-994                                        18 pads F.Cu
+J3_2               TF31-22S-0.5SH(800)                             24 pads F.Cu
+J13                SM04B-SRSS-TB(LF)(SN)                            6 pads F.Cu
+J8                 DG127-5.0-05P-13-00Z(H)                          5 pads F.Cu
+JANALOG            20TW-995                                        14 pads F.Cu
+J10                MDT580M01001                                    71 pads F.Cu
+J5                 SHDT-2014-TS                                     3 pads F.Cu
+J7                 209B-DA12                                       22 pads F.Cu
+J4                 19PF-P3-S297                                    25 pads F.Cu
+U24                TUSB7340RKMR                                   105 pads F.Cu
+JCTL               20TW-638                                        10 pads F.Cu
+J3_1               TF31-22S-0.5SH(800)                             24 pads F.Cu
+J6                 23TW-018                                        40 pads F.Cu
+J1                 CX90B2-24P                                      30 pads F.Cu
+J2                 TRJT9010A98NL                                   21 pads F.Cu
+J3_3               TF31-22S-0.5SH(800)                             24 pads F.Cu
+JMEDIA             CSEC202-3002A001C1AF                            60 pads B.Cu
+JOMEGA             CSEC202-5002A001C1AF                           100 pads B.Cu
+
+--- Semiconductor candidates ---
+D10_1              DF2B7ASL,L3F
+D74                RCLAMP0524PATCT
+D10_3              DF2B7ASL,L3F
+U33_2              TXS0108ERKSR
+D16                RCLAMP0524PATCT
+Q4                 2N7002DW-7-F
+U11                MPQ4371GVE-1001-AECC901-Z
+U20                INA232AIDDFR
+D11_3              DF2B7ASL,L3F
+D61                DF2B7ASL,L3F
+D15_3              DF2B7ASL,L3F
+U27_4              MP5077GG-Z
+D79                RCLAMP0524PATCT
+D8_2               RCLAMP0524PATCT
+D62                DF2B7ASL,L3F
+Q5                 SQS414CENW-T1_GE3
+D64                DF2B7ASL,L3F
+U16                MPQ2179GQHE-AEC1-C901-Z
+D69                DF2B7ASL,L3F
+Q7                 2N7002DW-7-F
+U21_3              TXS0104ERUTR
+Q2                 SQS414CENW-T1_GE3
+D27                DF2B7ASL,L3F
+U17                MPQ2179GQHE-AEC1-C901-Z
+U15                KTS1900GXAA-TA
+D78                RCLAMP0524PATCT
+D10_2              DF2B7ASL,L3F
+U1                 QCA8081
+D42                DF2B7ASL,L3F
+U33_3              TXS0108ERKSR
+D76                RCLAMP0524PATCT
+D29                RCLAMP0524PATCT
+D63                DF2B7ASL,L3F
+D13                RCLAMP0524PATCT
+U22                ADV7535BCBZ-RL
+U32                SN74LVC1G07DRLR
+D77                RCLAMP0524PATCT
+D33                DF2B7ASL,L3F
+D70                DF2B7ASL,L3F
+D8_1               RCLAMP0524PATCT
+D81                DF2B7ASL,L3F
+D82                DF2B7ASL,L3F
+U27_2              MP5077GG-Z
+D30                RCLAMP0524PATCT
+U13                MPQ4371GVE-1001-AECC901-Z
+D7_2               RCLAMP0524PATCT
+U10_3              TS3DV642A0RUAR
+D80                DF2B7ASL,L3F
+U28                SGM3157YC6/TR
+D8_3               RCLAMP0524PATCT
+D11_1              DF2B7ASL,L3F
+D72                RCLAMP0524PATCT
+D11_2              DF2B7ASL,L3F
+U24                TUSB7340RKMR
+D6_1               RCLAMP0524PATCT
+D15_2              DF2B7ASL,L3F
+D71                DF2B7ASL,L3F
+U19                SN74LVC1G07DRLR
+Q6                 SQS414CENW-T1_GE3
+D28                RCLAMP0524PATCT
+D7_1               RCLAMP0524PATCT
+D31                RCLAMP0524PATCT
+U31                SN74LVC1G07DRLR
+U21_4              TXS0104ERUTR
+D73                RCLAMP0524PATCT
+D32                RCLAMP0524PATCT
+D65                DF2B7ASL,L3F
+U21_1              TXS0104ERUTR
+D34                DF2B7ASL,L3F
+U35                SN74LVC1G07DRLR
+D14                RCLAMP0524PATCT
+D7_3               RCLAMP0524PATCT
+D15_1              DF2B7ASL,L3F
+U25                SN74LVC1G07DRLR
+U21_2              TXS0104ERUTR
+D66                DF2B7ASL,L3F
+U36                SN74LVC1G07DRLR
+U10_2              TS3DV642A0RUAR
+D41                DF2B7ASL,L3F
+D6_2               RCLAMP0524PATCT
+U34                PI7C9X2G304EV
+D75                RCLAMP0524PATCT
+D67                DF2B7ASL,L3F
+U4                 LTC6993CDCB-1#TRMPBF
+U27_3              MP5077GG-Z
+D6_3               RCLAMP0524PATCT
+D35                DF2B7ASL,L3F
+U6                 TMUXHS4446RETT
+D40                DF2B7ASL,L3F
+U33_4              TXS0108ERKSR
+U10_1              TS3DV642A0RUAR
+Q1                 SQS414CENW-T1_GE3
+U14                MPQ4371GVE-1001-AECC901-Z
+U29                KTS1900GXAA-TA
+D9                 SX34_R1_00001
+U3                 STM32H5F5LJH7Q
+D3                 SX34_R1_00001
+D44                SX34_R1_00001
+D106               DF2B7ASL,L3F
+D37                SMBJ24CA
+D17                DF2B7ASL,L3F
+D102               RCLAMP0524PATCT
+U27_5              MP5077GG-Z
+U5                 CYPD6129-52LQXI
+D2                 SMBJ24CA
+U33_1              TXS0108ERKSR
+U27_6              MP5077GG-Z
+D97                RCLAMP0524PATCT
+D21                DF2B7ASL,L3F
+D36                RCLAMP0524PATCT
+U2                 MX25UW25345GXDI00-TR
+U27_1              MP5077GG-Z
+D96                RCLAMP0524PATCT
+D39                RCLAMP0524PATCT
+U26                LMR51440SDRRR
+D20                RCLAMP0524PATCT
+U23                MAX98091ETM+T
+U9                 SN74LVC1G07DRLR
+D87                DF2B7ASL,L3F
+D99                DF2B7ASL,L3F
+D23                PJGBLC24C-AU_R1_000A1
+D18                RCLAMP0524PATCT
+D95                RCLAMP0524PATCT
+D89                DF2B7ASL,L3F
+D86                DF2B7ASL,L3F
+D24                DF2B7ASL,L3F
+U30                MP2013GG-Z
+D12                DF2B7ASL,L3F
+U33_5              TXS0108ERKSR
+D98                DF2B7ASL,L3F
+D84                DF2B7ASL,L3F
+D91                RCLAMP0524PATCT
+D101               RCLAMP0524PATCT
+Q3                 2N7002DW-7-F
+U18                MP20312GTF-0000
+U8                 SN74LVC1G07DRLR
+D22                PJGBLC24C-AU_R1_000A1
+D26                RCLAMP0524PATCT
+D90                RCLAMP0524PATCT
+D83                DF2B7ASL,L3F
+D103               RCLAMP0524PATCT
+D85                DF2B7ASL,L3F
+D25                RCLAMP0524PATCT
+D92                RCLAMP0524PATCT
+D104               RCLAMP0524PATCT
+D105               RCLAMP0524PATCT
+U12                NFA725B
+D38                RCLAMP0524PATCT
+U21_5              TXS0104ERUTR
+D5                 SMBJ24CA
+D4                 SX34_R1_00001
+D93                RCLAMP0524PATCT
+D94                RCLAMP0524PATCT
+D43                SMBJ24CA
+D1                 PJGBLC24C-AU_R1_000A1
+D19                RCLAMP0524PATCT
+D88                DF2B7ASL,L3F
+D100               DF2B7ASL,L3F
+U7                 ATA6563-GBQW1
+
+=== EXTRACTION SUMMARY ===
+UNO-Q: 2485 footprints, 910 nets, 6 connector candidates
+VENTUNO-Q: 1364 footprints, 1149 nets, 18 connector candidates
+No Fritzing packages modified.
+No new components installed.
+PASS: Extraction completed.

@@ -1,0 +1,936 @@
+{
+  "status": "PASS",
+  "backup": "D:\\Engineering\\Fritzing-Parts\\rollback\\fritzing-publish-20261229T184116688108Z",
+  "components": [
+    {
+      "moduleId": "fcc.arduino.tpx00241.system.v1",
+      "title": "Arduino USB-C Hub (8 in 1)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.tpx00241.system.v1\\fcc_arduino_tpx00241_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_arduino_tpx00241_system.fzpz",
+      "package_sha256": "187b2c9ab02de9b89aaa2a3b69c83926cbfc4110d2531fb4c27b4f24172303ae",
+      "connectors": 9
+    },
+    {
+      "moduleId": "fcc.arduino.uno_q.2gb.system.v1",
+      "title": "Arduino UNO Q 2GB (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.uno_q.2gb.system.v1\\fcc_arduino_uno_q_2gb_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_arduino_uno_q_2gb_system.fzpz",
+      "package_sha256": "0940b29403cce7309c363301a96db03bd95ac169e1a43abce91ce201c6b3698c",
+      "connectors": 52
+    },
+    {
+      "moduleId": "fcc.arduino.uno_q.4gb.system.v1",
+      "title": "Arduino UNO Q 4GB (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.uno_q.4gb.system.v1\\fcc_arduino_uno_q_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_arduino_uno_q_system.fzpz",
+      "package_sha256": "09ce6b96fce37156736ec88d5e57dccdaa3c2a90731763dc992cc00661dbc63b",
+      "connectors": 52
+    },
+    {
+      "moduleId": "fcc.arduino.ventuno_q.system.v1",
+      "title": "Arduino VENTUNO Q (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.ventuno_q.system.v1\\fcc_arduino_ventuno_q_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_arduino_ventuno_q_system.fzpz",
+      "package_sha256": "f0af7ffdeedd1c053a4190e4902d313d9aabfa26af18a3089dfcd74db7b2629f",
+      "connectors": 128
+    },
+    {
+      "moduleId": "fcc.fcc_as7343_qwiic.system.v1",
+      "title": "SparkFun AS7343 Qwiic (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.fcc_as7343_qwiic.system.v1\\fcc_as7343_qwiic_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_as7343_qwiic_system.fzpz",
+      "package_sha256": "3765e814cf31f3c632a8e61915d1bb746612a9982d46002ada2f555923d31f62",
+      "connectors": 8
+    },
+    {
+      "moduleId": "fcc.monkmakes.00099_mosfetti_system.v1",
+      "title": "MonkMakes Mosfetti - System",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.monkmakes.00099_mosfetti_system.v1\\fcc_generic_00099_mosfetti_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_00099_mosfetti_system_v1.fzpz",
+      "package_sha256": "5795dac7c87a1fe6a9fd7dcfd91e345e66ca0152842b01b90a8f022ab442be5d",
+      "connectors": 3
+    },
+    {
+      "moduleId": "fcc.schurter.0034_2516_functional.v1",
+      "title": "SCHURTER FSM 0034.2516 - 1 A",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.schurter.0034_2516_functional.v1\\fcc_generic_0034_2516_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_0034_2516_functional_v1.fzpz",
+      "package_sha256": "3c578ebd2563fc245eaa45b552afbe437ef2866fecaf1404581b5983b77c5e1e",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.schurter.0034_2522_functional.v1",
+      "title": "SCHURTER FSM 0034.2522 - 4 A",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.schurter.0034_2522_functional.v1\\fcc_generic_0034_2522_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_0034_2522_functional_v1.fzpz",
+      "package_sha256": "1ab52ac93f2de55480f4c665a4ec6572af8ae89a8ed9b1c95acb72b979d18a36",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.adafruit.1429_tlc5947_functional.v1",
+      "title": "Adafruit 1429 TLC5947 24-Channel LED Driver",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.adafruit.1429_tlc5947_functional.v1\\fcc_generic_1429_tlc5947_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_1429_tlc5947_functional_v1.fzpz",
+      "package_sha256": "6da702aaccca1471400a8249ecb6c47f487773f22130a0ef5e26efbedc2e698f",
+      "connectors": 31
+    },
+    {
+      "moduleId": "fcc.onsemi.1n5408g_functional.v1",
+      "title": "onsemi 1N5408G Rectifier Diode",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.onsemi.1n5408g_functional.v1\\fcc_generic_1n5408g_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_1n5408g_functional_v1.fzpz",
+      "package_sha256": "54ce8ee3c4ff5ed90c9b3082ef1fe515504385be3f20c1806af46babafb6d208",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.wago.221_415_functional.v1",
+      "title": "WAGO 221-415 Five-Way Splicing Connector",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.wago.221_415_functional.v1\\fcc_generic_221_415_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_221_415_functional_v1.fzpz",
+      "package_sha256": "b09053af27de5b33358c7ab086a17511118af9993199d405967e523585994726",
+      "connectors": 5
+    },
+    {
+      "moduleId": "fcc.adafruit.2963_neopixel_strip_functional.v1",
+      "title": "Adafruit 2963 Mini Skinny NeoPixel Strip",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.adafruit.2963_neopixel_strip_functional.v1\\fcc_generic_2963_neopixel_strip_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_2963_neopixel_strip_functional_v1.fzpz",
+      "package_sha256": "66c9812455192561977096d54f385f5d51d36015bb7f7cf2e22004f345fa966c",
+      "connectors": 6
+    },
+    {
+      "moduleId": "fcc.littelfuse.297_series_1a_functional.v1",
+      "title": "Littelfuse 297 Series MINI Fuse - 1 A",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.littelfuse.297_series_1a_functional.v1\\fcc_generic_297_series_1a_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_297_series_1a_functional_v1.fzpz",
+      "package_sha256": "0bd9bbe7a41cbeb5c4f74b63335da30eea68261bdd13ed4c6f36fa598dcdea23",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.littelfuse.297_series_2a_functional.v1",
+      "title": "Littelfuse 297 Series MINI Fuse - 2 A",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.littelfuse.297_series_2a_functional.v1\\fcc_generic_297_series_2a_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_297_series_2a_functional_v1.fzpz",
+      "package_sha256": "10de30637b12bd9050629092ee9b7876f47e7e06a0f762ceed4ed8beb4d6d96b",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.littelfuse.297_series_5a_functional.v1",
+      "title": "Littelfuse 297 Series MINI Fuse - 5 A",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.littelfuse.297_series_5a_functional.v1\\fcc_generic_297_series_5a_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_297_series_5a_functional_v1.fzpz",
+      "package_sha256": "e64ad33649a2f281881106ef0f02ed016b95a90570d906a7e1ad2e8956fe8746",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.schurter.3101_0015_fpg1_functional.v1",
+      "title": "SCHURTER FPG1 3101.0015 Panel Fuseholder",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.schurter.3101_0015_fpg1_functional.v1\\fcc_generic_3101_0015_fpg1_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_3101_0015_fpg1_functional_v1.fzpz",
+      "package_sha256": "af1d5a9bbff3df8bde82e0481944f25109f3b87216ffb82a1e6e15c9cbc1b737",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.keystone.3544_2_functional.v1",
+      "title": "Keystone 3544-2 MINI Blade Fuseholder",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.keystone.3544_2_functional.v1\\fcc_generic_3544_2_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_3544_2_functional_v1.fzpz",
+      "package_sha256": "9af6161f1bf0d671dbae62dedd5a8da03be12cb7818bd70d78771805c1a65d15",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.pololu.4944_functional.v1",
+      "title": "Pololu 4944 9V Boost Regulator",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.pololu.4944_functional.v1\\fcc_generic_4944_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_4944_functional_v1.fzpz",
+      "package_sha256": "6da6dead76f11aa69c99eb3992f1d576908f75f6978e159304d545de86095e3f",
+      "connectors": 3
+    },
+    {
+      "moduleId": "fcc.generic.ac_power_strip_6.v1",
+      "title": "AC Power Strip - Six Outlets",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ac_power_strip_6.v1\\fcc_generic_ac_power_strip_6_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ac_power_strip_6_v1.fzpz",
+      "package_sha256": "13a20e8e2578b0320c318de72a6a594931356f77d6347f46bd4bcff8c8822842",
+      "connectors": 7
+    },
+    {
+      "moduleId": "fcc.generic.ac_wall_outlet.v1",
+      "title": "AC Wall Outlet - NEMA 5-15R",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ac_wall_outlet.v1\\fcc_generic_ac_wall_outlet_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ac_wall_outlet_v1.fzpz",
+      "package_sha256": "3857ab61bf79125a85b5660ff86da74e6b1108cf3b50c8858d29fd47c14c9968",
+      "connectors": 1
+    },
+    {
+      "moduleId": "fcc.kingbright.apt1608lseck_j3_prv_functional.v1",
+      "title": "Kingbright APT1608LSECK/J3-PRV - Red SMD LED",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.kingbright.apt1608lseck_j3_prv_functional.v1\\fcc_generic_apt1608lseck_j3_prv_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_apt1608lseck_j3_prv_functional_v1.fzpz",
+      "package_sha256": "47801e5ad317d222dd7d75482e50bed08919ea8507b4276dd782ac6cd938533a",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.kingbright.apt1608qwf_d_functional.v1",
+      "title": "Kingbright APT1608QWF/D - White SMD LED",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.kingbright.apt1608qwf_d_functional.v1\\fcc_generic_apt1608qwf_d_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_apt1608qwf_d_functional_v1.fzpz",
+      "package_sha256": "c6fa89bdc32324bec95e4ac7f2c9df3e8405a1493ee1c5d00e330efdb161df43",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.kingbright.aptd1608lzgck_functional.v1",
+      "title": "Kingbright APTD1608LZGCK - Green SMD LED",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.kingbright.aptd1608lzgck_functional.v1\\fcc_generic_aptd1608lzgck_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_aptd1608lzgck_functional_v1.fzpz",
+      "package_sha256": "49e03b394773b6b447c83d87328a87d56191276f9571b317d68086f936b4cd18",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.jst.b10b_ph_k_s_functional.v1",
+      "title": "JST B10B-PH-K-S(LF)(SN) Header",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.jst.b10b_ph_k_s_functional.v1\\fcc_generic_b10b_ph_k_s_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_b10b_ph_k_s_functional_v1.fzpz",
+      "package_sha256": "b2c6d7ffbbac094c6237adf1106565792d356c4ef9de89378dac462beaf5fa9f",
+      "connectors": 10
+    },
+    {
+      "moduleId": "fcc.jst.b2b_ph_k_s_functional.v1",
+      "title": "JST B2B-PH-K-S(LF)(SN) Header",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.jst.b2b_ph_k_s_functional.v1\\fcc_generic_b2b_ph_k_s_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_b2b_ph_k_s_functional_v1.fzpz",
+      "package_sha256": "37021e18187eb4970fd121ad7ccec748b787dd8720551d3b992a67a541914043",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.jst.b3b_ph_k_s_functional.v1",
+      "title": "JST B3B-PH-K-S(LF)(SN) Header",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.jst.b3b_ph_k_s_functional.v1\\fcc_generic_b3b_ph_k_s_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_b3b_ph_k_s_functional_v1.fzpz",
+      "package_sha256": "a83af4c13946179f4e1bf05e5d0c3d015ea996f7cda0b276d3279aec233242f2",
+      "connectors": 3
+    },
+    {
+      "moduleId": "fcc.jst.b4b_ph_k_s_functional.v1",
+      "title": "JST B4B-PH-K-S(LF)(SN) Header",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.jst.b4b_ph_k_s_functional.v1\\fcc_generic_b4b_ph_k_s_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_b4b_ph_k_s_functional_v1.fzpz",
+      "package_sha256": "b215b664633ba1db0f4b93b2d8983914331b0d62fcaa1263010eba60af6087ea",
+      "connectors": 4
+    },
+    {
+      "moduleId": "fcc.jst.b5b_ph_k_s_functional.v1",
+      "title": "JST B5B-PH-K-S(LF)(SN) Header",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.jst.b5b_ph_k_s_functional.v1\\fcc_generic_b5b_ph_k_s_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_b5b_ph_k_s_functional_v1.fzpz",
+      "package_sha256": "07708f8e051a4c958ceccd58ae6c3ccffe3999dc54ac00b8e8cc951ce5d185d2",
+      "connectors": 5
+    },
+    {
+      "moduleId": "fcc.vetco.ces_32_1018_disconnect_functional.v1",
+      "title": "Vetco CES-32-1018 Pump Service Disconnect",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.vetco.ces_32_1018_disconnect_functional.v1\\fcc_generic_ces_32_1018_disconnect_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ces_32_1018_disconnect_functional_v1.fzpz",
+      "package_sha256": "03a3e0bb6f0a41f30684abd1c89ee1b1fafadb031f838e0361e38d5c1254412b",
+      "connectors": 4
+    },
+    {
+      "moduleId": "fcc.yageo.cfr_25jb_52_1k_functional.v1",
+      "title": "Yageo CFR-25JB-52-1K - 1000 Ohm",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.yageo.cfr_25jb_52_1k_functional.v1\\fcc_generic_cfr_25jb_52_1k_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_cfr_25jb_52_1k_functional_v1.fzpz",
+      "package_sha256": "a3e010d42e44de12c5cabe88b0f309c2bad419978973c43991599f1e31c84ed6",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.yageo.cfr_25jb_52_330r_functional.v1",
+      "title": "Yageo CFR-25JB-52-330R - 330 Ohm",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.yageo.cfr_25jb_52_330r_functional.v1\\fcc_generic_cfr_25jb_52_330r_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_cfr_25jb_52_330r_functional_v1.fzpz",
+      "package_sha256": "bc53b9362c291040294e6ae800509f303883ece921bf1b82fa51109546a1a0d4",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.cooling_fan_2wire.v1",
+      "title": "Cooling Fan - 2 Wire",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.cooling_fan_2wire.v1\\fcc_generic_cooling_fan_2wire_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_cooling_fan_2wire_v1.fzpz",
+      "package_sha256": "9760db290c5f428f7cb0259bf5790c62b549fd806f8a10d0689fe7bef3f00123",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.cooling_fan_3wire.v1",
+      "title": "Cooling Fan - 3 Wire",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.cooling_fan_3wire.v1\\fcc_generic_cooling_fan_3wire_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_cooling_fan_3wire_v1.fzpz",
+      "package_sha256": "847c57ebcb36fec9261edcb5f5d8ab37060bc2e49d8fc90fdc7b61eccd71f005",
+      "connectors": 3
+    },
+    {
+      "moduleId": "fcc.generic.cooling_fan_4wire.v1",
+      "title": "Cooling Fan - 4 Wire",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.cooling_fan_4wire.v1\\fcc_generic_cooling_fan_4wire_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_cooling_fan_4wire_v1.fzpz",
+      "package_sha256": "420bbaf93613c9edf219daefbe456d7544cee2b665cfe82ab2ce42035c6c43eb",
+      "connectors": 4
+    },
+    {
+      "moduleId": "fcc.panasonic.eeu_fr1a102_functional.v1",
+      "title": "Panasonic EEU-FR1A102 1000uF 10V Capacitor",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.panasonic.eeu_fr1a102_functional.v1\\fcc_generic_eeu_fr1a102_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_eeu_fr1a102_functional_v1.fzpz",
+      "package_sha256": "9296a35b08d904dc0070b0355381bb89010417341dd9f4cae2104741b9d5de39",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.waveshare.esp32_p4_86_panel_2ro_functional.v1",
+      "title": "Waveshare ESP32-P4-86-Panel-ETH-2RO",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.waveshare.esp32_p4_86_panel_2ro_functional.v1\\fcc_generic_esp32_p4_86_panel_2ro_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_esp32_p4_86_panel_2ro_functional_v1.fzpz",
+      "package_sha256": "4fcc0ac2df89381813513ebfe9da6092d30c4f98647200a112ba12cdec4c1d76",
+      "connectors": 8
+    },
+    {
+      "moduleId": "fcc.dfrobot.fit0563_functional.v1",
+      "title": "DFRobot FIT0563 DC Pump",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.dfrobot.fit0563_functional.v1\\fcc_generic_fit0563_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_fit0563_functional_v1.fzpz",
+      "package_sha256": "01f55ea04889adb4b8ab69a7cb60942d693620aa9eaa344e6c4201ebb7cb7389",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.fuse_5x20.v1",
+      "title": "Cartridge Fuse - 5 x 20 mm",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.fuse_5x20.v1\\fcc_generic_fuse_5x20_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_fuse_5x20_v1.fzpz",
+      "package_sha256": "08eb56ca9d4f49a2981b583a5569726e9cf4edfb8f8d1a7cb3671ed0f9e157ff",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.fuse_mini_blade.v1",
+      "title": "MINI Blade Fuse - Generic",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.fuse_mini_blade.v1\\fcc_generic_fuse_mini_blade_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_fuse_mini_blade_v1.fzpz",
+      "package_sha256": "9916043135f81fac9a3cc477378bce0069a18446c8b93e9ba37a36d50ecaa742",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.fuseholder_mini_blade.v1",
+      "title": "MINI Blade Fuseholder - Vertical",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.fuseholder_mini_blade.v1\\fcc_generic_fuseholder_mini_blade_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_fuseholder_mini_blade_v1.fzpz",
+      "package_sha256": "3abef0d4b8b2c5071f1cebb8b4ee8d93aa19963c54a1ff8f4dc3968560366800",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.fuseholder_panel_5x20.v1",
+      "title": "Panel Fuseholder - 5 x 20 mm",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.fuseholder_panel_5x20.v1\\fcc_generic_fuseholder_panel_5x20_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_fuseholder_panel_5x20_v1.fzpz",
+      "package_sha256": "b1e5239fdb50a019ca17b7a439a8ee5d4d01ac552a94cc25969bf98b23714868",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.i2c_mux_8_system.v1",
+      "title": "I2C Multiplexer - Eight Channel (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.i2c_mux_8_system.v1\\fcc_generic_i2c_mux_8_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_i2c_mux_8_system_v1.fzpz",
+      "package_sha256": "2f22c9241bdf69c12dcee2ccf1a4ae138d61b66cdd291e0a487745840614f108",
+      "connectors": 9
+    },
+    {
+      "moduleId": "fcc.generic.idc_ribbon_10p.v1",
+      "title": "IDC GPIO Ribbon Cable - 10 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.idc_ribbon_10p.v1\\fcc_generic_idc_ribbon_10p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_idc_ribbon_10p_v1.fzpz",
+      "package_sha256": "9a6122807c01dd1ddbadaaec3764b981d6379ff257661928ac71171a244de5b5",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.idc_ribbon_14p.v1",
+      "title": "IDC GPIO Ribbon Cable - 14 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.idc_ribbon_14p.v1\\fcc_generic_idc_ribbon_14p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_idc_ribbon_14p_v1.fzpz",
+      "package_sha256": "7b1eb3a6efaea7040030244d4eb95340ec3e06be72c18b0099b56a8db5024aaa",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.idc_ribbon_18p.v1",
+      "title": "IDC GPIO Ribbon Cable - 18 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.idc_ribbon_18p.v1\\fcc_generic_idc_ribbon_18p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_idc_ribbon_18p_v1.fzpz",
+      "package_sha256": "0e5aacb1222817232dfe8463d1c08da09998035fa0f4b8fefbb3ec6120c5214f",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.idc_ribbon_40p.v1",
+      "title": "IDC GPIO Ribbon Cable - 40 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.idc_ribbon_40p.v1\\fcc_generic_idc_ribbon_40p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_idc_ribbon_40p_v1.fzpz",
+      "package_sha256": "a9b7c34ddb0f84b8007888cc64e806086438a47677666f63d3c9d00de7470caf",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.idc_ribbon_6p.v1",
+      "title": "IDC GPIO Ribbon Cable - 6 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.idc_ribbon_6p.v1\\fcc_generic_idc_ribbon_6p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_idc_ribbon_6p_v1.fzpz",
+      "package_sha256": "fe37e7248a74bac20956c2c870240a253bee6e255b84e0a47c535b70846aaebb",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.iec_c13_power_cord.v1",
+      "title": "AC Power Cord - NEMA 5-15P to IEC C13",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.iec_c13_power_cord.v1\\fcc_generic_iec_c13_power_cord_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_iec_c13_power_cord_v1.fzpz",
+      "package_sha256": "bb767f066754ab97d397900623bce4246c33d52ace389e6cea63f815290f5844",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.jxct.jxbs_3001_level_functional.v1",
+      "title": "JXCT JXBS-3001-Level RS485 Sensor",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.jxct.jxbs_3001_level_functional.v1\\fcc_generic_jxbs_3001_level_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_jxbs_3001_level_functional_v1.fzpz",
+      "package_sha256": "a149e442ad0b77adcd4dde0381c99146e18e25234fb74bea53902c2f321342ec",
+      "connectors": 4
+    },
+    {
+      "moduleId": "fcc.generic.lever_distribution_5.v1",
+      "title": "Lever Wire Distribution Connector - Five Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.lever_distribution_5.v1\\fcc_generic_lever_distribution_5_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_lever_distribution_5_v1.fzpz",
+      "package_sha256": "49edfc6077f3de8e46684a306e21f2c29273070b7ae1d1ce9ea4f24f1b465718",
+      "connectors": 5
+    },
+    {
+      "moduleId": "fcc.generic.m2_storage_2230_system.v1",
+      "title": "M.2 Storage Module - 2230 (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.m2_storage_2230_system.v1\\fcc_generic_m2_storage_2230_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_m2_storage_2230_system_v1.fzpz",
+      "package_sha256": "f468c42ca4f62485ddfacf4a2c9845dfea9eb3aaf940b3984aaab8bdabb62cc7",
+      "connectors": 1
+    },
+    {
+      "moduleId": "fcc.generic.m2_storage_2242_system.v1",
+      "title": "M.2 Storage Module - 2242 (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.m2_storage_2242_system.v1\\fcc_generic_m2_storage_2242_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_m2_storage_2242_system_v1.fzpz",
+      "package_sha256": "5f31de571eef121eb49eaa09001f980cdb3af2673380bf5c352812ee09eb13fa",
+      "connectors": 1
+    },
+    {
+      "moduleId": "fcc.generic.m2_storage_2280_system.v1",
+      "title": "M.2 Storage Module - 2280 (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.m2_storage_2280_system.v1\\fcc_generic_m2_storage_2280_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_m2_storage_2280_system_v1.fzpz",
+      "package_sha256": "647be48044cce50072b3555fd64e6e373ff3be9846f24ada4ea0d3f0aaf97267",
+      "connectors": 1
+    },
+    {
+      "moduleId": "fcc.bourns.mf_r025_functional.v1",
+      "title": "Bourns MF-R025 Resettable PTC Fuse",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.bourns.mf_r025_functional.v1\\fcc_generic_mf_r025_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_mf_r025_functional_v1.fzpz",
+      "package_sha256": "6af3df7a3845d731021f35f84d005e6ec000f72f6faea34e9853983fd4c16953",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.microsd_card_system.v1",
+      "title": "microSD Memory Card (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.microsd_card_system.v1\\fcc_generic_microsd_card_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_microsd_card_system_v1.fzpz",
+      "package_sha256": "6e7b862d3e33e58e6a7550f7914b44a3ab712cebe9fcd27729755bfdd6e41f0b",
+      "connectors": 1
+    },
+    {
+      "moduleId": "fcc.arduino.nano_every_abx00028_functional.v1",
+      "title": "Arduino Nano Every ABX00028",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.arduino.nano_every_abx00028_functional.v1\\fcc_generic_nano_every_abx00028_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_nano_every_abx00028_functional_v1.fzpz",
+      "package_sha256": "64dcf27f8751457fae9594d63989cd77d44b87ea60a7f3fad03e6a31404b4226",
+      "connectors": 30
+    },
+    {
+      "moduleId": "fcc.generic.navigation_switch_5way.v1",
+      "title": "Five-Way Navigation Switch",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.navigation_switch_5way.v1\\fcc_generic_navigation_switch_5way_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_navigation_switch_5way_v1.fzpz",
+      "package_sha256": "d23911a92d0aa221608218f906a012e285fcfe9e15eff95b58968dc110b97133",
+      "connectors": 6
+    },
+    {
+      "moduleId": "fcc.bourns.pec11r_4220f_s0024_functional.v1",
+      "title": "Bourns PEC11R-4220F-S0024 Encoder",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.bourns.pec11r_4220f_s0024_functional.v1\\fcc_generic_pec11r_4220f_s0024_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_pec11r_4220f_s0024_functional_v1.fzpz",
+      "package_sha256": "8f9c161de882bbd56f2470daa8510623b18e3bc225895eb41898d10a541e3497",
+      "connectors": 5
+    },
+    {
+      "moduleId": "fcc.generic.ph_cable_10p.v1",
+      "title": "PH-Compatible Cable - 10 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_cable_10p.v1\\fcc_generic_ph_cable_10p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_cable_10p_v1.fzpz",
+      "package_sha256": "602c1371abf9c3c85ca60818e8610c964e7581f02b6b954ca58cf94ad2612f94",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.ph_cable_2p.v1",
+      "title": "PH-Compatible Cable - 2 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_cable_2p.v1\\fcc_generic_ph_cable_2p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_cable_2p_v1.fzpz",
+      "package_sha256": "746e1aacf19de28d7898723240cf851acc66c6dac770186ff892cca7bc58bbce",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.ph_cable_3p.v1",
+      "title": "PH-Compatible Cable - 3 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_cable_3p.v1\\fcc_generic_ph_cable_3p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_cable_3p_v1.fzpz",
+      "package_sha256": "a9dbdbefc1468d7917bface044e24a19af083fefd1b031a76980b3e07bb7651d",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.ph_cable_4p.v1",
+      "title": "PH-Compatible Cable - 4 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_cable_4p.v1\\fcc_generic_ph_cable_4p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_cable_4p_v1.fzpz",
+      "package_sha256": "30d33b9d7ec0c01aa0d307100c8a6fe0c9df7e9ffcd088fe45ef02b0fbd0c200",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.ph_cable_5p.v1",
+      "title": "PH-Compatible Cable - 5 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_cable_5p.v1\\fcc_generic_ph_cable_5p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_cable_5p_v1.fzpz",
+      "package_sha256": "806747854d16f8b71a24a993c2872f3f7cbf025847365ef1384b24eae108ad79",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.ph_header_10p.v1",
+      "title": "PH-Compatible Header - 10 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_header_10p.v1\\fcc_generic_ph_header_10p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_header_10p_v1.fzpz",
+      "package_sha256": "66b39bc9bbe6590a94fc419f77672b747ff3596c51efe2a479d3b9fcfce7c7a9",
+      "connectors": 10
+    },
+    {
+      "moduleId": "fcc.generic.ph_header_2p.v1",
+      "title": "PH-Compatible Header - 2 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_header_2p.v1\\fcc_generic_ph_header_2p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_header_2p_v1.fzpz",
+      "package_sha256": "99305a28139f722c4c33b1a710f134753f4f52df5b373fc4971605f85dddcad2",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.ph_header_3p.v1",
+      "title": "PH-Compatible Header - 3 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_header_3p.v1\\fcc_generic_ph_header_3p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_header_3p_v1.fzpz",
+      "package_sha256": "95e6badd5f12352c963a3aac19a0f0b83795452daf88a00efba8cae266fecbe5",
+      "connectors": 3
+    },
+    {
+      "moduleId": "fcc.generic.ph_header_4p.v1",
+      "title": "PH-Compatible Header - 4 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_header_4p.v1\\fcc_generic_ph_header_4p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_header_4p_v1.fzpz",
+      "package_sha256": "d91681f75d2524a07b2422e15199db91db8b7e28e3a15bfbf52de839e838df19",
+      "connectors": 4
+    },
+    {
+      "moduleId": "fcc.generic.ph_header_5p.v1",
+      "title": "PH-Compatible Header - 5 Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.ph_header_5p.v1\\fcc_generic_ph_header_5p_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_ph_header_5p_v1.fzpz",
+      "package_sha256": "9f6653e2f783d2a3e3d9bf682fc0e290954867ea4333268ff44e89ea909cc3ac",
+      "connectors": 5
+    },
+    {
+      "moduleId": "fcc.generic.pushbutton_no.v1",
+      "title": "Momentary Pushbutton - Normally Open",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.pushbutton_no.v1\\fcc_generic_pushbutton_no_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_pushbutton_no_v1.fzpz",
+      "package_sha256": "188a2c0b0367b2e9580dea81f8ea5e080c970fcffa6d00681b306ef600dead51",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.qwiic_hub_4_electrical.v1",
+      "title": "Qwiic-Compatible Passive Hub - 4 Port (Electrical)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.qwiic_hub_4_electrical.v1\\fcc_generic_qwiic_hub_4_electrical_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_qwiic_hub_4_electrical_v1.fzpz",
+      "package_sha256": "a08a8c8e7fea38ba23a17187dba33b5b8c9219a2c11165b5bfae6b54322819da",
+      "connectors": 16
+    },
+    {
+      "moduleId": "fcc.generic.qwiic_hub_4_system.v1",
+      "title": "Qwiic-Compatible Passive Hub - 4 Port (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.qwiic_hub_4_system.v1\\fcc_generic_qwiic_hub_4_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_qwiic_hub_4_system_v1.fzpz",
+      "package_sha256": "e1e21fb0242750017e47804a5a3eb0b804aac83bb01a2de0ac2696eac2480e38",
+      "connectors": 4
+    },
+    {
+      "moduleId": "fcc.yageo.rc0603fr_071k5l_functional.v1",
+      "title": "Yageo RC0603FR-071K5L - 1500 Ohm",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.yageo.rc0603fr_071k5l_functional.v1\\fcc_generic_rc0603fr_071k5l_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_rc0603fr_071k5l_functional_v1.fzpz",
+      "package_sha256": "c78a61207360f1e472dfe1524e8203e07e27d933add52dee046384b3f13bae44",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.yageo.rc0603fr_071kl_functional.v1",
+      "title": "Yageo RC0603FR-071KL - 1000 Ohm",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.yageo.rc0603fr_071kl_functional.v1\\fcc_generic_rc0603fr_071kl_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_rc0603fr_071kl_functional_v1.fzpz",
+      "package_sha256": "2b0b3478f86ef3ef9c25edfdaad02269830eff4bd0e3c2eab3f58b059f50c183",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.yageo.rc0603fr_07330rl_functional.v1",
+      "title": "Yageo RC0603FR-07330RL - 330 Ohm",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.yageo.rc0603fr_07330rl_functional.v1\\fcc_generic_rc0603fr_07330rl_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_rc0603fr_07330rl_functional_v1.fzpz",
+      "package_sha256": "d6691cb29c1aa24ab3174460d7eea9d7f594616bd2449071f654c88893c14d16",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.rotary_encoder_push.v1",
+      "title": "Rotary Encoder with Push Switch",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.rotary_encoder_push.v1\\fcc_generic_rotary_encoder_push_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_rotary_encoder_push_v1.fzpz",
+      "package_sha256": "2353da91167914f65cc9533f12046a83a3665df6fd80a60da3bd257d777d9f86",
+      "connectors": 5
+    },
+    {
+      "moduleId": "fcc.northeastdirect.sealed_4way_lighting_disconnect_functional.v1",
+      "title": "HydroHerb Four-Way Lighting Service Disconnect",
+      "operation": "INSTALL",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.northeastdirect.sealed_4way_lighting_disconnect_functional.v1\\fcc_generic_sealed_4way_lighting_disconnect_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_sealed_4way_lighting_disconnect_functional_v1.fzpz",
+      "package_sha256": "d28cd749f2a2107fb2b24946221ba23025792bb3e94672b4a8ad0b54c4d272b4",
+      "connectors": 8
+    },
+    {
+      "moduleId": "fcc.lightingwill.smd2835_12v_300mm_functional.v1",
+      "title": "LightingWill SMD2835 12V LED Strip - 300 mm",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.lightingwill.smd2835_12v_300mm_functional.v1\\fcc_generic_smd2835_12v_300mm_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_smd2835_12v_300mm_functional_v1.fzpz",
+      "package_sha256": "acb7833eb10b4d8445c3f69eb67333ecbd8c2e53896b662d71352508e9ab7b7a",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.samesky.tb010_508_02be_functional.v1",
+      "title": "Same Sky TB010-508-02BE Terminal Block",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.samesky.tb010_508_02be_functional.v1\\fcc_generic_tb010_508_02be_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_tb010_508_02be_functional_v1.fzpz",
+      "package_sha256": "0fd09a3197095d58a0d1c7979a6a222923902ca7517989a3fc03051753526d9d",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.terminal_block_2.v1",
+      "title": "Screw Terminal Block - Two Position",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.terminal_block_2.v1\\fcc_generic_terminal_block_2_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_terminal_block_2_v1.fzpz",
+      "package_sha256": "8202002248c83f8fe292d1264add4dbaaf83e984329bbcc3f078ddbeb2e5acb9",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.usb_c_pd_supply.v1",
+      "title": "USB-C PD Power Supply - Generic",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.usb_c_pd_supply.v1\\fcc_generic_usb_c_pd_supply_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_usb_c_pd_supply_v1.fzpz",
+      "package_sha256": "efbb17a46f140d10e5f0f9008bf784688ccb6ea2c4a8182be08c252a02e45135",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.generic.usb_microphone_array_system.v1",
+      "title": "USB Microphone Array - Generic (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.generic.usb_microphone_array_system.v1\\fcc_generic_usb_microphone_array_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_usb_microphone_array_system_v1.fzpz",
+      "package_sha256": "3fcb8a70903fb13af08aa9641e45ffbc953dfb502a12edaf7e18ebbdabaaaa5e",
+      "connectors": 1
+    },
+    {
+      "moduleId": "fcc.kingbright.wp7104qwc_d_functional.v1",
+      "title": "Kingbright WP7104QWC/D - 3 mm White LED",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.kingbright.wp7104qwc_d_functional.v1\\fcc_generic_wp7104qwc_d_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_wp7104qwc_d_functional_v1.fzpz",
+      "package_sha256": "c1c437834ba8e4d34b26484e18a2971d211618df37085512ebb990a7959defed",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.kingbright.wp710a10id_functional.v1",
+      "title": "Kingbright WP710A10ID - 3 mm Red LED",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.kingbright.wp710a10id_functional.v1\\fcc_generic_wp710a10id_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_wp710a10id_functional_v1.fzpz",
+      "package_sha256": "63745b87b4fbd22fcc8702d24c9543787687d88353b62bc3129e9058d2192049",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.kingbright.wp710a10yd_functional.v1",
+      "title": "Kingbright WP710A10YD - 3 mm Yellow LED",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.kingbright.wp710a10yd_functional.v1\\fcc_generic_wp710a10yd_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_wp710a10yd_functional_v1.fzpz",
+      "package_sha256": "5a1ba2d4f4a4b35fa48a5f668c46abfd05f2ca1e77cf0d6b29f97389eb146234",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.kingbright.wp7113qwc_d_functional.v1",
+      "title": "Kingbright WP7113QWC/D - 5 mm White LED",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.kingbright.wp7113qwc_d_functional.v1\\fcc_generic_wp7113qwc_d_functional_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_generic_wp7113qwc_d_functional_v1.fzpz",
+      "package_sha256": "d101e04642ff67f13bd36c63d4426608ed5d66b638795c346e8972301786b0d0",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.meanwell.gst60a05_p1j.electrical.v1",
+      "title": "Mean Well GST60A05-P1J (Electrical)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.meanwell.gst60a05_p1j.electrical.v1\\fcc_meanwell_gst60a05_p1j_electrical_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_meanwell_gst60a05_p1j_electrical_v1.fzpz",
+      "package_sha256": "f2417a17fc350bc9dc949e08c2b14b2bfb1423962a368c379aab80a8ea2b4b87",
+      "connectors": 5
+    },
+    {
+      "moduleId": "fcc.meanwell.gst60a05_p1j.system.v1",
+      "title": "Mean Well GST60A05-P1J (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.meanwell.gst60a05_p1j.system.v1\\fcc_meanwell_gst60a05_p1j_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_meanwell_gst60a05_p1j_system.fzpz",
+      "package_sha256": "9bc4d7b57846bc0cc9c89b59b03c15202b135baf1e5467131ed7960ab524cb20",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.meanwell.gst60a12_p1j.electrical.v1",
+      "title": "Mean Well GST60A12-P1J (Electrical)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.meanwell.gst60a12_p1j.electrical.v1\\fcc_meanwell_gst60a12_p1j_electrical_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_meanwell_gst60a12_p1j_electrical_v1.fzpz",
+      "package_sha256": "0bcedf01eefbee3690ecaf2bdf7bec5af8479333803c96a0510e33206cdac802",
+      "connectors": 5
+    },
+    {
+      "moduleId": "fcc.meanwell.gst60a12_p1j.system.v1",
+      "title": "Mean Well GST60A12-P1J (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.meanwell.gst60a12_p1j.system.v1\\fcc_meanwell_gst60a12_p1j_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_meanwell_gst60a12_p1j_system.fzpz",
+      "package_sha256": "616c0b0b13a50909a9bf3d7d6fa040bdc4bbbba368ee8260b174ecefa3b29bff",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.samesky.pj_011a.system.v1",
+      "title": "Same Sky PJ-011A (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.samesky.pj_011a.system.v1\\fcc_samesky_pj_011a_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_samesky_pj_011a_system_v1.fzpz",
+      "package_sha256": "a880b43ad941144654dd253042031a459b55a6b32c47c58ab7794cb6f0d24fdb",
+      "connectors": 4
+    },
+    {
+      "moduleId": "fcc.system.ac_power.v1",
+      "title": "AC Power Cable - Generic",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.ac_power.v1\\fcc_system_ac_power.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_ac_power.fzpz",
+      "package_sha256": "c2a786f17b54846e091f2a13050731c495c2ec2e680673a19b4f5024e62a4d00",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.audio_trs.v1",
+      "title": "3.5 mm TRS Audio Cable",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.audio_trs.v1\\fcc_system_audio_trs.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_audio_trs.fzpz",
+      "package_sha256": "b48e2b273cd96dd3b5e281e642064ba24cd102a93e92fb619493e15fbad4f3a0",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.ethernet.v1",
+      "title": "Ethernet Cable",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.ethernet.v1\\fcc_system_ethernet.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_ethernet.fzpz",
+      "package_sha256": "8cf25d7a22ed324b1c23a24be19beda7adf528397947e0d3b2e157fde8cceb83",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.hdmi.v1",
+      "title": "HDMI Cable",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.hdmi.v1\\fcc_system_hdmi.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_hdmi.fzpz",
+      "package_sha256": "8ba55163df932789df5a6f66645bcbdc90cc2e6208b2ecaa5c4e00e253ec45b6",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.qwiic.v1",
+      "title": "Qwiic Cable",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.qwiic.v1\\fcc_system_qwiic.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_qwiic.fzpz",
+      "package_sha256": "bb1a4497e7b1d60cc16fb3e316255305913540ee88e4f416aa423d384d324cbc",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.usb_a_c.v1",
+      "title": "USB-A to USB-C Cable",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.usb_a_c.v1\\fcc_system_usb_a_c.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_usb_a_c.fzpz",
+      "package_sha256": "d4e08456084ad993f064416f94aa317a07300a90fb8c2b6f5a940d05cf6f3dae",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.usb_a_extension.v1",
+      "title": "USB-A Extension Cable",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.usb_a_extension.v1\\fcc_system_usb_a_extension.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_usb_a_extension.fzpz",
+      "package_sha256": "28969d1d3cac91a87f08ec204f8739eff00e59f33c860d582a600c282de5f656",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.usb_c.v1",
+      "title": "USB-C to USB-C Cable",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.usb_c.v1\\fcc_system_usb_c.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_usb_c.fzpz",
+      "package_sha256": "10e9b89793792b1a741d9c481e1854e7fd5d00c0a327abf4543c6d473a347241",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.usb_c_hdmi.v1",
+      "title": "USB-C to HDMI Adapter",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.usb_c_hdmi.v1\\fcc_system_usb_c_hdmi.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_usb_c_hdmi.fzpz",
+      "package_sha256": "f6429bec964300571b8951755ffab2436cea1a6aefcf5c1cfb1ad7823df01a55",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.system.vga.v1",
+      "title": "VGA Cable",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.system.vga.v1\\fcc_system_vga.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_system_vga.fzpz",
+      "package_sha256": "24f0cddf35c45a2ecc4de2036df43b5f3fadb85e85a5810218ebd0b0ed7cdc72",
+      "connectors": 2
+    },
+    {
+      "moduleId": "fcc.tensility.54_00151.system.v1",
+      "title": "Tensility 54-00151 (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.tensility.54_00151.system.v1\\fcc_tensility_54_00151_system_v1.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_tensility_54_00151_system_v1.fzpz",
+      "package_sha256": "46a344e0a4d7225811797145ee75ae23136b4375d5cb0ee01724b54cbf543d78",
+      "connectors": 3
+    },
+    {
+      "moduleId": "fcc.fcc_veml7700_qwiic.system.v1",
+      "title": "SparkFun VEML7700 Qwiic (System)",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.fcc_veml7700_qwiic.system.v1\\fcc_veml7700_qwiic_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_veml7700_qwiic_system.fzpz",
+      "package_sha256": "07e2dd457c2ab642401384a3d9fad10787c3517ed3df1073a45a2f0b0f4224c6",
+      "connectors": 6
+    },
+    {
+      "moduleId": "fcc.viewsonic.va2447_mh.system.v1",
+      "title": "ViewSonic VA2447-MH",
+      "operation": "UPDATE",
+      "installed_fzp": "C:\\Users\\shawn\\AppData\\Roaming\\Fritzing\\Fritzing\\local_parts\\user\\fcc.viewsonic.va2447_mh.system.v1\\fcc_viewsonic_va2447_mh_system.fzp",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_viewsonic_va2447_mh_system.fzpz",
+      "package_sha256": "23875750e93d7008cf8ec8ef413a70f66fc9880d9aefd0f7ed177ec8aee59e2e",
+      "connectors": 5
+    }
+  ],
+  "changed_files": 71,
+  "mine_entries": 108,
+  "runtime_validation": "PENDING"
+}

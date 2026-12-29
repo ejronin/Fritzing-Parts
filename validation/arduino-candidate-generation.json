@@ -1,0 +1,58 @@
+{
+  "generator_version": 1,
+  "release_status": "engineering_candidate",
+  "generated_utc": "2026-12-29T09:28:17.708453+00:00",
+  "packages": [
+    {
+      "title": "Arduino UNO Q 4GB",
+      "module_id": "fcc.arduino.uno_q.4gb.v1",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\arduino-candidates\\fcc_arduino_uno_q.fzpz",
+      "sha256": "2d3ccf98fef8817c8a8c6c043b73bb7473bf31b7e57c207d6f9a0c466687e267",
+      "definition_sha256": "765d2c605fb18c7e3dac22dcd57ddde8afc1aa6241db7ceb5a854bf2989c2172",
+      "contacts": 196,
+      "archive_validation": true,
+      "xml_validation": true,
+      "connector_reference_validation": true,
+      "runtime_qualified": false,
+      "pinout_qualified": false,
+      "geometry_qualified": false,
+      "fabrication_qualified": false,
+      "spice_qualified": false
+    },
+    {
+      "title": "Arduino UNO Q 2GB",
+      "module_id": "fcc.arduino.uno_q.2gb.v1",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\arduino-candidates\\fcc_arduino_uno_q_2gb.fzpz",
+      "sha256": "ad5143a07b7192b64359d018df794908c297500632fba117bca09e8f9f040306",
+      "definition_sha256": "765d2c605fb18c7e3dac22dcd57ddde8afc1aa6241db7ceb5a854bf2989c2172",
+      "contacts": 196,
+      "archive_validation": true,
+      "xml_validation": true,
+      "connector_reference_validation": true,
+      "runtime_qualified": false,
+      "pinout_qualified": false,
+      "geometry_qualified": false,
+      "fabrication_qualified": false,
+      "spice_qualified": false
+    },
+    {
+      "title": "Arduino VENTUNO Q",
+      "module_id": "fcc.arduino.ventuno_q.v1",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\arduino-candidates\\fcc_arduino_ventuno_q.fzpz",
+      "sha256": "132b6b6db394549f89367cc6e6fdff5a1c915370aa7b47bd08aeb8eb064780bc",
+      "definition_sha256": "4a8bff8f6ea31b36972ad3cc6d33df5d35b7eec68721dc850c6d9c11fe702715",
+      "contacts": 539,
+      "archive_validation": true,
+      "xml_validation": true,
+      "connector_reference_validation": true,
+      "runtime_qualified": false,
+      "pinout_qualified": false,
+      "geometry_qualified": false,
+      "fabrication_qualified": false,
+      "spice_qualified": false
+    }
+  ],
+  "total_contacts": 931,
+  "installed_library_modified": false,
+  "canonical_definitions_modified": false
+}

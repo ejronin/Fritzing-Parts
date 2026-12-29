@@ -1,0 +1,450 @@
+[
+  {
+    "board": "UNO-Q",
+    "files": [
+      {
+        "file": "sources\\Arduino\\UNO-Q\\native\\ABX00162-cad-files\\ABX00162-cad-files\\20261103_UNOQ.brd",
+        "bytes": 40063396,
+        "sha256": "b8c29ada6337f4c985ed6a2f8ce945f57544fb47547b24b1238d01eeff07c794",
+        "format": "Unidentified binary or text",
+        "header_hex": "0215140003000000010000000300000009000000a3240a000a0d0a0000000004a4516302f00e6f3610000000b12d0000b12d0000160500001605000065000000"
+      },
+      {
+        "file": "sources\\Arduino\\UNO-Q\\native\\ABX00162-step\\UNO Q simplified.stp",
+        "bytes": 1410148,
+        "sha256": "0be7caccc4b64064472271e015b6a8e43a23c6840685840ac9545501fd07f1d0",
+        "format": "STEP",
+        "header_hex": "49534f2d31303330332d32313b0a4845414445523b0a2f2a2047656e65726174656420627920736f66747761726520636f6e7461696e696e672053542d446576"
+      }
+    ],
+    "format_counts": {
+      ".brd": 1,
+      ".stp": 1
+    },
+    "conversions": [
+      {
+        "command": [
+          "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+          "pcb",
+          "import",
+          "--output",
+          "D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\UNO-Q\\converted\\UNO-Q.kicad_pcb",
+          "D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\UNO-Q\\native\\ABX00162-cad-files\\ABX00162-cad-files\\20261103_UNOQ.brd"
+        ],
+        "returncode": 0,
+        "stdout": "Importing 'D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\UNO-Q\\native\\ABX00162-cad-files\\ABX00162-cad-files\\20261103_UNOQ.brd' using Allegro format...\nImported footprint 'C0201_H030' has 4 differing placed versions; each is kept as its own library item.\nImported footprint 'DFN10P_25X10_05_H070_SE' has 8 differing placed versions; each is kept as its own library item.\nImported footprint 'DIAMETRAL_DIMENSION' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'FID_080C_SM250C_NPM' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'HEAD2X30_385X50_1D27_H48_F_R_P' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'LED0603_H050' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'LINEAR_DIMENSION' has 279 differing placed versions; each is kept as its own library item.\nImported footprint 'R0201_H030' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'R0402_H040' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'SB0201' has 4 differing placed versions; each is kept as its own library item.\nImported footprint 'SOT23_6P_29X28_H110' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'SOT363_6P_22X21_H110' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'TP20MIL' has 4 differing placed versions; each is kept as its own library item.\nImported footprint 'TP32MIL_OSP' has 2 differing placed versions; each is kept as its own library item.\nSuccessfully saved imported board to 'D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\UNO-Q\\converted\\UNO-Q.kicad_pcb'\nThe board uses more layers than the 45 KiCad user layers. The layers that did not fit share 'User.45'.\nObject has unexpected type 0x2f (expected 0x1c), with key 0x000138e2 , at offset 0x3f9969\nObject has unexpected type 0x2f (expected 0x1c), with key 0x00019c4a , at offset 0x52ab69\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000ba68 , at offset 0x292661\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000b957 , at offset 0x28edf9\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000d377 , at offset 0x2e3925\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000d1bb , at offset 0x2ddd61\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bb53 , at offset 0x295dc9\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000d266 , at offset 0x2e035d\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000d0f1 , at offset 0x2dad6d\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000d099 , at offset 0x2d9a71\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bbeb , at offset 0x297f55\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bbea , at offset 0x297f35\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bc23 , at offset 0x298bb9\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bc22 , at offset 0x298b99\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bc28 , at offset 0x298c71\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bc27 , at offset 0x298c51\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bc32 , at offset 0x298e19\nObject has unexpected type 0x2f (expected 0x1c), with key 0x0000bc31 , at offset 0x298df9\n",
+        "stderr": "",
+        "source": "D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\UNO-Q\\native\\ABX00162-cad-files\\ABX00162-cad-files\\20261103_UNOQ.brd",
+        "target": "D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\UNO-Q\\converted\\UNO-Q.kicad_pcb",
+        "status": "converted_unqualified"
+      }
+    ]
+  },
+  {
+    "board": "VENTUNO-Q",
+    "files": [
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Additional files\\VENTUNO Q STEP FILE.step",
+        "bytes": 31361100,
+        "sha256": "ee5af7e5c35469e14e62ddfb26cf8d3a567496b1ab523cdddabc45b72dafba23",
+        "format": "STEP",
+        "header_hex": "49534f2d31303330332d32313b0d0a4845414445523b0d0a46494c455f4445534352495054494f4e2828274f70656e2043415343414445204d6f64656c27292c"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\ANALOG_SWITCH.SchDoc",
+        "bytes": 303616,
+        "sha256": "46ac0644ff4d27c482c0153eec5617f387ff7b6ddc1181a2de4ef3f0332ef576",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000050000004f02000000000000001000004e020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\AUDIO_CODEC.SchDoc",
+        "bytes": 527872,
+        "sha256": "908544896831ddbea8f07d55a251d10ef1d0d190b9550b42778dac839199dd51",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000009000000050400000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\CAN_PHY.SchDoc",
+        "bytes": 341504,
+        "sha256": "01a3d38c3d0ad92b109834c54f88355f7416985a326fa44b3bd7a80c06a66c65",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000600000099020000000000000010000098020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\ETH.SchDoc",
+        "bytes": 358912,
+        "sha256": "e1d612f8b9fe372919b7f0b6fac3b8b09ae814929ae3969fa2d1ca1fbc09f1ad",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000006000000bb0200000000000000100000ba020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\ETH_PHY.SchDoc",
+        "bytes": 970752,
+        "sha256": "24baefd144207d48b1b0534d47b1a4d55534c7d2f58d6c87f737a21d28393d78",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000f000000660700000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\ETH_RJ45.SchDoc",
+        "bytes": 365568,
+        "sha256": "0c8b4c9da43471124ec7c57f67717c363a1aee6b16dc9329ec4fa12949a83d7a",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000006000000c80200000000000000100000c7020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HDMI.SchDoc",
+        "bytes": 307200,
+        "sha256": "407ee36856690960c54d9ee6c0bbb5899901c5d63c6653b535dfe3156dc001cd",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000500000056020000000000000010000055020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HDMI_CONNECTOR.SchDoc",
+        "bytes": 453632,
+        "sha256": "e227ca7dc300ec80ca0d45c51b1d4d68f31bb77be935fbf414b3a77973a15686",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000700000074030000000000000010000073030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HDMI_CONVERTER.SchDoc",
+        "bytes": 465920,
+        "sha256": "2d6f353532f2e2e3b961c612092004197492f658561c444e6e2457053ed40fbd",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000080000008c0300000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HEADERS_JCTL.SchDoc",
+        "bytes": 421888,
+        "sha256": "d6617455b391971936e69bc60861361596c5e48b05c2a5128ae7d6363218df5b",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000700000036030000000000000010000035030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HEADERS_JHAT.SchDoc",
+        "bytes": 418304,
+        "sha256": "063d577c0e2b30b563a8b5f1084dad74c8cfa063f85945594f89ac2d3f3958e4",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000070000002f0300000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HEADERS_JMEDIA_JMISC.SchDoc",
+        "bytes": 747008,
+        "sha256": "be1a8cb81ae2dee6e5d8bf27b34b1aca3d5423857f00b939b3322e1f5570f901",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000c000000b10500000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HEADERS_JOMEGA.SchDoc",
+        "bytes": 559616,
+        "sha256": "4833acc7844d75c5cd33cfda782d4972afa94e78fcbd6e949258c4b73be16b1b",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000009000000430400000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HEADERS_UNO.SchDoc",
+        "bytes": 339968,
+        "sha256": "6c97b2b720b6fd3eb8e37f09f875664c9880e3f2b014674cc99c2de99463f9c5",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000600000096020000000000000010000095020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\HEATSINK_FAN.SchDoc",
+        "bytes": 409088,
+        "sha256": "5a4fe21f0627b8477ecd4ca6d8eb3aabd0aeb899e5ddbcc6f4aee29b8e203de3",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000070000001d03000000000000001000001c030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\LED.SchDoc",
+        "bytes": 307200,
+        "sha256": "6e514e5e49d9dfe0bb193ea17b6190fc83b12c0163d5bb66755e8aafb16fd8b4",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000500000056020000000000000010000055020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\LED_MATRIX.SchDoc",
+        "bytes": 905216,
+        "sha256": "448c06cc16c8dc7aef7dcd5575b56825825da299096a3fdf6c5b3a133e54708f",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000e000000e60600000000000000100000e5060000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\LED_RGB.SchDoc",
+        "bytes": 323584,
+        "sha256": "f3054889151aa51e4f663eb1084ee280cd266f8c6e4e8f90756912d012f23050",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000500000076020000000000000010000075020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\LOAD_SWITCH_5V.SchDoc",
+        "bytes": 534016,
+        "sha256": "6293c0d3ef7fcb53309b20cd0ded4d0332a4558edf1ef3f7a7117ed2d78ce14b",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000900000011040000000000000010000010040000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MICROCONTROLLER.SchDoc",
+        "bytes": 452096,
+        "sha256": "b4d5ea0c0b8c0563515c7c9cb7f7f3dbdab4643370953b7cb34246d692b51f83",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000700000071030000000000000010000070030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MIPI_FLAT_22PIN.SchDoc",
+        "bytes": 387584,
+        "sha256": "eb2abe9757e7c342b1580962bfd234e1c65c616424ed192ba360a56048ee115d",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000006000000f30200000000000000100000f2020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MIPI_MUX.SchDoc",
+        "bytes": 416256,
+        "sha256": "53ff2f6fa5cc0d775c4e7a2ebc1e6065fa628575464ec706efc2e97e77238441",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000070000002b0300000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE.SchDoc",
+        "bytes": 458240,
+        "sha256": "da89ec506fe22bd31feeb938882148a828325c181ba4d05e6a1ede4e2067d12a",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000070000007d0300000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE_CONTROL.SchDoc",
+        "bytes": 2014208,
+        "sha256": "a0055ee0489bcdbf9cf6a3ae68ad0620173919a81d73bbc9e2af27e264e67ea7",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000001f0000005c0f000000000000001000005b0f0000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE_GND.SchDoc",
+        "bytes": 7803904,
+        "sha256": "d97997aeee9ae02e3a9089a39ee6ae47359a8c7b7de09728ad533f156b9180b0",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000078000000883b00000000000000100000873b0000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE_MD.SchDoc",
+        "bytes": 6074368,
+        "sha256": "05dd706f6b0e7aaddf4f9426348cf5db99351a2049a6e0b162a80f92b38a8b5d",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000005d000000562e00000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE_PWR.SchDoc",
+        "bytes": 1161216,
+        "sha256": "4e26a364a003e6151d9df0b23530ed0cbb3310dcbec970d1a05abf9cf246606a",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000012000000da0800000000000000100000d9080000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE_SAIL.SchDoc",
+        "bytes": 2741760,
+        "sha256": "140da0998e75917620244f5b13b4e5469ea7a3359fd237ded9e55f8f5f079f55",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000002a000000e91400000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE_SAIL_FLASH.SchDoc",
+        "bytes": 417792,
+        "sha256": "c1162de57b46749d6ae6c3f5783811a81f885b89e163cb32090ace3d6a577efc",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000070000002e03000000000000001000002d030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE_STRAPS_MD.SchDoc",
+        "bytes": 417792,
+        "sha256": "21f1070d0396f95f28128873ddf6bd5df4922324fbc0f9952225c97183f378e4",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000070000002e03000000000000001000002d030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\MODULE_STRAPS_SAIL.SchDoc",
+        "bytes": 456192,
+        "sha256": "17af3be47ef61c2b506438654058cf5c21afa91ff5ee129a217f01ad368a6fac",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000700000079030000000000000010000078030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PCB.PcbDoc",
+        "bytes": 39016448,
+        "sha256": "b6c2bea93f8f62c980e240fc20a3242cd0b03f2c56ddbb801684ecccf407fc46",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000005402000001000000000000000010000002000000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PCIE.SchDoc",
+        "bytes": 384512,
+        "sha256": "37fa3762dba0f9de4c6f1449f1f2de761510910db2251bbbfef82c7652116f29",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000006000000ed0200000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PCIE_NVME.SchDoc",
+        "bytes": 580608,
+        "sha256": "d17753d6514e4917e88dd78ca2d6e28223fb5b39a3e2fc9d1cec3553b79c5444",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000090000006c0400000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PCIE_PACKET_SWITCH.SchDoc",
+        "bytes": 945664,
+        "sha256": "83cf25c4412dae8c22afedfda4aaa8a9859248379127510a486f000571948faf",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000f000000350700000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PCIE_USB.SchDoc",
+        "bytes": 736256,
+        "sha256": "d4286f714de2fe40e60838a6ff6772b69dad5c8d5a0bec3fafffb473180970d3",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000c0000009c0500000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\POWER.SchDoc",
+        "bytes": 706560,
+        "sha256": "c2648360a0144f95fdffe9c20c2b40addd4e788b16e6f7b4487350e174b73729",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000b00000062050000000000000010000061050000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\POWER_DCDC_SOM.SchDoc",
+        "bytes": 688128,
+        "sha256": "a2fa242e16c7ff46485f4c9c5d094466bf08ea5e616e23895b5d0ae0c08879bd",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000b0000003e05000000000000001000003d050000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\POWER_REGULATORS_CARRIER.SchDoc",
+        "bytes": 694272,
+        "sha256": "c5e6ba465df4f618a0a153f91cb8e7a6d2b0f2d1d7711ec474a2283dc41e5a2e",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000b0000004a050000000000000010000049050000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PUSHBUTTONS.SchDoc",
+        "bytes": 320000,
+        "sha256": "bcf956a97a067e54d7ae01a72380070ee22353333f688243bbc13bac37502580",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000050000006f02000000000000001000006e020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\QWIIC.SchDoc",
+        "bytes": 324096,
+        "sha256": "43c3af2c34a2ba31cfe1ab8bcbaf64e07d7fd1c93ab4a85cb4db2e7a26118031",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000500000077020000000000000010000076020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\STM32.SchDoc",
+        "bytes": 2089984,
+        "sha256": "3e2dbb7ebff2f87cb70250009e66de4a331abd83a1bf6053192ec6c842d22542",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000020000000f00f00000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\TOP.SchDoc",
+        "bytes": 816640,
+        "sha256": "778c5e69008764a3170efa9d08168e882ae8b9c10f931687f41d39d0a75cb206",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000d000000390600000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\TRANSLATOR_4CH.SchDoc",
+        "bytes": 324608,
+        "sha256": "8b9735c1f4c55778e9b9bcb428d7fa37546242442b2eaf124402de555215ebb4",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000500000078020000000000000010000077020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\TRANSLATOR_8CH.SchDoc",
+        "bytes": 331776,
+        "sha256": "1434109df5a8f5d3315f338e1fe11b36e50a640ddd98b256a34c052174f33e2c",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000600000086020000000000000010000085020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\USB.SchDoc",
+        "bytes": 481792,
+        "sha256": "d8478498427cfff3fd33e8f41851cee47ebed745d6f16683326ba50c99a46096",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000008000000ab0300000000000000100000feffffff"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\USB_MUX.SchDoc",
+        "bytes": 777216,
+        "sha256": "b271d503486aa9bb4b1067c60a0559b59d148314e75f3cbd2d1bb605fa7b7ec3",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000c000000ec0500000000000000100000eb050000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\USB_PD_CONTROLLER.SchDoc",
+        "bytes": 920576,
+        "sha256": "1795e86b10a748cd6d3bb834c13d0df2be33b50086e1580bdbdd36494400a4d8",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000f00000004070000000000000010000003070000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\USB_USBA.SchDoc",
+        "bytes": 391168,
+        "sha256": "de98d82a650ff71e29b4b8617a4cc5f6a9589f1d406d28b8a44c1f76291f79dc",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff090006000000000000000000000006000000fa0200000000000000100000f9020000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\USB_USBC.SchDoc",
+        "bytes": 425984,
+        "sha256": "41df6028c301bafa2e7e2246da8ddcef0752fdf274f5b450a8e9e2035bc81061",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000070000003e03000000000000001000003d030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\VENTUNOQ.PrjPcb",
+        "bytes": 80530,
+        "sha256": "487c615c3688d4b338a3a6359726baa68e9b6db6ae285afadb21b2720f610997",
+        "format": "Unidentified binary or text",
+        "header_hex": "efbbbf5b44657369676e5d0d0a56657273696f6e3d312e300d0a4869657261726368794d6f64653d320d0a4368616e6e656c526f6f6d4e616d696e675374796c"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\VIDEO.SchDoc",
+        "bytes": 400384,
+        "sha256": "d48719539932f8d01ad7d331143c038ae6bf4990a69fcb8ddb23e549b5039f66",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff0900060000000000000000000000070000000c03000000000000001000000b030000"
+      },
+      {
+        "file": "sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\WIFI_BLE.SchDoc",
+        "bytes": 712704,
+        "sha256": "48335657eca66b7f90f127241411d6e51cfcf6d93ef65b35c8280de0650f7e9b",
+        "format": "OLE compound binary",
+        "header_hex": "d0cf11e0a1b11ae1000000000000000000000000000000003e000300feff09000600000000000000000000000b0000006e0500000000000000100000feffffff"
+      }
+    ],
+    "format_counts": {
+      ".step": 1,
+      ".schdoc": 51,
+      ".pcbdoc": 1,
+      ".prjpcb": 1
+    },
+    "conversions": [
+      {
+        "command": [
+          "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+          "pcb",
+          "import",
+          "--output",
+          "D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\VENTUNO-Q\\converted\\VENTUNO-Q.kicad_pcb",
+          "D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PCB.PcbDoc"
+        ],
+        "returncode": 0,
+        "stdout": "Importing 'D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PCB.PcbDoc' using Altium Designer format...\nImported footprint 'RES-0201' has 2 differing placed versions; each is kept as its own library item.\nImported footprint '1812' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'CAP-0201' has 72 differing placed versions; each is kept as its own library item.\nImported footprint 'CAP-0402' has 29 differing placed versions; each is kept as its own library item.\nImported footprint 'CAP-0603' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'CAP-0805' has 29 differing placed versions; each is kept as its own library item.\nImported footprint 'CAP-1206' has 4 differing placed versions; each is kept as its own library item.\nImported footprint 'CRYSTAL3.2X2.5' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'CSEC202-3002A001C1AF' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'DF2B7ASL,L3F' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'Fiducial mark 1mm with circle-Footprint-1' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'INDUCTOR 2520' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'L-0402' has 9 differing placed versions; each is kept as its own library item.\nImported footprint 'LEDC1608X80N-AK' has 7 differing placed versions; each is kept as its own library item.\nImported footprint 'MPQ4371GVE-1001-AECC901-Z' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'MPS QFN12 2x2mm pitch 0.4mm' has 6 differing placed versions; each is kept as its own library item.\nImported footprint 'MPS QFN8 pitch 0.5mm 1.5x2x1mm' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'QFN50P250X450X100_HS-21N' has 5 differing placed versions; each is kept as its own library item.\nImported footprint 'RES-0201' has 78 differing placed versions; each is kept as its own library item.\nImported footprint 'RES-0402' has 16 differing placed versions; each is kept as its own library item.\nImported footprint 'RES-0603' has 4 differing placed versions; each is kept as its own library item.\nImported footprint 'RES-0805' has 4 differing placed versions; each is kept as its own library item.\nImported footprint 'SLP2510P8' has 8 differing placed versions; each is kept as its own library item.\nImported footprint 'SMA DO214AC' has 4 differing placed versions; each is kept as its own library item.\nImported footprint 'SMB_NOPOLARITY' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'SMLP34RGB2W' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'SOD323 NO POLARITY' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'SOT23-6 PITCH 0.95' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'SOT363' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'SQS414CENW-T1_GE3' has 4 differing placed versions; each is kept as its own library item.\nImported footprint 'TF31-22S-0.5SH(800)' has 2 differing placed versions; each is kept as its own library item.\nImported footprint 'TI DRL DRL0005A' has 7 differing placed versions; each is kept as its own library item.\nImported footprint 'TI RUA0042A WQFN 42 pin pitch 0.5mm 3.5x9mm' has 3 differing placed versions; each is kept as its own library item.\nImported footprint 'TI RUT RUT0012A UQFN 2x1.7x0.55mm 12 pins 0.4mm pitch' has 5 differing placed versions; each is kept as its own library item.\nImported footprint 'TP-1.00MM' has 5 differing placed versions; each is kept as its own library item.\nImported footprint 'CAP-0201' from 'Vault' was renamed to 'CAP-0201_1' in the import cache.\nImported footprint 'RES-0201' from 'Vault' was renamed to 'RES-0201_2' in the import cache.\nImported footprint 'TI DRL DRL0005A' from 'Vault' was renamed to 'TI DRL DRL0005A_1' in the import cache.\nSuccessfully saved imported board to 'D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\VENTUNO-Q\\converted\\VENTUNO-Q.kicad_pcb'\nLayer '2D HEATSINK' could not be mapped and will be skipped.\nLayer '2D RASPBERRY HAT' could not be mapped and will be skipped.\nLayer '2D UNO Q CARRIER' could not be mapped and will be skipped.\nLayer '2D UNO R4' could not be mapped and will be skipped.\nLayer '3D BUGHOPPER' could not be mapped and will be skipped.\nLayer 'ANTENNA_DOUBLE_20260203' could not be mapped and will be skipped.\nLayer 'ANTENNA_DOUBLE_20260326' could not be mapped and will be skipped.\nLayer 'ANTENNA_SINGLE' could not be mapped and will be skipped.\n",
+        "stderr": "",
+        "source": "D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\VENTUNO-Q\\native\\ABX00181-cad-files\\ABX00181-cad-files\\Altium files\\PCB.PcbDoc",
+        "target": "D:\\Engineering\\Fritzing-Parts\\sources\\Arduino\\VENTUNO-Q\\converted\\VENTUNO-Q.kicad_pcb",
+        "status": "converted_unqualified"
+      }
+    ]
+  }
+]

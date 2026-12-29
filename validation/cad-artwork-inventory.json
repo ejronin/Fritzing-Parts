@@ -1,0 +1,146 @@
+[
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\B.Cu.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 1271640,
+    "sha256": "5FFC097798F7606FBD1167692BCE23D188B41CC9B86C33109C37045D5F77CEFF",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\B.Fab.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 2109411,
+    "sha256": "71DBBC172D9514820C2A8732F1AE7D045DF0587BC6081FD304DC0D9548904B28",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\B.Mask.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 192949,
+    "sha256": "C08A36BADEFCA674F9D39AEE53DE73E53DB6CA4D0112FD040E59C223AE52B25E",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\B.SilkS.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 148529,
+    "sha256": "C7B7F736BF2ED787F06324177A1C2623FDB59BD6CB1362B8CCBD76B60FB9DA00",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\Edge.Cuts.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 5405,
+    "sha256": "021F8276088B75E2013A1DFD9A28E9F02D1865237492B920798474C1FA4C7377",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\F.Cu.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 1546497,
+    "sha256": "B8FB7E0E9BA4C0E7445D3EEB81C9F46517B8F023EB7157C6B794846DB720C654",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\F.Fab.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 2010588,
+    "sha256": "663C7D9120D2BD188157CC25A6B9B9FC67F52C7370B7C552E2A23DC5C138D59E",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\F.Mask.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 224318,
+    "sha256": "39600C925CAB7DA26C2844EC4697D4D6FB970D3D20270CC73E264FECC94034A7",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "405.8459mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\UNO-Q\\F.SilkS.svg",
+    "viewBox": "-139.2736 -194.7219 467.8218 405.8459",
+    "bytes": 266360,
+    "sha256": "43E14575A05D8DFFD5FE39E10C7D83F22252D2B24A59969DEEB6CD97D8607DA6",
+    "width": "467.8218mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\B.Cu.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 2072083,
+    "sha256": "644F014C4F9FD2C1371DFBB218820B42C017B70014F84BF3494A8FAAB903C3E2",
+    "width": "482.8946mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\B.Fab.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 314005,
+    "sha256": "4523A54504E2348DDCFE115CC024C48BE31F2608643194D75BA58A04DEECDAF2",
+    "width": "482.8946mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\B.Mask.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 895703,
+    "sha256": "247CAA39C11932CB682184CCA9A5B6C3B9916D3906CF9BC5DAAC73C3A80B45EF",
+    "width": "482.8946mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\B.SilkS.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 18700,
+    "sha256": "C777948E27DA2DC65B6CF9F725F52A174EA17AA2D24BE074EF18B138FAAA0F38",
+    "width": "482.8946mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\Edge.Cuts.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 9383,
+    "sha256": "2223E134C73B61FD16A0143D8F02B33DDFF8465F421E8D4A359B676F05D12042",
+    "width": "482.8946mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\F.Cu.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 2937532,
+    "sha256": "FDD20F2C41D1F7D2A1753F9B66652A85B27D9618FA7523A556E5D6F968A1210F",
+    "width": "482.8946mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\F.Fab.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 552253,
+    "sha256": "D2CE9317386BFF5BFEB27DCF96C70953458D8EB811AAE190D4C5F616021880C9",
+    "width": "482.8946mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\F.Mask.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 1377244,
+    "sha256": "B9CD8FE1F39C318EA0F139C7396DB052AD3F1FEAB5F6240B3E2A5CDC98DCFEB7",
+    "width": "482.8946mm"
+  },
+  {
+    "height": "168.2686mm",
+    "path": "D:\\Engineering\\Fritzing-Parts\\previews\\cad-artwork\\VENTUNO-Q\\F.SilkS.svg",
+    "viewBox": "98.4011 17.9310 482.8946 168.2686",
+    "bytes": 24992,
+    "sha256": "A24A392F0F1420153B125248F8A6A322C1B78177CBA57237938D55B26D9B9B10",
+    "width": "482.8946mm"
+  }
+]

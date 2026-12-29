@@ -1,0 +1,932 @@
+
+=== UNO-Q ===
+Connector candidates: 9
+
+JANALOG1 | VALUE UNAVAILABLE | F.Cu | 14 pads
+  1        MCU_BOOT0
+  2        PWR_3P3V
+  3        MCU_NRST
+  4        PWR_3P3V
+  5        5V_SYS
+  6        GND
+  7        GND
+  8        DC_IN
+  9        MCU_PA4
+  10       MCU_PA5
+  11       MCU_PA6
+  12       MCU_PA7
+  13       MCU_PC1
+  14       MCU_PC0
+
+JBTN1 | VALUE UNAVAILABLE | F.Cu | 5 pads
+  1        PHONE_ON_N
+  2        PHONE_ON_N
+  3        GND
+  4        GND
+  5        GND
+
+JCTL1 | VALUE UNAVAILABLE | F.Cu | 10 pads
+  1        GND
+  2        FORCED_USB_BOOT_N
+  3        VOLUME_DOWN_N
+  4        SOC_UART_TX_SE4
+  5        VOLUME_UP_N
+  6        SOC_UART_RX_SE4
+  7        GND
+  8        PM_RESIN_N
+  9        VREG_L15A_1P8V
+  10       VBUS_POWER_SWITCH_DISABLE_N
+
+JDIGITAL1 | VALUE UNAVAILABLE | F.Cu | 18 pads
+  1        MCU_USART1_RX_CONN
+  2        MCU_USART1_TX_CONN
+  3        MCU_JTAG_SWO_PB3
+  4        MCU_PB0
+  5        MCU_PA12
+  6        MCU_PA11
+  7        MCU_PB1
+  8        MCU_PB2
+  9        MCU_JTAG_NJTRST_PB4
+  10       MCU_PB8
+  11       MCU_SPI2_NSS_CONN
+  12       MCU_SPI2_MOSI_CONN
+  13       MCU_SPI2_MISO_CONN
+  14       MCU_SPI2_CLK_CONN
+  15       GND
+  16       MCU_VREF+
+  17       MCU_I2C2_SDA_CONN
+  18       MCU_I2C2_SCL_CONN
+
+JMEDIA1 | VALUE UNAVAILABLE | B.Cu | 62 pads
+  1        GND
+  2        GND
+  3        MIPI_DSI0_CLK_M_CONN
+  4        MIPI_DSI0_L1_P_CONN
+  5        MIPI_DSI0_CLK_P_CONN
+  6        MIPI_DSI0_L1_M_CONN
+  7        GND
+  8        GND
+  9        MIPI_DSI0_L2_M_CONN
+  10       MIPI_DSI0_L0_P_CONN
+  11       MIPI_DSI0_L2_P_CONN
+  12       MIPI_DSI0_L0_M_CONN
+  13       GND
+  14       GND
+  15       MIPI_DSI0_L3_M_CONN
+  16       SOC_CAM_MCLK0_R
+  17       MIPI_DSI0_L3_P_CONN
+  18       SOC_CAM_MCLK1_R
+  19       GND
+  20       GND
+  21       CSI0_C0_LN0_M
+  22       CCI_I2C_SDA1_CONN
+  23       CSI0_B0_LN0_P
+  24       CCI_I2C_SCL1_CONN
+  25       GND
+  26       GND
+  27       CSI0_B1_LN1_M
+  28       CSI1_B2_LN3_P
+  29       CSI0_A1_LN1_P
+  30       CSI1_C2_LN3_M
+  31       GND
+  32       GND
+  33       CSI0_A0_CLK_M
+  34       CSI1_C1_LN2_P
+  35       CSI0_NC_CLK_P
+  36       CSI1_A2_LN2_M
+  37       GND
+  38       GND
+  39       CSI0_A2_LN2_M
+  40       CSI1_NC_CLK_P
+  41       CSI0_C1_LN2_P
+  42       CSI1_A0_CLK_M
+  43       GND
+  44       GND
+  45       CSI0_C2_LN3_M
+  46       CSI1_A1_LN1_P
+  47       CSI0_B2_LN3_P
+  48       CSI1_B1_LN1_M
+  49       GND
+  50       GND
+  51       CCI_I2C_SCL0_CONN
+  52       CSI1_B0_LN0_P
+  53       CCI_I2C_SDA0_CONN
+  54       CSI1_C0_LN0_M
+  55       GND
+  56       GND
+  57       DC_IN
+  58       PWR_3P3V
+  59       DC_IN
+  60       PWR_3P3V
+
+JMISC1 | VALUE UNAVAILABLE | B.Cu | 62 pads
+  1        MCU_PSSI_D0
+  2        MCU_SDMMC1_CMD_PD2
+  3        MCU_PSSI_D1
+  4        MCU_TRACE_CLK
+  5        MCU_PSSI_D2
+  6        MCU_TRACE_D0
+  7        MCU_PSSI_D3
+  8        MCU_TRACE_D2
+  9        MCU_PSSI_D4
+  10       MCU_TRACE_D3
+  11       MCU_PSSI_D5
+  12       MCU_PE7
+  13       MCU_PSSI_D6
+  14       MCU_PE8
+  15       MCU_PSSI_D7
+  16       MCU_I2C4_SCL_PF14_CONN
+  17       MCU_PSSI_PDCK
+  18       MCU_I2C4_SDA_PF15_CONN
+  19       MCU_PSSI_RDY
+  20       MCU_OPAMP1_VOUT_PA3
+  21       MCU_PSSI_DE
+  22       MCU_OPAMP1_ VINP_PA0
+  23       MCU_MCO_PA8
+  24       MCU_OPAMP1_ VINM_PA1
+  25       MCU_CRS_SYNC_PA10
+  26       GND
+  27       GND
+  28       EAR_P_R
+  29       MIC2_INP_CONN
+  30       EAR_M_R
+  31       MIC2_INN_CONN
+  32       LINEOUT_P_CONN
+  33       MIC2_BIAS_CONN
+  34       LINEOUT_M_CONN
+  35       GND
+  36       HPH_L_CONN
+  37       SOC_GPIO_0_SE0
+  38       HPH_R_CONN
+  39       SOC_GPIO_1_SE0
+  40       HPH_REF_CONN
+  41       SOC_GPIO_2_SE0
+  42       HS_DET
+  43       SOC_GPIO_3_SE0
+  44       GND
+  45       SOC_GPIO_86_SE0
+  46       SOC_GPIO_98
+  47       SOC_GPIO_82_SE0
+  48       SOC_GPIO_99
+  49       SOC_GPIO18
+  50       SOC_GPIO_100
+  51       SOC_GPIO28
+  52       SOC_GPIO_101
+  53       PWR_3P3V
+  54       5V_SYS
+  55       PWR_3P3V
+  56       5V_SYS
+  57       VREG_L15A_1P8V
+  58       GND
+  59       VCOIN
+  60       VBAT
+
+JSPI1 | VALUE UNAVAILABLE | F.Cu | 6 pads
+  1        MCU_SPI2_MISO_PC2_CONN
+  2        5V_SYS
+  3        MCU_SPI2_CLK_PD1_CONN
+  4        MCU_SPI2_MOSI_PC3_CONN
+  5        MCU_NRST
+  6        GND
+
+JUSB1 | VALUE UNAVAILABLE | F.Cu | 32 pads
+  A1       GND
+  A2       MUX_SSTXP1_C
+  A3       MUX_SSTXN1_C
+  A4       5V_USB_VBUS
+  A5       USB_CC1
+  A6       USB0_HS_DP
+  A7       USB0_HS_DM
+  A8       MUX_SBU1
+  A9       5V_USB_VBUS
+  A10      MUX_SSRXN2_C
+  A11      MUX_SSRXP2_C
+  A12      GND
+  B1       GND
+  B2       MUX_SSTXP2_C
+  B3       MUX_SSTXN2_C
+  B4       5V_USB_VBUS
+  B5       USB_CC2
+  B6       USB0_HS_DP
+  B7       USB0_HS_DM
+  B8       MUX_SBU2
+  B9       5V_USB_VBUS
+  B10      MUX_SSRXN1_C
+  B11      MUX_SSRXP1_C
+  B12      GND
+  S1       GND
+  S2       GND
+  S3       GND
+  S4       GND
+  S5       GND
+  S6       GND
+
+QWIIC1 | VALUE UNAVAILABLE | F.Cu | 6 pads
+  1        GND
+  2        PWR_3P3V
+  3        MCU_I2C4_SDA_PD13_CONN
+  4        MCU_I2C4_SCL_PD12_CONN
+  5        Net_721
+  6        Net_720
+
+Unresolved connector references: 0
+Semiconductors missing values: 182
+Manufacturer reference evidence: 528 records
+Manufacturing CSV: sources\Arduino\UNO-Q\native\ABX00162-cad-files\ABX00162-cad-files\smt_dip_count.csv
+[["48DMVQAD1_SGDJV-20250922_1010.brd", "NUM", "REF"], ["SMT_TOP", "409", "C2815,D26102,D26103,D26104,D26105,C2810,C2811,U2803,L2803,D27098,D27085,D27097,D27084,D27096,D27083,D27095,D27082,D27094,D27081,D27093,D27080,D27092,D27079,D27086,D27073,D27072,D27071,D27070,D27069,D27068,D27067,D27066,D27059,D27060,D27058,D27057,D27056,D27055,D27054,D27053,D27046,D27047,D27045,D27044,D27043,D27042,D27041,D27040,D27033,D27032,D27031,D27030,D27029,D27028,D27027,D27034,D27021,D27020,D27019,D27018,D27017,D27016,D27015,D27014,D27007,D27008,D27006,D27005,D27004,D27003,D27002,D27001,D27104,D27103,D27102,D27101,D27100,D27099,D27091,D27090,D27089,D27088,D27087,D27078,D27076,D27077,D27075,D27074,D27065,D27064,D27063,D27062,D27061,D27052,D27051,D27050,D27049,D27048,D27039,D27038,D27037,D27036,D27035,D27026,D27025,D27024,D27023,D27022,D27013,D27012,D27011,D27010,D27009,C501,D27301,D27302,D27401,D27402,JBTN1,SOC1,DRAM1,C2816,C2812,C606,C604,C605,C601,C608,C1002,C1003,C2607,C3016,C2608,C2633,C2632,C1201,C1203,C1202,C2814,C2813,C720,C721,C703,C702,C603,C602,C718,C719,C717,C701,C510,C508,C507,C512,C511,C509,C609,C1001,C821,C825,C1004,C819,C815,C820,C707,C2605,C2609,C3020,C3003,C3011,C3012,C3019,C3002,C3022,C3021,C3018,C3017,C2611,C1601,C1602,C2922,C2921,C2923,C2610,C2924,C1603,C1604,C816,C716,C2629,C2630,C2601,C2602,C2628,C2627,C2604,C2603,C805,C824,C832,C705,C704,C503,C502,C506,C505,C504,C828,C827,C812,C814,C813,C3010,C3001,C3026,C3025,C714,C715,C817,R2671,R2670,R3028,R1302,R1201,R1301,R1206,R1205,R2811,R2812,R2815,R2814,R2816,R2813,R3026,R3027,R705,R1202,R1203,R1522,R1601,R1207,R603,R604,R607,R706,R606,R605,R707,R503,R502,R501,R601,R902,R901,R702,R701,R703,R3004,R3023,R3025,R1504,R1507,R1508,R1501,R1502,R1503,R1321,R708,R3005,R3006,R1509,R1510,R1505,R1506,R3017,R3016,R3003,R2660,R3001,R3002,R3014,R3018,R2661,R3007,R3020,R3019,R3015,R1602,R3024,R2901,R2902,R2908,R2617,R2618,R2619,R2614,R2615,R1320,R1319,R2613,R2616,R1316,R1318,R1317,R1315,R1304,R1306,R1303,R1305,R1310,R1312,R1311,R1309,R1314,R1313,R1208,R1308,R1307,R2905,R2904,R2903,R2906,R1204,R2909,R2665,R2664,R709,RT1901,L601,C3027,C607,C713,C708,C711,C1804,C712,C709,C710,C1803,C809,C808,C1708,C1706,C810,C811,C806,C807,C1007,C1008,C1011,C1012,C1006,C1005,C1009,C1010,C2911,C610,C706,C823,C830,C831,C826,C829,C822,C818,C2907,C2912,C2909,C2901,F501,L1002,L1001,L1004,L1003,Y701,PMIC1,D26009,D26003,D26008,D26007,D26006,D26005,D26017,R2710,R2703,R2704,R2705,R2706,R2707,R2709,R2708,R2702,R2701,R2711,R2735,R3010,R3011,R3013,U2602,U2601,U2604,JCTL1,D27201,U3001,JUSB1,Y3001,U3004,QWIIC1,U2901"], ["SMT_BOTTOM", "390", "R2817,D2802,D2803,D2801,D26201,U2501,C2501,C2525,EMMC1,U1102,Y2501,C2618,C2619,C2631,C2801,C2808,C3028,C2529,C1702,C1703,C2217,C2207,C901,C2204,C1925,C2102,C2103,C2105,C2104,C2106,C1936,C1847,C1848,C1810,C1738,C1733,C1821,C1811,C1938,C1850,C1731,C1928,C1927,C1926,C1836,C1737,C1820,C1819,C1812,C1808,C1739,C1809,C1730,C1729,C1736,C1718,C1907,C1844,C1906,C1728,C1732,C1740,C1813,C1741,C1722,C1807,C1912,C1828,C1825,C1716,C1719,C1717,C1713,C1710,C1709,C1711,C1712,C1715,C1725,C1940,C1923,C1922,C1920,C1919,C1939,C1918,C1911,C1704,C1826,C1843,C1827,C1724,C1723,C1714,C1721,C1720,C2614,C3005,C3006,C3015,C3014,C3008,C3009,C513,C514,C2620,C1101,C1104,C2509,C2513,C2504,C2516,C2505,C2503,C2624,C2623,C2802,C2803,C2702,C1102,C2806,C1103,C2510,C2526,C2528,C2701,C2706,C2807,C2511,C2519,C2506,C2527,C2705,C2515,C2522,C2704,C2523,C2521,C2626,C2703,C2615,C2616,C2617,C2512,C2508,C2507,C2518,C2625,C902,C2621,C2622,C2206,C2211,C2214,C2212,C2203,C2210,C2208,C2202,C2220,C2205,C2218,C2213,C2209,C2219,C1831,C1830,C802,C801,C2201,C1934,C2101,C2107,C1935,C1937,C1913,C1902,C1916,C1915,C1914,C1903,C1839,C1815,C1742,C1930,C1929,C1842,C1905,C1837,C1822,C1816,C1814,C1910,C1908,C1835,C1823,C1817,C1701,C1933,C1932,C1931,C1909,C1904,C804,C803,C1833,C1806,C1805,C1734,C1735,C1901,C1838,C1924,C1921,C1917,C1851,C1829,C1840,C1743,C1841,C1834,C3004,C3013,C3007,C2520,C2517,R2517,R2802,R2516,R2515,R1401,R2201,R2202,R2113,R2114,R2645,R2642,R2644,R2643,R3022,R2667,R2668,R2666,R2669,R2631,R2638,R2632,R2639,R2635,R2634,R2610,R2611,R2607,R2608,R2606,R2633,R2636,R2637,R2609,R2612,R2605,R2646,R1101,R2505,R2506,R2507,R2623,R2809,R2808,R2803,R2713,R1102,R2514,R2801,R2712,R2717,R2806,R2805,R2513,R2512,R2716,R2804,R2511,R2509,R2715,R2641,R2640,R2621,R2714,R2622,R2625,R2626,R2508,R2501,R2502,R2504,R2503,R2624,R2810,RT701,L2801,L2802,C2215,C1801,C1802,C1705,C1707,C2502,C1105,C1106,C2216,C1845,C1846,C1727,C1818,C1824,C1849,C2524,C2805,C2514,R2807,D26002,D26001,D26087,D26046,D26088,D26047,D26090,D26089,D26049,D26048,D26051,D26063,D26065,D26066,D26050,D26099,D26069,D26064,D26067,D26091,D26070,D26092,D26093,D26071,D26072,D26094,D26073,D26075,D26074,D26101,D26076,D26100,D26097,R2732,R2729,R2733,R2734,R2731,R2730,R2724,R2723,R2725,R2726,R3009,R3012,R2727,R2728,U2612,U2605,U2608,U2611,U2606,U2610,U2609,U2607,Q2802,U1101,Q2801,Q2707,Q2709,Q2708,Y2502,C2804,C2809,U2801,U2802,JMISC1,JMEDIA1,MCU1"], ["DIP_TOP", "2", "JDIGITAL1,JANALOG1"], ["DIP_BOTTOM", "0", ""]]
+
+=== VENTUNO-Q ===
+Connector candidates: 20
+
+J1 | CX90B2-24P | F.Cu | 30 pads
+  A1       GND
+  A2       USBC_SSTX1_P
+  A3       USBC_SSTX1_N
+  A4       PA_VBUS
+  A5       USBC_CC1
+  A6       MD_USB0_3.1.HS_D_1_P
+  A7       MD_USB0_3.1.HS_D_1_N
+  A8       USBC_SBU1
+  A9       PA_VBUS
+  A10      USBC_SSRX2_N
+  A11      USBC_SSRX2_P
+  A12      GND
+  B1       GND
+  B2       USBC_SSTX2_P
+  B3       USBC_SSTX2_N
+  B4       PA_VBUS
+  B5       USBC_CC2
+  B6       MD_USB0_3.1.HS_D_1_P
+  B7       MD_USB0_3.1.HS_D_1_N
+  B8       USBC_SBU2
+  B9       PA_VBUS
+  B10      USBC_SSRX1_N
+  B11      USBC_SSRX1_P
+  B12      GND
+  FIXING   NO NET
+  FIXING   NO NET
+  SHIELD1  GND
+  SHIELD2  GND
+  SHIELD3  GND
+  SHIELD4  GND
+
+J10 | MDT580M01001 | F.Cu | 71 pads
+  1        GND
+  2        NetC224_2
+  3        GND
+  4        NetC224_2
+  5        MD_PCIE1_4LANES.RX3_1_N
+  6        NO NET
+  7        MD_PCIE1_4LANES.RX3_1_P
+  8        NO NET
+  9        GND
+  10       NO NET
+  11       MD_PCIE1_4LANES.TX3_1_N
+  12       NetC224_2
+  13       MD_PCIE1_4LANES.TX3_1_P
+  14       NetC224_2
+  15       GND
+  16       NetC224_2
+  17       MD_PCIE1_4LANES.RX2_1_N
+  18       NetC224_2
+  19       MD_PCIE1_4LANES.RX2_1_P
+  20       NO NET
+  21       GND
+  22       NetJ10_22
+  23       MD_PCIE1_4LANES.TX2_1_N
+  24       NO NET
+  25       MD_PCIE1_4LANES.TX2_1_P
+  26       NO NET
+  27       GND
+  28       NO NET
+  29       MD_PCIE1_4LANES.RX1_1_N
+  30       NO NET
+  31       MD_PCIE1_4LANES.RX1_1_P
+  32       GND
+  33       GND
+  34       NO NET
+  35       MD_PCIE1_4LANES.TX1_1_N
+  36       NO NET
+  37       MD_PCIE1_4LANES.TX1_1_P
+  38       GND
+  39       GND
+  40       NetD41_2
+  41       MD_PCIE1_4LANES.RX0_1_N
+  42       NetD42_2
+  43       MD_PCIE1_4LANES.RX0_1_P
+  44       NO NET
+  45       GND
+  46       NO NET
+  47       MD_PCIE1_4LANES.TX0_1_N
+  48       NO NET
+  49       MD_PCIE1_4LANES.TX0_1_P
+  50       NetD35_2
+  51       GND
+  52       NetD34_2
+  53       MD_PCIE1_4LANES.REFCLK_1_N
+  54       NetD33_2
+  55       MD_PCIE1_4LANES.REFCLK_1_P
+  56       NO NET
+  57       GND
+  58       NO NET
+  67       NO NET
+  68       NO NET
+  69       NO NET
+  70       NetC224_2
+  71       GND
+  72       NetC224_2
+  73       NO NET
+  74       NetC224_2
+  75       GND
+  FIXING   GND
+  FIXING   GND
+
+J13 | SM04B-SRSS-TB(LF)(SN) | F.Cu | 6 pads
+  1        GND
+  2        +3V3_LIMITED
+  3        PC9
+  4        PA8
+  FIX      GND
+  FIX      GND
+
+J2 | TRJT9010A98NL | F.Cu | 21 pads
+  1        NetC12_2
+  2        ETH_PHY_TRX2_N
+  3        ETH_PHY_TRX2_P
+  4        ETH_PHY_TRX1_P
+  5        ETH_PHY_TRX1_N
+  6        NetC12_2
+  7        NetC12_2
+  8        ETH_PHY_TRX3_P
+  9        ETH_PHY_TRX3_N
+  10       ETH_PHY_TRX0_N
+  11       ETH_PHY_TRX0_P
+  12       NetC12_2
+  13       NetJ2_13
+  14       +3V3
+  15       NetJ2_15
+  16       +3V3
+  17       NetJ2_17
+  SH1      NO NET
+  SH2      NetC66_1
+
+J3_1 | TF31-22S-0.5SH(800) | F.Cu | 24 pads
+  1        GND
+  2        CSI2_L0_N
+  3        CSI2_L0_P
+  4        GND
+  5        CSI2_L1_N
+  6        CSI2_L1_P
+  7        GND
+  8        CSI2_CK_N
+  9        CSI2_CK_P
+  10       GND
+  11       CSI2_L2_N
+  12       CSI2_L2_P
+  13       GND
+  14       CSI2_L3_N
+  15       CSI2_L3_P
+  16       GND
+  17       FLAT2_GPIO_PIN17_3V3_41
+  18       NetD8_1_5
+  19       GND
+  20       MD_CCI_I2C4_3V3.SCL_1
+  21       MD_CCI_I2C4_3V3.SDA_1
+  22       +3V3
+  FIX      GND
+  FIX      GND
+
+J3_2 | TF31-22S-0.5SH(800) | F.Cu | 24 pads
+  1        GND
+  2        B_LN0_2_N
+  3        B_LN0_2_P
+  4        GND
+  5        B_LN1_2_N
+  6        B_LN1_2_P
+  7        GND
+  8        B_CLK_2_N
+  9        B_CLK_2_P
+  10       GND
+  11       B_LN2_2_N
+  12       B_LN2_2_P
+  13       GND
+  14       B_LN3_2_N
+  15       B_LN3_2_P
+  16       GND
+  17       FLAT0_GPIO_PIN17_3V3_41
+  18       NetD8_2_5
+  19       GND
+  20       MD_CCI_I2C0_3V3.SCL_1
+  21       MD_CCI_I2C0_3V3.SDA_1
+  22       +3V3
+  FIX      GND
+  FIX      GND
+
+J3_3 | TF31-22S-0.5SH(800) | F.Cu | 24 pads
+  1        GND
+  2        B_LN0_1_N
+  3        B_LN0_1_P
+  4        GND
+  5        B_LN1_1_N
+  6        B_LN1_1_P
+  7        GND
+  8        B_CLK_1_N
+  9        B_CLK_1_P
+  10       GND
+  11       B_LN2_1_N
+  12       B_LN2_1_P
+  13       GND
+  14       B_LN3_1_N
+  15       B_LN3_1_P
+  16       GND
+  17       FLAT1_GPIO_PIN17_3V3_41
+  18       NetD8_3_5
+  19       GND
+  20       MD_CCI_I2C2_3V3.SCL_1
+  21       MD_CCI_I2C2_3V3.SDA_1
+  22       +3V3
+  FIX      GND
+  FIX      GND
+
+J4 | 19PF-P3-S297 | F.Cu | 25 pads
+  1        HDMI_TX2_P
+  2        GND
+  3        HDMI_TX2_N
+  4        HDMI_TX1_P
+  5        GND
+  6        HDMI_TX1_N
+  7        HDMI_TX0_P
+  8        GND
+  9        HDMI_TX0_N
+  10       HDMI_CLK_P
+  11       GND
+  12       HDMI_CLK_N
+  13       NetD16_1
+  14       NO NET
+  15       NetD16_2
+  16       NetD16_5
+  17       GND
+  18       NetC71_2
+  19       NetD16_4
+  SH1      GND
+  SH2      GND
+  SH3      GND
+  SH4      GND
+
+J5 | SHDT-2014-TS | F.Cu | 3 pads
+  1        7V-24V
+  2        GND
+  3        GND
+
+J6 | 23TW-018 | F.Cu | 40 pads
+  1        +3V3_LIMITED
+  2        +5V_LIMITED
+  3        JHAT_GPIO_2_20
+  4        +5V_LIMITED
+  5        JHAT_GPIO_3_20
+  6        GND
+  7        JHAT_GPIO_4_20
+  8        JHAT_GPIO_14_20
+  9        GND
+  10       JHAT_GPIO_15_20
+  11       JHAT_GPIO_17_20
+  12       JHAT_GPIO_18_20
+  13       JHAT_GPIO_27_20
+  14       GND
+  15       JHAT_GPIO_22_20
+  16       JHAT_GPIO_23_20
+  17       +3V3_LIMITED
+  18       JHAT_GPIO_24_20
+  19       JHAT_GPIO_10_20
+  20       GND
+  21       JHAT_GPIO_9_20
+  22       JHAT_GPIO_25_20
+  23       JHAT_GPIO_11_20
+  24       JHAT_GPIO_8_20
+  25       GND
+  26       JHAT_GPIO_7_20
+  27       JHAT_GPIO_0_20
+  28       JHAT_GPIO_1_20
+  29       JHAT_GPIO_5_20
+  30       GND
+  31       JHAT_GPIO_6_20
+  32       JHAT_GPIO_12_20
+  33       JHAT_GPIO_13_20
+  34       GND
+  35       JHAT_GPIO_19_20
+  36       JHAT_GPIO_16_20
+  37       JHAT_GPIO_26_20
+  38       JHAT_GPIO_20_20
+  39       GND
+  40       JHAT_GPIO_21_20
+
+J7 | 209B-DA12 | F.Cu | 22 pads
+  1        NetC147_2
+  2        USB4_D_N
+  3        USB4_D_P
+  4        GND
+  5        USB4_SSRX_N
+  6        USB4_SSRX_P
+  7        GND
+  8        USB4_CAP_SSTX_N
+  9        USB4_CAP_SSTX_P
+  10       NetC35_2
+  11       USB2_D_N
+  12       USB2_D_P
+  13       GND
+  14       USB2_SSRX_N
+  15       USB2_SSRX_P
+  16       GND
+  17       USB2_CAP_SSTX_N
+  18       USB2_CAP_SSTX_P
+  19       GND
+  20       GND
+  21       GND
+  22       GND
+
+J8 | DG127-5.0-05P-13-00Z(H) | F.Cu | 5 pads
+  1        7V-24V
+  2        GND
+  3        GND
+  4        NetC361_1
+  5        NetC342_1
+
+JANALOG | 20TW-995 | F.Cu | 14 pads
+  1        BOOT0
+  2        +3V3_LIMITED
+  3        NRST
+  4        +3V3_LIMITED
+  5        +5V_LIMITED
+  6        GND
+  7        GND
+  8        NetD2_2
+  9        PA4
+  10       PA5
+  11       PE12
+  12       PE13
+  13       PE14
+  14       PE15
+
+JCTL | 20TW-638 | F.Cu | 10 pads
+  1        GND
+  2        FORCE_BOOT_3V3_1
+  3        NetD61_2
+  4        MD_GPIO_43
+  5        NetD62_2
+  6        MD_GPIO_44
+  7        GND
+  8        ~{PM_RESIN_N_3V3}_1
+  9        SOM_VREG_MDPX3_1P8
+  10       NetJCTL_10
+
+JDIGITAL | 20TW-994 | F.Cu | 18 pads
+  1        PB11
+  2        PB10
+  3        PB0
+  4        PB1
+  5        PB6
+  6        PB5
+  7        PB2
+  8        PB3
+  9        PB4
+  10       PB7
+  11       PB12
+  12       PB15
+  13       PB14
+  14       PB13
+  15       GND
+  16       NetC107_2
+  17       PH12
+  18       PH11
+
+JFAN | B4B-PH-SM4-TB(LF)(SN) | F.Cu | 6 pads
+  1        NetD69_2
+  2        NetD70_2
+  3        NetD71_2
+  4        GND
+  FIX      GND
+  FIX      GND
+
+JMEDIA | CSEC202-3002A001C1AF | B.Cu | 60 pads
+  1        GND
+  2        GND
+  3        A_CLK_3_N
+  4        A_LN1_3_P
+  5        A_CLK_3_P
+  6        A_LN1_3_N
+  7        GND
+  8        GND
+  9        A_LN2_3_N
+  10       A_LN0_3_P
+  11       A_LN2_3_P
+  12       A_LN0_3_N
+  13       GND
+  14       GND
+  15       A_LN3_3_N
+  16       MD_GPIO_67_1
+  17       A_LN3_3_P
+  18       MD_GPIO_68_1
+  19       GND
+  20       GND
+  21       A_LN0_2_N
+  22       MD_CCI_I2C2.SDA_1
+  23       A_LN0_2_P
+  24       MD_CCI_I2C2.SCL_1
+  25       GND
+  26       GND
+  27       A_LN1_2_N
+  28       A_LN3_1_P
+  29       A_LN1_2_P
+  30       A_LN3_1_N
+  31       GND
+  32       GND
+  33       A_CLK_2_N
+  34       A_LN2_1_P
+  35       A_CLK_2_P
+  36       A_LN2_1_N
+  37       GND
+  38       GND
+  39       A_LN2_2_N
+  40       A_CLK_1_P
+  41       A_LN2_2_P
+  42       A_CLK_1_N
+  43       GND
+  44       GND
+  45       A_LN3_2_N
+  46       A_LN1_1_P
+  47       A_LN3_2_P
+  48       A_LN1_1_N
+  49       GND
+  50       GND
+  51       MD_CCI_I2C0.SCL_1
+  52       A_LN0_1_P
+  53       MD_CCI_I2C0.SDA_1
+  54       A_LN0_1_N
+  55       GND
+  56       GND
+  57       NetD43_2
+  58       +3V3
+  59       NetD43_2
+  60       +3V3
+
+JMISC | CSEC202-3002A001C1AF | B.Cu | 60 pads
+  1        PA9
+  2        PE2
+  3        PC7
+  4        PE3
+  5        PC8
+  6        PE4
+  7        PE1
+  8        PE5
+  9        PC11
+  10       PE6
+  11       PD3
+  12       PE7
+  13       PF4
+  14       PE8
+  15       PI7
+  16       PF1
+  17       PA6
+  18       PF0
+  19       PI5
+  20       PA0
+  21       PH8
+  22       PA1
+  23       PA11
+  24       PA2
+  25       PA12
+  26       GND
+  27       GND
+  28       NetD103_1
+  29       NetC209_2
+  30       NetD103_2
+  31       NetC217_2
+  32       NetD103_4
+  33       MIC_IN5_IN6.BIAS_1
+  34       NetD103_5
+  35       GND
+  36       NetC248_2
+  37       MD_GPIO_10
+  38       NetC295_2
+  39       MD_GPIO_11
+  40       NetD104_4
+  41       MD_GPIO_12
+  42       NetD104_5
+  43       MD_GPIO_13
+  44       GND
+  45       MD_GPIO_15
+  46       MD_LPASS_GPIO_120
+  47       MD_GPIO_14
+  48       MD_LPASS_GPIO_121
+  49       MD_GPIO_73_1
+  50       MD_LPASS_GPIO_122
+  51       MD_GPIO_74_1
+  52       MD_LPASS_GPIO_123
+  53       +3V3
+  54       +5V
+  55       +3V3
+  56       +5V
+  57       SOM_VREG_MDPX3_1P8
+  58       GND
+  59       NetD106_2
+  60       NO NET
+
+JOMEGA | CSEC202-5002A001C1AF | B.Cu | 100 pads
+  1        7V-24V
+  2        GND
+  3        7V-24V
+  4        GND
+  5        7V-24V
+  6        GND
+  7        7V-24V
+  8        GND
+  9        7V-24V
+  10       GND
+  11       7V-24V
+  12       GND
+  13       7V-24V
+  14       GND
+  15       GND
+  16       GND
+  17       GND
+  18       USB1_CAP_SSTX_P
+  19       GND
+  20       USB1_CAP_SSTX_N
+  21       GND
+  22       GND
+  23       GND
+  24       USB1_D_P
+  25       GND
+  26       USB1_D_N
+  27       GND
+  28       GND
+  29       GND
+  30       USB1_SSRX_P
+  31       GND
+  32       USB1_SSRX_N
+  33       GND
+  34       GND
+  35       GND
+  36       USB3_CAP_SSTX_P
+  37       GND
+  38       USB3_CAP_SSTX_N
+  39       PC0
+  40       GND
+  41       PC1
+  42       USB3_D_P
+  43       PC2
+  44       USB3_D_N
+  45       PC3
+  46       GND
+  47       PD12
+  48       USB3_SSRX_P
+  49       PD13
+  50       USB3_SSRX_N
+  51       PD14
+  52       GND
+  53       PD15
+  54       NetJOMEGA_54
+  55       PI2
+  56       NetJOMEGA_56
+  57       MIC_IN5_IN6.INP_1
+  58       NetJOMEGA_58
+  59       MIC_IN5_IN6.INN_1
+  60       NetJOMEGA_60
+  61       MIC_IN5_IN6.BIAS_1
+  62       MD_GPIO_39
+  63       SAIL_JTAG.TMS_1
+  64       MD_GPIO_40
+  65       SAIL_JTAG.TDO_1
+  66       MD_GPIO_37
+  67       SAIL_JTAG.TDI_1
+  68       MD_GPIO_38
+  69       SAIL_JTAG.TCK_1
+  70       PM_PS_HOLD_1
+  71       SAIL_JTAG.SRST_1_N
+  72       MD_GPIO_52
+  73       SAIL_JTAG.TRST_1_N
+  74       ~{PWR_EN_N_3V3}_1
+  75       GND
+  76       MD_GPIO_79_1
+  77       SOM_VREG_S5S_SPX3_1P8
+  78       ~{PM_RESIN_N_3V3}_1
+  79       SOM_VREG_MDPX3_1P8
+  80       RTSS_RESIN_1_N
+  81       SOM_VREG_MDPX3_1P8
+  82       RTSS_PS_HOLD_SPX3_1P8_1
+  83       MD_GPIO_43
+  84       GND
+  85       MD_GPIO_44
+  86       PD5
+  87       ~{POWER_DISABLE_7-24V}_1
+  88       PI9
+  89       FORCE_BOOT_3V3_1
+  90       GND
+  91       +3V3
+  92       PA10
+  93       +3V3
+  94       PD9
+  95       +3V3
+  96       GND
+  97       +5V
+  98       PF6
+  99       +5V
+  100      PF7
+
+JSPI | 23TW-025 | F.Cu | 6 pads
+  1        PF14
+  2        +5V_LIMITED
+  3        PC10
+  4        PC12
+  5        NRST
+  6        GND
+
+Unresolved connector references: 0
+Semiconductors missing values: 0
+Manufacturer reference evidence: 0 records
+
+=== UNIQUE SPICE MODEL CANDIDATES ===
+2N7002DW-7-F                                3
+ADV7535BCBZ-RL                              1
+ATA6563-GBQW1                               1
+CYPD6129-52LQXI                             1
+DF2B7ASL,L3F                               44
+INA232AIDDFR                                1
+KTS1900GXAA-TA                              2
+LMR51440SDRRR                               1
+LTC6993CDCB-1#TRMPBF                        1
+LTST-C191TBKT-5A                          104
+MAX98091ETM+T                               1
+MP2013GG-Z                                  1
+MP20312GTF-0000                             1
+MP5077GG-Z                                  6
+MPQ2179GQHE-AEC1-C901-Z                     2
+MPQ4371GVE-1001-AECC901-Z                   3
+MX25UW25345GXDI00-TR                        1
+NFA725B                                     1
+PI7C9X2G304EV                               1
+PJGBLC24C-AU_R1_000A1                       3
+QCA8081                                     1
+RCLAMP0524PATCT                            46
+SGM3157YC6/TR                               1
+SMBJ24CA                                    4
+SN74LVC1G07DRLR                             8
+SQS414CENW-T1_GE3                           4
+STM32H5F5LJH7Q                              1
+SX34_R1_00001                               4
+TMUXHS4446RETT                              1
+TS3DV642A0RUAR                              3
+TUSB7340RKMR                                1
+TXS0104ERUTR                                5
+TXS0108ERKSR                                5
+
+=== VENTUNO Q SCHEMATIC CONVERSION ===
+CAN_PHY: converted_unqualified
+Parameter Set not currently supported.
+
+HEADERS_JCTL: converted_unqualified
+HEADERS_JHAT: converted_unqualified
+HEADERS_JMEDIA_JMISC: converted_unqualified
+HEADERS_JOMEGA: converted_unqualified
+HEADERS_UNO: converted_unqualified
+LOAD_SWITCH_5V: converted_unqualified
+POWER: converted_unqualified
+Parameter Set not currently supported.
+
+POWER_DCDC_SOM: existing_unqualified
+POWER_REGULATORS_CARRIER: existing_unqualified
+QWIIC: converted_unqualified
+STM32: converted_unqualified
+Parameter Set not currently supported.
+
+TRANSLATOR_4CH: existing_unqualified
+TRANSLATOR_8CH: existing_unqualified
+USB_PD_CONTROLLER: converted_unqualified
+Parameter Set not currently supported.
+
+
+=== SUMMARY ===
+[
+  {
+    "board": "UNO-Q",
+    "connector_candidates": 9,
+    "unresolved_connectors": 0,
+    "missing_semiconductor_values": 182,
+    "passive_components": 599,
+    "reference_evidence_records": 528,
+    "manufacturing_csv_files": 1
+  },
+  {
+    "board": "VENTUNO-Q",
+    "connector_candidates": 20,
+    "unresolved_connectors": 0,
+    "missing_semiconductor_values": 0,
+    "passive_components": 949,
+    "reference_evidence_records": 0,
+    "manufacturing_csv_files": 0
+  }
+]
+Unique semiconductor models: 33
+Schematic conversion records: 15
+Existing Fritzing packages unchanged.
+PASS: Inventory and reconciliation stage completed.

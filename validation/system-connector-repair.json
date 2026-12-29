@@ -1,0 +1,474 @@
+{
+  "status": "PASS",
+  "components_repaired": 5,
+  "logical_interfaces_repaired": 25,
+  "backup": "D:\\Engineering\\Fritzing-Parts\\rollback\\system-connector-geometry-20261229T173255174303Z",
+  "runtime_validation": "PENDING",
+  "components": [
+    {
+      "module": "fcc.arduino.uno_q.2gb.system.v1",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_arduino_uno_q_2gb_system.fzpz",
+      "interfaces_repaired": 4,
+      "interfaces": [
+        {
+          "connector": "connector10000",
+          "name": "USB-C",
+          "group": "JUSB1",
+          "physical_contacts": 24,
+          "terminal": [
+            37.846,
+            10.048682
+          ],
+          "attachment_region": [
+            34.436,
+            8.863682,
+            6.819999999999993,
+            2.3699999999999974
+          ]
+        },
+        {
+          "connector": "connector10001",
+          "name": "Qwiic",
+          "group": "QWIIC1",
+          "physical_contacts": 4,
+          "terminal": [
+            14.3509,
+            66.832882
+          ],
+          "attachment_region": [
+            12.150899999999998,
+            65.832882,
+            4.4,
+            2.0
+          ]
+        },
+        {
+          "connector": "connector10002",
+          "name": "Media expansion",
+          "group": "JMEDIA1",
+          "physical_contacts": 60,
+          "terminal": [
+            19.415,
+            81.080897
+          ],
+          "attachment_region": [
+            0.28000000000000114,
+            78.410897,
+            38.269999999999996,
+            5.339999999999975
+          ]
+        },
+        {
+          "connector": "connector10003",
+          "name": "Miscellaneous expansion",
+          "group": "JMISC1",
+          "physical_contacts": 60,
+          "terminal": [
+            19.415,
+            91.180897
+          ],
+          "attachment_region": [
+            0.28000000000000114,
+            88.510897,
+            38.269999999999996,
+            5.340000000000003
+          ]
+        }
+      ],
+      "changed_archive_entries": [
+        "part.fcc_arduino_uno_q_2gb_system.fzp",
+        "svg.breadboard.fcc_arduino_uno_q_2gb_system_breadboard.svg"
+      ],
+      "original_sha256": "6235b5ad384b61a4716060fb2cbc433d8716d2f50a25d1ad8b3e1ed43ce74c11",
+      "revised_sha256": "0940b29403cce7309c363301a96db03bd95ac169e1a43abce91ce201c6b3698c"
+    },
+    {
+      "module": "fcc.arduino.uno_q.4gb.system.v1",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_arduino_uno_q_system.fzpz",
+      "interfaces_repaired": 4,
+      "interfaces": [
+        {
+          "connector": "connector10000",
+          "name": "USB-C",
+          "group": "JUSB1",
+          "physical_contacts": 24,
+          "terminal": [
+            37.846,
+            10.048682
+          ],
+          "attachment_region": [
+            34.436,
+            8.863682,
+            6.819999999999993,
+            2.3699999999999974
+          ]
+        },
+        {
+          "connector": "connector10001",
+          "name": "Qwiic",
+          "group": "QWIIC1",
+          "physical_contacts": 4,
+          "terminal": [
+            14.3509,
+            66.832882
+          ],
+          "attachment_region": [
+            12.150899999999998,
+            65.832882,
+            4.4,
+            2.0
+          ]
+        },
+        {
+          "connector": "connector10002",
+          "name": "Media expansion",
+          "group": "JMEDIA1",
+          "physical_contacts": 60,
+          "terminal": [
+            19.415,
+            81.080897
+          ],
+          "attachment_region": [
+            0.28000000000000114,
+            78.410897,
+            38.269999999999996,
+            5.339999999999975
+          ]
+        },
+        {
+          "connector": "connector10003",
+          "name": "Miscellaneous expansion",
+          "group": "JMISC1",
+          "physical_contacts": 60,
+          "terminal": [
+            19.415,
+            91.180897
+          ],
+          "attachment_region": [
+            0.28000000000000114,
+            88.510897,
+            38.269999999999996,
+            5.340000000000003
+          ]
+        }
+      ],
+      "changed_archive_entries": [
+        "part.fcc_arduino_uno_q_system.fzp",
+        "svg.breadboard.fcc_arduino_uno_q_system_breadboard.svg"
+      ],
+      "original_sha256": "7af6db272912cd386e965665c98d9015bc7a649e9fa36508d9fbd83595ea9022",
+      "revised_sha256": "09ce6b96fce37156736ec88d5e57dccdaa3c2a90731763dc992cc00661dbc63b"
+    },
+    {
+      "module": "fcc.arduino.ventuno_q.system.v1",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_arduino_ventuno_q_system.fzpz",
+      "interfaces_repaired": 13,
+      "interfaces": [
+        {
+          "connector": "connector10000",
+          "name": "USB-C",
+          "group": "J1",
+          "physical_contacts": 24,
+          "terminal": [
+            75.068564,
+            96.42656
+          ],
+          "attachment_region": [
+            71.66856399999999,
+            95.15106,
+            6.800000000000011,
+            2.5509999999999877
+          ]
+        },
+        {
+          "connector": "connector10001",
+          "name": "Ethernet",
+          "group": "J2",
+          "physical_contacts": 17,
+          "terminal": [
+            17.689554,
+            91.65906
+          ],
+          "attachment_region": [
+            9.139554,
+            81.61406,
+            17.1,
+            20.090000000000003
+          ]
+        },
+        {
+          "connector": "connector10002",
+          "name": "Camera 1",
+          "group": "J3_1",
+          "physical_contacts": 22,
+          "terminal": [
+            154.814544,
+            21.174445
+          ],
+          "attachment_region": [
+            153.814544,
+            15.37444,
+            2.0,
+            11.600009999999997
+          ]
+        },
+        {
+          "connector": "connector10003",
+          "name": "Camera 2",
+          "group": "J3_2",
+          "physical_contacts": 22,
+          "terminal": [
+            154.814544,
+            77.174455
+          ],
+          "attachment_region": [
+            153.814544,
+            71.37444999999998,
+            2.0,
+            11.600010000000026
+          ]
+        },
+        {
+          "connector": "connector10004",
+          "name": "Camera 3",
+          "group": "J3_3",
+          "physical_contacts": 22,
+          "terminal": [
+            154.814544,
+            49.174455
+          ],
+          "attachment_region": [
+            153.814544,
+            43.37445,
+            2.0,
+            11.600009999999997
+          ]
+        },
+        {
+          "connector": "connector10005",
+          "name": "HDMI",
+          "group": "J4",
+          "physical_contacts": 19,
+          "terminal": [
+            59.339524,
+            89.37998999999999
+          ],
+          "attachment_region": [
+            57.989523999999996,
+            83.30998999999998,
+            2.700000000000003,
+            12.140000000000015
+          ]
+        },
+        {
+          "connector": "connector10006",
+          "name": "DC power",
+          "group": "J5",
+          "physical_contacts": 3,
+          "terminal": [
+            117.489519,
+            94.44798499999999
+          ],
+          "attachment_region": [
+            114.109514,
+            90.51798,
+            6.760009999999994,
+            7.860009999999988
+          ]
+        },
+        {
+          "connector": "connector10007",
+          "name": "M.2",
+          "group": "J10",
+          "physical_contacts": 67,
+          "terminal": [
+            34.514194,
+            30.30111
+          ],
+          "attachment_region": [
+            24.714194000000003,
+            25.976110000000002,
+            19.599999999999998,
+            8.649999999999995
+          ]
+        },
+        {
+          "connector": "connector10008",
+          "name": "Qwiic",
+          "group": "J13",
+          "physical_contacts": 4,
+          "terminal": [
+            5.363544,
+            24.717444999999998
+          ],
+          "attachment_region": [
+            4.363544,
+            22.517449999999997,
+            2.0,
+            4.3999900000000025
+          ]
+        },
+        {
+          "connector": "connector10009",
+          "name": "Fan",
+          "group": "JFAN",
+          "physical_contacts": 4,
+          "terminal": [
+            72.189524,
+            28.800150000000002
+          ],
+          "attachment_region": [
+            71.189524,
+            24.90015,
+            2.0,
+            7.800000000000001
+          ]
+        },
+        {
+          "connector": "connector10010",
+          "name": "Media expansion",
+          "group": "JMEDIA",
+          "physical_contacts": 60,
+          "terminal": [
+            19.415,
+            114.54585399999999
+          ],
+          "attachment_region": [
+            0.28000000000000114,
+            112.001604,
+            38.269999999999996,
+            5.088499999999982
+          ]
+        },
+        {
+          "connector": "connector10011",
+          "name": "Miscellaneous expansion",
+          "group": "JMISC",
+          "physical_contacts": 60,
+          "terminal": [
+            60.24499999999999,
+            114.54585399999999
+          ],
+          "attachment_region": [
+            41.11,
+            112.001604,
+            38.26999999999998,
+            5.088499999999982
+          ]
+        },
+        {
+          "connector": "connector10012",
+          "name": "Omega expansion",
+          "group": "JOMEGA",
+          "physical_contacts": 100,
+          "terminal": [
+            113.77499999999999,
+            114.64610400000001
+          ],
+          "attachment_region": [
+            81.94,
+            112.00160400000001,
+            63.66999999999999,
+            5.288999999999987
+          ]
+        }
+      ],
+      "changed_archive_entries": [
+        "part.fcc_arduino_ventuno_q_system.fzp",
+        "svg.breadboard.fcc_arduino_ventuno_q_system_breadboard.svg"
+      ],
+      "original_sha256": "412a7197d9fcab1f2cbe12392936477497aea22e8b8beff969bd68397c4331fb",
+      "revised_sha256": "f0af7ffdeedd1c053a4190e4902d313d9aabfa26af18a3089dfcd74db7b2629f"
+    },
+    {
+      "module": "fcc.fcc_as7343_qwiic.system.v1",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_as7343_qwiic_system.fzpz",
+      "interfaces_repaired": 2,
+      "interfaces": [
+        {
+          "connector": "connector10000",
+          "name": "Qwiic 1",
+          "group": "J1",
+          "physical_contacts": 4,
+          "terminal": [
+            20.32,
+            12.700000000000001
+          ],
+          "attachment_region": [
+            19.32,
+            10.48,
+            2.0,
+            4.440000000000001
+          ]
+        },
+        {
+          "connector": "connector10001",
+          "name": "Qwiic 2",
+          "group": "J2",
+          "physical_contacts": 4,
+          "terminal": [
+            5.08,
+            12.700000000000001
+          ],
+          "attachment_region": [
+            4.08,
+            10.48,
+            2.0,
+            4.440000000000001
+          ]
+        }
+      ],
+      "changed_archive_entries": [
+        "part.fcc_as7343_qwiic_system.fzp",
+        "svg.breadboard.fcc_as7343_qwiic_system_breadboard.svg"
+      ],
+      "original_sha256": "29bfc885c852ffabb8477404cde9e7cb988e084bb35cc666d3e5ca230228bfb9",
+      "revised_sha256": "3765e814cf31f3c632a8e61915d1bb746612a9982d46002ada2f555923d31f62"
+    },
+    {
+      "module": "fcc.fcc_veml7700_qwiic.system.v1",
+      "package": "D:\\Engineering\\Fritzing-Parts\\parts\\system-candidates\\fcc_veml7700_qwiic_system.fzpz",
+      "interfaces_repaired": 2,
+      "interfaces": [
+        {
+          "connector": "connector10000",
+          "name": "Qwiic 1",
+          "group": "J5",
+          "physical_contacts": 4,
+          "terminal": [
+            4.8825,
+            12.700000000000001
+          ],
+          "attachment_region": [
+            3.8825000000000003,
+            10.48,
+            2.0,
+            4.440000000000001
+          ]
+        },
+        {
+          "connector": "connector10001",
+          "name": "Qwiic 2",
+          "group": "J3",
+          "physical_contacts": 4,
+          "terminal": [
+            20.5175,
+            12.700000000000001
+          ],
+          "attachment_region": [
+            19.5175,
+            10.48,
+            2.0,
+            4.440000000000001
+          ]
+        }
+      ],
+      "changed_archive_entries": [
+        "part.fcc_veml7700_qwiic_system.fzp",
+        "svg.breadboard.fcc_veml7700_qwiic_system_breadboard.svg"
+      ],
+      "original_sha256": "1c29436edddc3dc3c4f78357bc7b5bdf093cd463c2709023e602b39adcd070bf",
+      "revised_sha256": "07e2dd457c2ab642401384a3d9fad10787c3517ed3df1073a45a2f0b0f4224c6"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "filename": "fcc_arduino_uno_q.fzpz",
+    "module_id": "fcc.arduino.uno_q.4gb.v1",
+    "connectors": 196,
+    "bytes": 1539105,
+    "sha256": "553577243079bbe4e3e4b7f260639520200c602b7b72a7415ec84fec97c9aec6",
+    "views": {
+      "breadboard": {
+        "svg_elements": 5459,
+        "references_checked": 196,
+        "valid": true
+      },
+      "schematic": {
+        "svg_elements": 600,
+        "references_checked": 392,
+        "valid": true
+      },
+      "pcb": {
+        "svg_elements": 201,
+        "references_checked": 196,
+        "valid": true
+      },
+      "icon": {
+        "svg_elements": 5105,
+        "references_checked": 0,
+        "valid": true
+      }
+    },
+    "structural_validation": true,
+    "runtime_qualified": false
+  },
+  {
+    "filename": "fcc_arduino_uno_q_2gb.fzpz",
+    "module_id": "fcc.arduino.uno_q.2gb.v1",
+    "connectors": 196,
+    "bytes": 1539148,
+    "sha256": "64b1e229bcd599935ed1141647840e192261c508e86809af2336dd5a1ba0cdb0",
+    "views": {
+      "breadboard": {
+        "svg_elements": 5459,
+        "references_checked": 196,
+        "valid": true
+      },
+      "schematic": {
+        "svg_elements": 600,
+        "references_checked": 392,
+        "valid": true
+      },
+      "pcb": {
+        "svg_elements": 201,
+        "references_checked": 196,
+        "valid": true
+      },
+      "icon": {
+        "svg_elements": 5105,
+        "references_checked": 0,
+        "valid": true
+      }
+    },
+    "structural_validation": true,
+    "runtime_qualified": false
+  },
+  {
+    "filename": "fcc_arduino_ventuno_q.fzpz",
+    "module_id": "fcc.arduino.ventuno_q.v1",
+    "connectors": 539,
+    "bytes": 1602543,
+    "sha256": "bf5f726634a6ddd52f48878727dd7b7b8a99b7495bbd75d31137840364b5ce16",
+    "views": {
+      "breadboard": {
+        "svg_elements": 11980,
+        "references_checked": 539,
+        "valid": true
+      },
+      "schematic": {
+        "svg_elements": 1641,
+        "references_checked": 1078,
+        "valid": true
+      },
+      "pcb": {
+        "svg_elements": 544,
+        "references_checked": 539,
+        "valid": true
+      },
+      "icon": {
+        "svg_elements": 10897,
+        "references_checked": 0,
+        "valid": true
+      }
+    },
+    "structural_validation": true,
+    "runtime_qualified": false
+  }
+]

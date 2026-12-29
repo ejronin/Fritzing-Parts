@@ -1,0 +1,12 @@
+{
+  "board": "UNO-Q",
+  "canonical_sha256": "863b1c91d8d50f07396c538f494d7cea6e0de7f3d6b5ba68136f2c39f5f1e4f1",
+  "official_documents": 1,
+  "official_pages": 4,
+  "contacts": 196,
+  "interfaces": 8,
+  "contacts_without_net": [],
+  "exceptions": [],
+  "pinout_verified": false,
+  "geometry_verified": false
+}

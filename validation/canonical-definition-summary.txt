@@ -1,0 +1,72 @@
+
+=== UNO-Q ===
+JANALOG1               14 contacts
+JCTL1                  10 contacts
+JDIGITAL1              18 contacts
+JMEDIA1                60 contacts
+JMISC1                 60 contacts
+JSPI1                   6 contacts
+JUSB1                  24 contacts
+QWIIC1                  4 contacts
+{
+  "board": "UNO-Q",
+  "connector_candidates": 196,
+  "excluded_contacts": 19,
+  "bus_candidates": 9,
+  "exceptions": [],
+  "qwiic": {
+    "1": "GND",
+    "2": "PWR_3P3V",
+    "3": "MCU_I2C4_SDA_PD13_CONN",
+    "4": "MCU_I2C4_SCL_PD12_CONN"
+  },
+  "definition": "D:\\Engineering\\Fritzing-Parts\\definitions\\canonical\\uno-q.json",
+  "definition_sha256": "863b1c91d8d50f07396c538f494d7cea6e0de7f3d6b5ba68136f2c39f5f1e4f1"
+}
+
+=== VENTUNO-Q ===
+J1                     24 contacts
+J10                    67 contacts
+J13                     4 contacts
+J2                     17 contacts
+J3_1                   22 contacts
+J3_2                   22 contacts
+J3_3                   22 contacts
+J4                     19 contacts
+J5                      3 contacts
+J6                     40 contacts
+J7                     22 contacts
+J8                      5 contacts
+JANALOG                14 contacts
+JCTL                   10 contacts
+JDIGITAL               18 contacts
+JFAN                    4 contacts
+JMEDIA                 60 contacts
+JMISC                  60 contacts
+JOMEGA                100 contacts
+JSPI                    6 contacts
+{
+  "board": "VENTUNO-Q",
+  "connector_candidates": 539,
+  "excluded_contacts": 30,
+  "bus_candidates": 19,
+  "exceptions": [
+    {
+      "type": "unclassified_interface",
+      "reference": "JSPI"
+    }
+  ],
+  "qwiic": {
+    "1": "GND",
+    "2": "+3V3_LIMITED",
+    "3": "PC9",
+    "4": "PA8"
+  },
+  "definition": "D:\\Engineering\\Fritzing-Parts\\definitions\\canonical\\ventuno-q.json",
+  "definition_sha256": "96a549a00aab77c6d74ec61076bbf2d35a91f304317934ac7a7373b4ffcda494"
+}
+
+PASS: Canonical candidates constructed.
+Existing Fritzing packages unchanged.
+No new components installed.
+No Git commits made.

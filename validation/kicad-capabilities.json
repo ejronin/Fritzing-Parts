@@ -1,0 +1,75 @@
+{
+  "version": {
+    "command": [
+      "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+      "version"
+    ],
+    "returncode": 0,
+    "stdout": "11.0.0\n",
+    "stderr": ""
+  },
+  "pcb": {
+    "command": [
+      "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "--help"
+    ],
+    "returncode": 0,
+    "stdout": "Usage: kicad-cli pcb [--help] {diff,downgrade,drc,export,import,render,upgrade}\n\nPCB\n\nOptional arguments:\n  -h, --help  Shows help message and exits \n\nSubcommands:\n  diff       Diff two .kicad_pcb files and emit JSON, text, PNG, or SVG\n  downgrade  Export a copy of the board readable by an older KiCad version\n  drc        Runs the Design Rules Check (DRC) on the PCB and creates a report\n  export     Export utilities (Gerbers, drill, position files, etc)\n  import     Import a non-KiCad PCB file to KiCad format\n  render     Renders the PCB in 3D view to PNG or JPEG image\n  upgrade    Upgrade the board file's format to the latest one\n",
+    "stderr": ""
+  },
+  "pcb_import": {
+    "command": [
+      "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "import",
+      "--help"
+    ],
+    "returncode": 0,
+    "stdout": "Usage: pcb import [--help] [--output OUTPUT_FILE] [--format FORMAT] [--report-format FORMAT] [--report-file FILE] [--layer-map FILE] INPUT_FILE\n\nImport a non-KiCad PCB file to KiCad format\n\nPositional arguments:\n  INPUT_FILE       Input file \n\nOptional arguments:\n  -h, --help       Shows help message and exits \n  -o, --output     Output file [nargs=0..1] [default: \"\"]\n  --format         Input format hint: auto, pads, altium, eagle, cadstar, fabmaster, pcad, solidworks, easypc, target3001 (default: auto) [nargs=0..1] [default: \"auto\"]\n  --report-format  Import report format: none, json, text (default: none) [nargs=0..1] [default: \"none\"]\n  --report-file    File path for import report (default: stdout) [nargs=0..1] [default: \"\"]\n  --layer-map      JSON file mapping source layer names to KiCad layer names; unmapped layers use the automatic best-guess [nargs=0..1] [default: \"\"]\n",
+    "stderr": ""
+  },
+  "pcb_export": {
+    "command": [
+      "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "--help"
+    ],
+    "returncode": 0,
+    "stdout": "Usage: pcb export [--help] {3dpdf,bom,brep,drill,dxf,gencad,gerbers,glb,hpgl,hyperlynx,idf,ipc2581,ipcd356,odb,pdf,ply,png,pos,ps,specctra,stackup,stats,step,stl,stpz,svg,u3d,vrml,xao}\n\nExport utilities (Gerbers, drill, position files, etc)\n\nOptional arguments:\n  -h, --help  Shows help message and exits \n\nSubcommands:\n  3dpdf      Export PDF\n  bom        Generate a Bill of Materials (BOM)\n  brep       Export BREP\n  drill      Generate Drill Files\n  dxf        Generate a DXF from a list of layers\n  gencad     Export the PCB in Gencad format\n  gerbers    Plot multiple Gerbers for a PCB, including the ability to use stored board plot settings\n  glb        Export GLB (binary GLTF)\n  hpgl       No longer supported as of KiCad 10.0.\n  hyperlynx  Export the PCB in Hyperlynx format\n  idf        Export the PCB in IDFv3 format\n  ipc2581    Export the PCB in IPC-2581 format\n  ipcd356    Generate IPC-D-356 netlist file\n  odb        Export the PCB in ODB++ format\n  pdf        Generate PDF from a list of layers\n  ply        Export PLY\n  png        Generate PNG outputs of a given layer list\n  pos        Generate Position File\n  ps         Generate Postscript from a list of layers\n  specctra   Export the PCB as a Specctra DSN file (.dsn)\n  stackup    Export a board stackup report\n  stats      Generate a board statistics report\n  step       Export STEP\n  stl        Export STL\n  stpz       Export STEPZ\n  svg        Generate SVG outputs of a given layer list\n  u3d        Export U3D\n  vrml       Export VRML\n  xao        Export XAO\n",
+    "stderr": ""
+  },
+  "sch": {
+    "command": [
+      "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+      "sch",
+      "--help"
+    ],
+    "returncode": 0,
+    "stdout": "Usage: kicad-cli sch [--help] {diff,downgrade,erc,export,import,upgrade}\n\nSchematics\n\nOptional arguments:\n  -h, --help  Shows help message and exits \n\nSubcommands:\n  diff       Diff two .kicad_sch files and emit JSON, text, PNG, or SVG\n  downgrade  Export a copy of the schematic readable by an older KiCad version. A new --output folder is required except for --dry-run.\n  erc        Runs the Electrical Rules Check (ERC) on the schematic and creates a report\n  export     Export utilities (netlist, pdf, bom, etc)\n  import     Import a non-KiCad schematic file to KiCad format\n  upgrade    Upgrade the schematic file's format to the latest one\n",
+    "stderr": ""
+  },
+  "sch_import": {
+    "command": [
+      "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+      "sch",
+      "import",
+      "--help"
+    ],
+    "returncode": 0,
+    "stdout": "Usage: sch import [--help] [--output OUTPUT_FILE] [--format FORMAT] [--report-format FORMAT] [--report-file FILE] INPUT_FILE\n\nImport a non-KiCad schematic file to KiCad format\n\nPositional arguments:\n  INPUT_FILE       Input file \n\nOptional arguments:\n  -h, --help       Shows help message and exits \n  -o, --output     Output file [nargs=0..1] [default: \"\"]\n  --format         Input format hint: auto, altium, eagle, cadstar, easyeda, easyedapro, ltspice, pads, diptrace, pcad, orcad, easypc, target3001 (default: auto) [nargs=0..1] [default: \"auto\"]\n  --report-format  Import report format: none, json, text (default: none) [nargs=0..1] [default: \"none\"]\n  --report-file    File path for import report (default: stdout) [nargs=0..1] [default: \"\"]\n",
+    "stderr": ""
+  },
+  "sch_export": {
+    "command": [
+      "C:\\Program Files\\KiCad\\11.0\\bin\\kicad-cli.exe",
+      "sch",
+      "export",
+      "--help"
+    ],
+    "returncode": 0,
+    "stdout": "Usage: sch export [--help] {bom,dxf,hpgl,netlist,pdf,png,ps,python-bom,svg}\n\nExport utilities (netlist, pdf, bom, etc)\n\nOptional arguments:\n  -h, --help  Shows help message and exits \n\nSubcommands:\n  bom        Generate a Bill of Materials (BOM)\n  dxf        Export DXF\n  hpgl       Export HPGL\n  netlist    Export a netlist\n  pdf        Export PDF\n  png        Export PNG\n  ps         Export PS\n  python-bom Export the legacy BOM XML format used in the schematic editor with Python scripts\n  svg        Export SVG\n",
+    "stderr": ""
+  }
+}

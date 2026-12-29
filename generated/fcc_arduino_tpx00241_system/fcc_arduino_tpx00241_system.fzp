@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<module moduleId="fcc.arduino.tpx00241.system.v1" fritzingVersion="1.0.8">
+    <version>1</version>
+    <author>FCC Component Library</author>
+    <title>Arduino USB-C Hub (8 in 1)</title>
+    <label>TPX00241</label>
+    <description>Arduino USB-C expansion hub with integrated host cable. Nine logical interfaces including the host connection. System documentation only.</description>
+    <url>https://docs.arduino.cc/resources/datasheets/TPX00241-datasheet.pdf</url>
+    <tags>
+        <tag>Arduino</tag>
+        <tag>TPX00241</tag>
+        <tag>System USB Hubs</tag>
+        <tag>system</tag>
+        <tag>logical interface</tag>
+    </tags>
+    <properties>
+        <property name="family">System USB Hubs</property>
+        <property name="variant">TPX00241</property>
+        <property name="manufacturer">Arduino</property>
+        <property name="part number">TPX00241</property>
+        <property name="representation">System-level logical interfaces</property>
+        <property name="logical endpoints">9</property>
+        <property name="simulation">Not supported</property>
+        <property name="PCB fabrication">Not supported</property>
+        <property name="source">https://docs.arduino.cc/resources/datasheets/TPX00241-datasheet.pdf</property>
+        <property name="runtime qualification">Pending</property>
+        <property name="dimensions">119 x 27.8 x 16 mm</property>
+        <property name="cable length">175 mm</property>
+        <property name="weight">60 g</property>
+        <property name="power delivery">65 W</property>
+        <property name="USB-C data">480 Mbps</property>
+        <property name="USB-A 2.0">480 Mbps</property>
+        <property name="USB-A 3.0">5 Gbps</property>
+        <property name="HDMI">3840 x 2160 at 30 Hz maximum</property>
+        <property name="Ethernet">100 Mbps</property>
+        <property name="artwork qualification">Dimensioned enclosure; representative port graphics and cable projection</property>
+    </properties>
+    <views>
+        <iconView>
+            <layers image="icon/fcc_arduino_tpx00241_system_icon.svg">
+                <layer layerId="icon" />
+            </layers>
+        </iconView>
+        <breadboardView>
+            <layers image="breadboard/fcc_arduino_tpx00241_system_breadboard.svg">
+                <layer layerId="breadboard" />
+            </layers>
+        </breadboardView>
+        <schematicView>
+            <layers image="schematic/fcc_arduino_tpx00241_system_schematic.svg">
+                <layer layerId="schematic" />
+            </layers>
+        </schematicView>
+        <pcbView>
+            <layers image="pcb/fcc_arduino_tpx00241_system_pcb.svg">
+                <layer layerId="silkscreen" />
+                <layer layerId="copper0" />
+                <layer layerId="copper1" />
+            </layers>
+        </pcbView>
+    </views>
+    <connectors>
+        <connector id="connector0" name="Host USB-C" type="male">
+            <description>USB-C: Integrated host cable. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector0pin" terminalId="connector0terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector0pin" terminalId="connector0terminal" />
+                </schematicView>
+            </views>
+        </connector>
+        <connector id="connector1" name="USB-C PD" type="female">
+            <description>USB-C PD: 65 W power delivery input. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector1pin" terminalId="connector1terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector1pin" terminalId="connector1terminal" />
+                </schematicView>
+            </views>
+        </connector>
+        <connector id="connector2" name="USB-C Data" type="female">
+            <description>USB-C: USB data, 480 Mbps. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector2pin" terminalId="connector2terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector2pin" terminalId="connector2terminal" />
+                </schematicView>
+            </views>
+        </connector>
+        <connector id="connector3" name="microSD" type="female">
+            <description>microSD: Removable storage interface. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector3pin" terminalId="connector3terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector3pin" terminalId="connector3terminal" />
+                </schematicView>
+            </views>
+        </connector>
+        <connector id="connector4" name="SD Card" type="female">
+            <description>SD: Removable storage interface. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector4pin" terminalId="connector4terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector4pin" terminalId="connector4terminal" />
+                </schematicView>
+            </views>
+        </connector>
+        <connector id="connector5" name="HDMI" type="female">
+            <description>HDMI: HDMI Type-A output. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector5pin" terminalId="connector5terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector5pin" terminalId="connector5terminal" />
+                </schematicView>
+            </views>
+        </connector>
+        <connector id="connector6" name="USB-A 2.0" type="female">
+            <description>USB-A: 480 Mbps USB interface. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector6pin" terminalId="connector6terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector6pin" terminalId="connector6terminal" />
+                </schematicView>
+            </views>
+        </connector>
+        <connector id="connector7" name="USB-A 3.0" type="female">
+            <description>USB-A: 5 Gbps USB interface. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector7pin" terminalId="connector7terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector7pin" terminalId="connector7terminal" />
+                </schematicView>
+            </views>
+        </connector>
+        <connector id="connector8" name="Ethernet" type="female">
+            <description>RJ45: 100 Mbps Ethernet interface. Logical interface only; not a conductor-level net.</description>
+            <views>
+                <breadboardView>
+                    <p layer="breadboard" svgId="connector8pin" terminalId="connector8terminal" />
+                </breadboardView>
+                <schematicView>
+                    <p layer="schematic" svgId="connector8pin" terminalId="connector8terminal" />
+                </schematicView>
+            </views>
+        </connector>
+    </connectors>
+</module>

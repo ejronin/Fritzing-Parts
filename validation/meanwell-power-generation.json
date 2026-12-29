@@ -1,0 +1,26 @@
+[
+  {
+    "moduleId": "fcc.meanwell.gst60a05_p1j.system.v1",
+    "package": "fcc_meanwell_gst60a05_p1j_system.fzpz",
+    "project": "RX-0",
+    "logical_endpoints": 2,
+    "source_sha256": "7feee0cf68d1bebf76d391f94abea327496ba0fa186541e239139dcfd4ffcbb0",
+    "package_sha256": "9bc4d7b57846bc0cc9c89b59b03c15202b135baf1e5467131ed7960ab524cb20",
+    "structural_validation": "PASS",
+    "runtime_validation": "PENDING",
+    "simulation": "NOT SUPPORTED",
+    "fabrication": "NOT APPLICABLE"
+  },
+  {
+    "moduleId": "fcc.meanwell.gst60a12_p1j.system.v1",
+    "package": "fcc_meanwell_gst60a12_p1j_system.fzpz",
+    "project": "HydroHerb",
+    "logical_endpoints": 2,
+    "source_sha256": "7feee0cf68d1bebf76d391f94abea327496ba0fa186541e239139dcfd4ffcbb0",
+    "package_sha256": "616c0b0b13a50909a9bf3d7d6fa040bdc4bbbba368ee8260b174ecefa3b29bff",
+    "structural_validation": "PASS",
+    "runtime_validation": "PENDING",
+    "simulation": "NOT SUPPORTED",
+    "fabrication": "NOT APPLICABLE"
+  }
+]

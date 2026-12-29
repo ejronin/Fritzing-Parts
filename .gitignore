@@ -1,0 +1,17 @@
+environments/
+legacy/
+rollback/
+sources/
+__pycache__/
+*.pyc
+*.partial
+/validation/*.zip
+/validation/arduino-v3-*/
+/validation/power-distribution-stage/
+/validation/power-qualification/*.png
+/validation/pinout-reconciliation/**/*.png
+/previews/manufacturer-artwork/
+*.tmp
+*.log
+.env
+.venv/

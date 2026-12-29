@@ -1,0 +1,40 @@
+{
+  "packages": [
+    {
+      "filename": "fcc_arduino_uno_q.fzpz",
+      "contacts": 196,
+      "module_id": "fcc.arduino.uno_q.4gb.v1",
+      "sha256": "65ff35f7460f0b413a790cd93b1e9bdde40c43293edba86c507bb1a91e44e1d3",
+      "bytes": 1528715,
+      "vector_artwork_integrated": true,
+      "connector_registration_qualified": false,
+      "runtime_qualified": false,
+      "artwork_qualified": false
+    },
+    {
+      "filename": "fcc_arduino_uno_q_2gb.fzpz",
+      "contacts": 196,
+      "module_id": "fcc.arduino.uno_q.2gb.v1",
+      "sha256": "84b672113870b597f99f86f1190f81d3389a600bf45be02e7d812d84bef57495",
+      "bytes": 1528757,
+      "vector_artwork_integrated": true,
+      "connector_registration_qualified": false,
+      "runtime_qualified": false,
+      "artwork_qualified": false
+    },
+    {
+      "filename": "fcc_arduino_ventuno_q.fzpz",
+      "contacts": 539,
+      "module_id": "fcc.arduino.ventuno_q.v1",
+      "sha256": "dd31d108e941a1edfa919092a00b520b3671321846be99231cbd92629e6a427e",
+      "bytes": 1586277,
+      "vector_artwork_integrated": true,
+      "connector_registration_qualified": false,
+      "runtime_qualified": false,
+      "artwork_qualified": false
+    }
+  ],
+  "rollback": "D:\\Engineering\\Fritzing-Parts\\rollback\\vector-artwork-20261229T093017576729Z",
+  "installed_library_modified": false,
+  "final_release_qualified": false
+}

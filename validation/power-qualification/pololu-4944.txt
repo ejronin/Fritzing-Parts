@@ -1,0 +1,338 @@
+Pololu - 9V Step-Up Voltage Regulator U3V16F9
+Voltage Regulators and Power Supplies
+»
+Step-Up (Boost) Voltage Regulators
+»
+U3V16x Step-Up Voltage Regulators
+»
+9V Step-Up Voltage Regulator U3V16F9
+New!
+Pololu item #:
+4944
+Brand:
+Pololu
+supply outlook
+Get stock notification
+Notify me when stock is at least
+Cancel
+Optional: desired quantity
+Remove
+Save
+Status:
+Active and Preferred
+Free add-on shipping in USA
+Free shipping in USA over $75
+Price break
+Unit price (US$)
+1
+7.95
+5
+7.31
+25
+6.73
+100
+6.19
+Quantity:
+backorders
+allowed
+Add to cart
+Add to list
+Get price notification
+Notify me
+Cancel
+on any price change
+on any price drop
+at or below $
+at qty
+Save
+Output voltage
+Typical max
+input
+current
+*
+Min input voltage
+9 V
+1.6 A
+1.3 V
+(2.7 V startup)
+*
+Actual achievable maximum continuous current is a function of input voltage and is limited by thermal dissipation. See the output current graphs on the product pages for more information.
+Alternatives available with variations in these parameter(s):
+output voltage
+Select variant…
+Compare all products in U3V16x Step-Up Voltage Regulators
+.
+Description
+Specs
+(9)
+Pictures
+(12)
+Resources
+(3)
+FAQs
+(0)
+On the blog
+(1)
+Distributors
+(74)
+Overview
+The U3V16Fx family of boost (step-up) voltage regulators generate higher output voltages from input voltages as low as 1.3 V. (
+Note:
+The minimum start-up voltage is 2.7 V; see the
+connections section
+for details.)  They are switching regulators (also called switched-mode power supplies (SMPS) or DC-to-DC converters) and have typical efficiencies between 85% and 95%.
+The regulators actively limit the instantaneous input currents to 2 A when boosting, and input currents up to around 1.6 A can typically be maintained for many minutes without triggering thermal shutdown, though the actual performance depends on the input and output voltages as well as external factors such as ambient temperature and airflow.  For boost regulators, the output current equals the input current times the efficiency divided by the boost ratio of VOUT to VIN, so the more you are boosting, the lower the maximum output current will be (see the
+maximum continuous output current section
+below for performance graphs).
+These regulators feature several built-in protections, including cycle-by-cycle input current limiting and over-temperature shutdown.
+Warning:
+This boost regulator uses the typical topology that connects the input to the output through an inductor and diode, with nothing to completely break that current path.  Therefore, the input voltage will go through to the output if it exceeds the set output voltage, and exposure to short circuits or other excessive loads will damage the regulator.  This regulator also does
+not
+have built-in protection against reverse voltage, but
+reverse-voltage protection modules
+are available for adding that functionality.
+The U3V16x family includes seven versions with fixed output voltages ranging from 3.3 V to 15 V.
+U3V16F3: Fixed 3.3V output
+U3V16F5: Fixed 5V output
+U3V16F6: Fixed 6V output
+U3V16F7: Fixed 7.5V output
+U3V16F9: Fixed 9V output
+U3V16F12: Fixed 12V output
+U3V16F15: Fixed 15V output
+The different versions of the board all look very similar, so you might consider adding your own markings or other distinguishing features if you have multiple versions that you need to be able to tell apart.
+We manufacture these boards in-house at our Las Vegas facility, so we can make these regulators with customized components to better meet the needs of your project, such as by customizing the output voltage between 2.7 V and 16 V.  If you are interested in customization, please
+contact us
+.
+Details for item #4944
+9V Step-Up Voltage Regulator U3V16F9, top view.
+Features and specifications
+Output voltage: 9 V with 4% accuracy
+Input voltage: 1.3 V to 16 V (Note: minimum start-up voltage is 2.7 V)
+Typical efficiency of 85% to 95%, depending on input voltage, output voltage, and load (see the
+efficiency graph
+below)
+Switching frequency: ~1.2 MHz under heavy loads
+Power-save mode that increases light load efficiency by reducing switching frequency
+Typical no-load quiescent currents under 1 mA (see the
+quiescent current graph
+below)
+2 A switch current limit
+Typical continuous input currents up to around 1.6 A (see the
+maximum continuous output current graph
+below)
+Tolerates input voltage above output set voltage (output will track input, see the
+connections section
+for details)
+Integrated protections:
+Over-temperature shutdown
+Soft-start feature limits inrush current and gradually ramps output voltage
+Under-voltage lockout
+Compact size:  0.52″ × 0.32″ × 0.1″ (13.1 × 8.1 × 3 mm)
+Weight: 0.4 g
+Connections
+The input voltage,
+VIN
+, must initially be at least 2.7 V and should not exceed 16 V. Once the regulator is on, VIN can fall as low as 1.3 V and the regulator will continue to operate.  Please note that if VIN is higher than VOUT, the higher input voltage will show up on the output, which could be dangerous for your connected load if it cannot tolerate that higher voltage.  The regulator itself should generally be able to tolerate such pass-through voltages as long as they do not exceed 16 V and the load is not trying to draw currents through the regulator that are beyond what the regulator can withstand.
+VOUT
+is the regulated output voltage. The regulator’s soft-start feature gradually ramps up the VOUT voltage on start-up to limit in-rush current draw. The U3V16Fx regulators do
+not
+have short-circuit protection, so they could be damaged if exposed to output shorts or excessive loads, and they do not have reverse-voltage protection.
+Reverse-voltage protection modules
+are available separately that can be inserted between the power supply and these regulators to protect them from accidental reversal of input power polarity.
+The connections are labeled on the back side of the PCB and are arranged with a 0.1″ spacing along the edge of the board for compatibility with solderless
+breadboards
+,
+connectors
+, and other prototyping arrangements that use a 0.1″ grid.  You can solder wires directly to the board or solder in either the 1×3
+straight male header strip
+or the 1×3
+right-angle male header strip
+that are included.
+Step-Up Voltage Regulator U3V16Fx with included hardware.
+Step-Up Voltage Regulators U3V16Fx in a breadboard.
+Step-Up Voltage Regulator U3V16Fx in a breadboard.
+Typical efficiency
+The efficiency of a voltage regulator, defined as (Power out)/(Power in), is an important measure of its performance, especially when battery life or heat are concerns.
+Maximum continuous output current
+The maximum achievable output current is approximately proportional to the ratio of the input voltage to the output voltage. Additionally, the maximum output current can depend on other factors, including the ambient temperature and air flow.  The graph below shows the typical maximum continuous output currents these regulators can deliver at room temperature with no forced airflow or heat sinking.
+During normal operation, this product can get hot enough to burn you. Take care when handling this product or other components connected to it.
+Quiescent current
+The quiescent current is the current the regulator uses just to power itself, and the graph below shows this for the different regulator versions as a function of the input voltage.
+LC Voltage Spikes
+When connecting voltage to electronic circuits, the initial rush of current can cause damaging voltage spikes that are much higher than the input voltage.  In our tests with this family of regulator connected with typical power leads (~30″ test clips), we found that input voltages up to 9 V did not generally cause spikes high enough to damage the regulator itself, but even lower input voltages did cause spikes that could still be problematic for boost regulators operating with the input voltage close to the set output voltage, since input voltages above the set output voltage will propagate to the output and could damage circuits being powered by the regulator. An electrolytic capacitor (33 μF is a good starting point) can be added close to the regulator between VIN and GND to help suppress these spikes.
+More information about LC spikes can be found in our application note,
+Understanding Destructive LC Voltage Spikes
+.
+Related products
+3.3V Step-Up Voltage Regulator U3V16F3
+5V Step-Up Voltage Regulator U3V16F5
+6V Step-Up Voltage Regulator U3V16F6
+7.5V Step-Up Voltage Regulator U3V16F7
+12V Step-Up Voltage Regulator U3V16F12
+15V Step-Up Voltage Regulator U3V16F15
+Pololu Reverse Voltage Protector, 4-60V, 10A
+Pololu Power ORing Ideal Diode Pair, 4-60V, 6A
+Rocker Switch: 3-Pin, SPDT, 10A
+Mini Pushbutton Power Switch with Reverse Voltage Protection, LV
+Mini Pushbutton Power Switch with Reverse Voltage Protection, SV
+0.100" (2.54 mm) Breakaway Male Header: 1×40-Pin, Straight, Black
+0.100″ (2.54 mm) Breakaway Male Header: 1×3-Pin, Straight, Black, 100-Pack
+0.100" (2.54 mm) Breakaway Male Header: 1×40-Pin, Right Angle
+0.100″ (2.54 mm) Breakaway Male Header: 1×3-Pin, Right Angle, Black, 100-Pack
+0.1" (2.54mm) Crimp Connector Housing: 1x3-Pin 25-Pack
+Related categories
+U3V16x Step-Up Voltage Regulators
+Step-Up (Boost) Voltage Regulators
+U3V9Fx Step-Up Voltage Regulators
+U3V40x Step-Up Voltage Regulators
+Step-Up/Step-Down Voltage Regulators
+Voltage Regulators and Power Supplies
+Reverse Voltage Protection and Ideal Diodes
+Battery Holders
+Batteries
+Premium Jumper Wires
+Wires with Pre-Crimped Terminals
+Solderless Breadboards
+Print
+Email a friend
+Feeds
+Home
+|
+Forum
+|
+Blog
+|
+Support
+|
+Ordering Information
+|
+Lists
+|
+Distributors
+|
+BIG Order Form
+|
+About
+|
+Contact
+© 2001
+–
+2026 Pololu Corporation
+Related Products
+3.3V Step-Up Voltage Regulator U3V16F3
+5V Step-Up Voltage Regulator U3V16F5
+6V Step-Up Voltage Regulator U3V16F6
+7.5V Step-Up Voltage Regulator U3V16F7
+12V Step-Up Voltage Regulator U3V16F12
+15V Step-Up Voltage Regulator U3V16F15
+Pololu Reverse Voltage Protector, 4-60V, 10A
+Pololu Power ORing Ideal Diode Pair, 4-60V, 6A
+Rocker Switch: 3-Pin, SPDT, 10A
+Mini Pushbutton Power Switch with Reverse Voltage Protection, LV
+Mini Pushbutton Power Switch with Reverse Voltage Protection, SV
+0.100" (2.54 mm) Breakaway Male Header: 1×40-Pin, Straight, Black
+0.100″ (2.54 mm) Breakaway Male Header: 1×3-Pin, Straight, Black, 100-Pack
+0.100" (2.54 mm) Breakaway Male Header: 1×40-Pin, Right Angle
+0.100″ (2.54 mm) Breakaway Male Header: 1×3-Pin, Right Angle, Black, 100-Pack
+0.1" (2.54mm) Crimp Connector Housing: 1x3-Pin 25-Pack
+Related Categories
+U3V16x Step-Up Voltage Regulators
+Step-Up (Boost) Voltage Regulators
+U3V9Fx Step-Up Voltage Regulators
+U3V40x Step-Up Voltage Regulators
+Step-Up/Step-Down Voltage Regulators
+Voltage Regulators and Power Supplies
+Reverse Voltage Protection and Ideal Diodes
+Battery Holders
+Batteries
+Premium Jumper Wires
+Wires with Pre-Crimped Terminals
+Solderless Breadboards
+Log In
+(702) 262-6648
+Same-day shipping, worldwide
+Shop
+Blog
+Forum
+Support
+My account
+Comments or questions?
+About Pololu
+Contact
+Ordering information
+Distributors
+Log In
+|
+My Account
+|
+Log Out
+|
+Shopping Cart
+US toll free: 1-877-7-POLOLU ~
+(702) 262-6648
+Same-day shipping, worldwide
+Catalog
+Forum
+Blog
+Support
+Ordering
+Distributors
+About
+Contact
+Feedback
+Comments or questions?
+Services
+Custom Laser Cutting
+SMT Stencils
+Products
+New Products
+Specials!
+Robots
+3pi
+Balboa
+Cobot
+Romi
+Zumo
+Kits, Soldering
+Kits, No Soldering
+Electronics
+Arduino
+Cables and Wires
+Computer Interface
+Connectors
+Development Boards
+Isolation
+LEDs
+Motor Control
+Power
+Prototyping
+Raspberry Pi
+Relays
+Sensors
+Servo Control
+Voltage Regulators
+Mechanical
+Ball Casters
+Brackets
+Chassis
+Hardware
+Linear Actuators
+Motors
+Motor Shaft Adapters
+Servos
+Stepper Motors
+Tamiya Products
+Tools
+Tracks
+Wheels
+Shirts
+Balboa T-Shirts
+Zumo T-Shirts
+Logo T-Shirts
+Community
+Mailing list
+Pololu Blog
+Engage Your Brain
+Community Projects
+Feeds
+Email a friend

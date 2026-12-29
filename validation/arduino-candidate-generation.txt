@@ -1,0 +1,9 @@
+PASS: Arduino UNO Q 4GB | 196 contacts | 18,541 bytes
+PASS: Arduino UNO Q 2GB | 196 contacts | 18,585 bytes
+PASS: Arduino VENTUNO Q | 539 contacts | 44,618 bytes
+
+PASS: All three candidate packages generated.
+Total contacts: 931
+Packages: D:\Engineering\Fritzing-Parts\parts\arduino-candidates
+Validation: D:\Engineering\Fritzing-Parts\validation\arduino-candidate-generation.json
+Installed Fritzing library unchanged.
