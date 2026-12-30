@@ -1,0 +1,30 @@
+# Licensing
+
+## Fritzing components and artwork
+
+The Fritzing component packages, associated SVG artwork,
+component documentation and derived passive circuit models
+are distributed under the Creative Commons
+Attribution-ShareAlike 4.0 International license.
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+See [LICENSES/CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt).
+
+## Software
+
+Original verification software in tools/ is distributed
+under the MIT License.
+
+SPDX-License-Identifier: MIT
+
+See [LICENSES/MIT.txt](LICENSES/MIT.txt).
+
+## Third-party material
+
+Third-party material remains subject to its respective
+copyright and license terms. Nothing in this notice
+supersedes those terms or grants rights to third-party
+trademarks.
+
+See [NOTICE.md](NOTICE.md) for source attribution.

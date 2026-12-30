@@ -144,3 +144,14 @@ by these community-developed components.
 
 Manufacturer-derived material remains subject to its
 applicable original licensing terms.
+
+## Licensing
+
+The component packages, artwork and associated documentation
+are licensed under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt).
+
+Original verification software is licensed under the
+[MIT License](LICENSES/MIT.txt).
+
+See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md)
+for licensing details and manufacturer attribution.
