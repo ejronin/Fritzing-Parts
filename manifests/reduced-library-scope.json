@@ -2,8 +2,8 @@
   "schema_version": 1,
   "scope": "Owner-authorized project hardware only",
   "checkpoint": "202ebfc2f5607e5e5242768c1b9419651a6f51bf",
-  "status": "REDUCED_BASELINE_QUALIFIED",
-  "retained_canonical_packages": 35,
+  "status": "FINAL_SCOPE_STRUCTURAL_VALIDATION",
+  "retained_canonical_packages": 39,
   "retired_canonical_packages": 73,
   "retained_module_ids": [
     "fcc.arduino.tpx00241.system.v1",
@@ -13,6 +13,7 @@
     "fcc.arduino.uno_q.4gb.v1",
     "fcc.arduino.ventuno_q.system.v1",
     "fcc.arduino.ventuno_q.v1",
+    "fcc.cherry.mx2a_g1nn.v1",
     "fcc.fcc_as7343_qwiic.system.v1",
     "fcc.fcc_as7343_qwiic.v1",
     "fcc.fcc_veml7700_qwiic.system.v1",
@@ -29,6 +30,8 @@
     "fcc.generic.ph_cable_3p.v1",
     "fcc.generic.ph_cable_4p.v1",
     "fcc.generic.ph_cable_5p.v1",
+    "fcc.seeed.respeaker_xvf3800.system.v1",
+    "fcc.sparkfun.vl53l4cd.v1",
     "fcc.system.ac_power.v1",
     "fcc.system.audio_trs.v1",
     "fcc.system.ethernet.v1",
@@ -40,6 +43,7 @@
     "fcc.system.usb_c_hdmi.v1",
     "fcc.system.vga.v1",
     "fcc.viewsonic.va2447_mh.system.v1",
+    "fcc.waveshare.esp32_p4_86_panel_2ro.rear.system.v1",
     "fcc.waveshare.esp32_p4_86_panel_2ro_functional.v1"
   ],
   "retained": [
@@ -694,30 +698,7 @@
       "sha256": "efbb17a46f140d10e5f0f9008bf784688ccb6ea2c4a8182be08c252a02e45135"
     }
   ],
-  "pending_hardware": [
-    {
-      "part": "HydroHerb backing board",
-      "status": "EXACT_IDENTITY_REQUIRED"
-    },
-    {
-      "part": "SparkFun VL53L4CD ToF",
-      "status": "CHECK_EXISTING_LIBRARY"
-    },
-    {
-      "part": "Cherry MX2A-G1NN",
-      "status": "NATIVE_CANDIDATE_FOUND",
-      "native_module_id": "Cherry-MX-Keyswitch",
-      "footprint_compatibility": "PENDING"
-    },
-    {
-      "part": "BiXPower PD65",
-      "status": "CHECK_EXISTING_LIBRARY"
-    },
-    {
-      "part": "Seeed reSpeaker XVF3800",
-      "status": "CHECK_EXISTING_LIBRARY"
-    }
-  ],
+  "pending_hardware": [],
   "removed_files": [
     "parts/system-candidates/fcc_generic_00099_mosfetti_system_v1.fzpz",
     "parts/system-candidates/fcc_generic_0034_2516_functional_v1.fzpz",
@@ -973,5 +954,90 @@
     "validation/SG-qualification-494cxbr5/fcc.yageo.rc0603fr_071k5l_functional.v1.fzpz",
     "validation/SG-qualification-494cxbr5/fcc.yageo.rc0603fr_071kl_functional.v1.fzpz",
     "validation/SG-qualification-494cxbr5/fcc.yageo.rc0603fr_07330rl_functional.v1.fzpz"
+  ],
+  "excluded_hardware": [
+    {
+      "part": "BiXPower PD65",
+      "reason": "Excluded by owner"
+    }
+  ],
+  "new_candidates": [
+    {
+      "moduleId": "fcc.cherry.mx2a_g1nn.v1",
+      "title": "Cherry MX2A-G1NN",
+      "connector_ids": [
+        "connector0",
+        "connector1"
+      ],
+      "sha256": "2f6ed0a6e177efba26ec4775e404ce6693da2bcee42fac11a544e5f7a64ecf7c",
+      "classification": "electrical",
+      "manufacturer": "Cherry",
+      "family": "Mechanical Switches",
+      "source": "parts\\final-candidates\\fcc.cherry.mx2a_g1nn.v1.fzpz",
+      "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
+    },
+    {
+      "moduleId": "fcc.seeed.respeaker_xvf3800.system.v1",
+      "title": "Seeed reSpeaker XVF3800 USB 4-Mic Array",
+      "connector_ids": [
+        "connector0",
+        "connector1",
+        "connector2"
+      ],
+      "sha256": "dfd980ade98386ffa92a6570712b21334457e3cdd67c99cd1098be277f7d0be9",
+      "classification": "system",
+      "manufacturer": "Seeed Studio",
+      "family": "System Audio Devices",
+      "source": "parts\\final-candidates\\fcc.seeed.respeaker_xvf3800.system.v1.fzpz",
+      "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
+    },
+    {
+      "moduleId": "fcc.sparkfun.vl53l4cd.v1",
+      "title": "SparkFun Qwiic Distance Sensor - VL53L4CD",
+      "connector_ids": [
+        "connector0",
+        "connector1",
+        "connector10",
+        "connector11",
+        "connector12",
+        "connector13",
+        "connector2",
+        "connector3",
+        "connector4",
+        "connector5",
+        "connector6",
+        "connector7",
+        "connector8",
+        "connector9"
+      ],
+      "sha256": "8a203200bd9a1eee9596009d2c6eda2aca385a34660779c326a3d7832db61e9b",
+      "classification": "electrical",
+      "manufacturer": "SparkFun",
+      "family": "Distance Sensors",
+      "source": "parts\\final-candidates\\fcc.sparkfun.vl53l4cd.v1.fzpz",
+      "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
+    },
+    {
+      "moduleId": "fcc.waveshare.esp32_p4_86_panel_2ro.rear.system.v1",
+      "title": "Waveshare 86 Panel Bottom Board",
+      "connector_ids": [
+        "connector0",
+        "connector1",
+        "connector2",
+        "connector3",
+        "connector4",
+        "connector5",
+        "connector6",
+        "connector7",
+        "connector8",
+        "connector9"
+      ],
+      "sha256": "427879766b2ec583c99c69e68b6bbcc68835df0d86fcc660306b53faff248b98",
+      "classification": "system",
+      "manufacturer": "Waveshare",
+      "family": "Industrial Control Assemblies",
+      "source": "parts\\final-candidates\\fcc.waveshare.esp32_p4_86_panel_2ro.rear.system.v1.fzpz",
+      "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
+    }
   ]
 }

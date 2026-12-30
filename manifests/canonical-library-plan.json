@@ -1256,6 +1256,20 @@
     "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
   },
   {
+    "moduleId": "fcc.cherry.mx2a_g1nn.v1",
+    "title": "Cherry MX2A-G1NN",
+    "connector_ids": [
+      "connector0",
+      "connector1"
+    ],
+    "sha256": "2f6ed0a6e177efba26ec4775e404ce6693da2bcee42fac11a544e5f7a64ecf7c",
+    "classification": "electrical",
+    "manufacturer": "Cherry",
+    "family": "Mechanical Switches",
+    "source": "parts\\final-candidates\\fcc.cherry.mx2a_g1nn.v1.fzpz",
+    "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
+  },
+  {
     "moduleId": "fcc.fcc_as7343_qwiic.system.v1",
     "classification": "system",
     "title": "SparkFun AS7343 Qwiic (System)",
@@ -1511,6 +1525,47 @@
     "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
   },
   {
+    "moduleId": "fcc.seeed.respeaker_xvf3800.system.v1",
+    "title": "Seeed reSpeaker XVF3800 USB 4-Mic Array",
+    "connector_ids": [
+      "connector0",
+      "connector1",
+      "connector2"
+    ],
+    "sha256": "dfd980ade98386ffa92a6570712b21334457e3cdd67c99cd1098be277f7d0be9",
+    "classification": "system",
+    "manufacturer": "Seeed Studio",
+    "family": "System Audio Devices",
+    "source": "parts\\final-candidates\\fcc.seeed.respeaker_xvf3800.system.v1.fzpz",
+    "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
+  },
+  {
+    "moduleId": "fcc.sparkfun.vl53l4cd.v1",
+    "title": "SparkFun Qwiic Distance Sensor - VL53L4CD",
+    "connector_ids": [
+      "connector0",
+      "connector1",
+      "connector10",
+      "connector11",
+      "connector12",
+      "connector13",
+      "connector2",
+      "connector3",
+      "connector4",
+      "connector5",
+      "connector6",
+      "connector7",
+      "connector8",
+      "connector9"
+    ],
+    "sha256": "8a203200bd9a1eee9596009d2c6eda2aca385a34660779c326a3d7832db61e9b",
+    "classification": "electrical",
+    "manufacturer": "SparkFun",
+    "family": "Distance Sensors",
+    "source": "parts\\final-candidates\\fcc.sparkfun.vl53l4cd.v1.fzpz",
+    "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
+  },
+  {
     "moduleId": "fcc.system.ac_power.v1",
     "classification": "system",
     "title": "AC Power Cable - Generic",
@@ -1665,6 +1720,28 @@
       "connector3",
       "connector4"
     ],
+    "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
+  },
+  {
+    "moduleId": "fcc.waveshare.esp32_p4_86_panel_2ro.rear.system.v1",
+    "title": "Waveshare 86 Panel Bottom Board",
+    "connector_ids": [
+      "connector0",
+      "connector1",
+      "connector2",
+      "connector3",
+      "connector4",
+      "connector5",
+      "connector6",
+      "connector7",
+      "connector8",
+      "connector9"
+    ],
+    "sha256": "427879766b2ec583c99c69e68b6bbcc68835df0d86fcc660306b53faff248b98",
+    "classification": "system",
+    "manufacturer": "Waveshare",
+    "family": "Industrial Control Assemblies",
+    "source": "parts\\final-candidates\\fcc.waveshare.esp32_p4_86_panel_2ro.rear.system.v1.fzpz",
     "release_status": "HOLD_PERMISSION_AND_QUALIFICATION_REVIEW"
   },
   {
