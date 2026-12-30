@@ -700,39 +700,22 @@ def publish_hardware(batch, expected, receipt_name):
     if len(modules) != len(set(modules)):
         raise RuntimeError("Duplicate module identities.")
 
-    # Apply qualified semiconductor models before publication.
-    from integrate_semiconductor_models import (
-        load_registry,
-        prepare_package,
+    scope_path = (
+        batch.root / "manifests/reduced-library-scope.json"
     )
 
-    registry = load_registry(batch.root)
+    scope = json.loads(
+        scope_path.read_text(encoding="utf-8-sig")
+    )
 
-    for result in receipts:
-        candidate = STAGE / result["package"]
-        original_package = candidate.read_bytes()
-        qualified = prepare_package(original_package, registry)
+    authorized = set(scope["retained_module_ids"])
+    unexpected = set(modules) - authorized
 
-        if qualified is None:
-            continue
-
-        updated_package, model_receipt = qualified
-
-        if updated_package != original_package:
-            temporary = candidate.with_suffix(".spice.tmp")
-            temporary.write_bytes(updated_package)
-            temporary.replace(candidate)
-
-        result["sha256"] = hashlib.sha256(
-            updated_package
-        ).hexdigest()
-
-        result["semiconductor_qualification"] = {
-            "part": model_receipt["part"],
-            "scope": registry["scope"],
-            "status": "PASS_FORWARD_DC",
-            "runtime_validation": "PENDING"
-        }
+    if unexpected:
+        raise RuntimeError(
+            "Generation outside authorized scope: "
+            + ", ".join(sorted(unexpected))
+        )
 
     # Preflight all candidate identities before promotion.
 

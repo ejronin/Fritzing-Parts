@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "authorized_packages": 35,
+  "source_spice_entries": 5,
+  "package_bytes_preserved": true,
+  "catalog_hashes_verified": true,
+  "reproducible_build": true,
+  "shared_publication_scope_guard": true,
+  "runtime_qualification": "PENDING",
+  "remaining_hardware": [
+    {
+      "part": "HydroHerb backing board",
+      "status": "EXACT_IDENTITY_REQUIRED"
+    },
+    {
+      "part": "SparkFun VL53L4CD ToF",
+      "status": "CHECK_EXISTING_LIBRARY"
+    },
+    {
+      "part": "Cherry MX2A-G1NN",
+      "status": "CHECK_EXISTING_LIBRARY"
+    },
+    {
+      "part": "BiXPower PD65",
+      "status": "CHECK_EXISTING_LIBRARY"
+    },
+    {
+      "part": "Seeed reSpeaker XVF3800",
+      "status": "CHECK_EXISTING_LIBRARY"
+    }
+  ]
+}

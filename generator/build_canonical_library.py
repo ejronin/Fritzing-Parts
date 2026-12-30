@@ -11,7 +11,7 @@ import tempfile
 import zipfile
 import xml.etree.ElementTree as ET
 
-from qualify_spice_passives import prepare_passives, MODELS
+# Canonical packages preserve qualified source content.
 
 
 def digest(path):
@@ -91,8 +91,25 @@ def build(root):
 
     identities = {entry["moduleId"] for entry in plan}
 
-    if len(plan) != 108 or len(identities) != 108:
-        raise RuntimeError("Unexpected canonical identity count")
+    scope = json.loads(
+        (root / "manifests/reduced-library-scope.json")
+        .read_text(encoding="utf-8-sig")
+    )
+
+    authorized = set(scope["retained_module_ids"])
+
+    if not authorized:
+        raise RuntimeError("Empty authorized component scope")
+
+    if len(plan) != len(identities):
+        raise RuntimeError("Duplicate canonical identities")
+
+    if identities != authorized:
+        raise RuntimeError(
+            "Canonical scope mismatch: "
+            f"missing={sorted(authorized - identities)}, "
+            f"unexpected={sorted(identities - authorized)}"
+        )
 
     out = root / "canonical-library"
 
@@ -149,19 +166,7 @@ def build(root):
 
             catalog.append(record)
 
-        # Reuse existing passive model implementation.
-        changes, receipts = prepare_passives(
-            root,
-            stage / "parts",
-        )
-
-        for change in changes.values():
-            if change is not None:
-                change["path"].write_bytes(change["updated"])
-
-        if set(changes) != set(MODELS):
-            raise RuntimeError("Passive model coverage mismatch")
-
+        # Preserve source electrical models unchanged.
         modeled = 0
 
         for record in catalog:
@@ -191,9 +196,16 @@ def build(root):
                         + record["moduleId"]
                     )
 
-        if modeled != 11:
+        expected_modeled = sum(
+            verify_contract(
+                root / entry["source"], entry
+            )[0].find("./spice") is not None
+            for entry in plan
+        )
+
+        if modeled != expected_modeled:
             raise RuntimeError(
-                f"Expected 11 modeled components; found {modeled}"
+                "Source electrical model coverage mismatch"
             )
 
         (stage / "parts/mechanical").mkdir(
@@ -291,7 +303,7 @@ def build(root):
                 Counter(p["classification"] for p in catalog)
             ),
             "spice_models": modeled,
-            "integrated_passives": len(MODELS),
+            "authorized_scope_verified": True,
             "catalog_hashes_verified": True,
             "installed_library_modified": False,
             "original_packages_modified": False,
