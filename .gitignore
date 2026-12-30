@@ -15,3 +15,7 @@ __pycache__/
 *.log
 .env
 .venv/
+/validation/source-backed-spice/*.cir
+/validation/source-backed-spice/*.lib
+*.pre-reconciliation
+*.pre-node-normalization

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Arduino UNO Q 2GB",
+    "module_id": "fcc.arduino.uno_q.2gb.v1",
+    "file": "parts/Arduino-UNO-Q-2GB/Arduino-UNO-Q-2GB.fzpz",
+    "sha256": "c8e24ace13f722757a95b25c974f2d4b1b876dee8926344bfb411c6e591acbb6",
+    "physical_contacts": 196,
+    "logical_interfaces": 4,
+    "selectable_breadboard_connections": 52
+  },
+  {
+    "name": "Arduino UNO Q 4GB",
+    "module_id": "fcc.arduino.uno_q.4gb.v1",
+    "file": "parts/Arduino-UNO-Q-4GB/Arduino-UNO-Q-4GB.fzpz",
+    "sha256": "f8259fc52791d1931afd589ed4fd7901746bd5b369c40656a154d608be63d9a9",
+    "physical_contacts": 196,
+    "logical_interfaces": 4,
+    "selectable_breadboard_connections": 52
+  },
+  {
+    "name": "Arduino VENTUNO Q",
+    "module_id": "fcc.arduino.ventuno_q.v1",
+    "file": "parts/Arduino-VENTUNO-Q/Arduino-VENTUNO-Q.fzpz",
+    "sha256": "3845934d0a21514612759e143bada2c12b3b9a76bca05b233b77908896d8857e",
+    "physical_contacts": 539,
+    "logical_interfaces": 15,
+    "selectable_breadboard_connections": 108
+  },
+  {
+    "name": "Arduino 8-in-1 Hub (TPX00241)",
+    "module_id": "fcc.arduino.tpx00241.system.v1",
+    "file": "parts/Arduino-8-in-1-Hub/Arduino-8-in-1-Hub.fzpz",
+    "sha256": "187b2c9ab02de9b89aaa2a3b69c83926cbfc4110d2531fb4c27b4f24172303ae",
+    "physical_contacts": null,
+    "logical_interfaces": null,
+    "selectable_breadboard_connections": 9
+  }
+]
