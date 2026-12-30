@@ -4,7 +4,7 @@
     {
       "moduleId": "fcc.adafruit.2963_neopixel_strip_functional.v1",
       "package": "fcc_generic_2963_neopixel_strip_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 6,
       "sha256": "66c9812455192561977096d54f385f5d51d36015bb7f7cf2e22004f345fa966c",
       "structural_validation": "PASS",
@@ -24,9 +24,9 @@
     {
       "moduleId": "fcc.kingbright.apt1608lseck_j3_prv_functional.v1",
       "package": "fcc_generic_apt1608lseck_j3_prv_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 2,
-      "sha256": "47801e5ad317d222dd7d75482e50bed08919ea8507b4276dd782ac6cd938533a",
+      "sha256": "069913a81547a1a0f50e391719ca924a962a5a4c03eec8b1ebec20bd32186b83",
       "structural_validation": "PASS",
       "runtime_validation": "PENDING",
       "simulation": "UNSUPPORTED",
@@ -39,12 +39,18 @@
         "status": "ACQUIRED",
         "bytes": 37981,
         "sha256": "604366ea7037e48b4c13188b0c05cc4f7e411434db88b7e5bb211ef2c2ec1403"
+      },
+      "semiconductor_qualification": {
+        "part": "APT1608LSECK-J3-PRV",
+        "scope": "Forward DC at 25 C",
+        "status": "PASS_FORWARD_DC",
+        "runtime_validation": "PENDING"
       }
     },
     {
       "moduleId": "fcc.kingbright.aptd1608lzgck_functional.v1",
       "package": "fcc_generic_aptd1608lzgck_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 2,
       "sha256": "49e03b394773b6b447c83d87328a87d56191276f9571b317d68086f936b4cd18",
       "structural_validation": "PASS",
@@ -64,9 +70,9 @@
     {
       "moduleId": "fcc.kingbright.apt1608qwf_d_functional.v1",
       "package": "fcc_generic_apt1608qwf_d_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 2,
-      "sha256": "c6fa89bdc32324bec95e4ac7f2c9df3e8405a1493ee1c5d00e330efdb161df43",
+      "sha256": "d05ded133f6672da8b64d7a78050c77ed513253f9a721d0f3d8065096eb7c675",
       "structural_validation": "PASS",
       "runtime_validation": "PENDING",
       "simulation": "UNSUPPORTED",
@@ -79,12 +85,18 @@
         "status": "ACQUIRED",
         "bytes": 37981,
         "sha256": "604366ea7037e48b4c13188b0c05cc4f7e411434db88b7e5bb211ef2c2ec1403"
+      },
+      "semiconductor_qualification": {
+        "part": "APT1608QWF-D",
+        "scope": "Forward DC at 25 C",
+        "status": "PASS_FORWARD_DC",
+        "runtime_validation": "PENDING"
       }
     },
     {
       "moduleId": "fcc.yageo.rc0603fr_071k5l_functional.v1",
       "package": "fcc_generic_rc0603fr_071k5l_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 2,
       "sha256": "c78a61207360f1e472dfe1524e8203e07e27d933add52dee046384b3f13bae44",
       "structural_validation": "PASS",
@@ -104,7 +116,7 @@
     {
       "moduleId": "fcc.yageo.rc0603fr_071kl_functional.v1",
       "package": "fcc_generic_rc0603fr_071kl_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 2,
       "sha256": "2b0b3478f86ef3ef9c25edfdaad02269830eff4bd0e3c2eab3f58b059f50c183",
       "structural_validation": "PASS",
@@ -124,7 +136,7 @@
     {
       "moduleId": "fcc.yageo.rc0603fr_07330rl_functional.v1",
       "package": "fcc_generic_rc0603fr_07330rl_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 2,
       "sha256": "d6691cb29c1aa24ab3174460d7eea9d7f594616bd2449071f654c88893c14d16",
       "structural_validation": "PASS",
@@ -146,7 +158,7 @@
       "package": "fcc_generic_cfr_25jb_52_330r_functional_v1.fzpz",
       "status": "READY",
       "connectors": 2,
-      "sha256": "bc53b9362c291040294e6ae800509f303883ece921bf1b82fa51109546a1a0d4",
+      "sha256": "bcb79d84c6cceff533ccd8d30f773bd12bc36e967e94e72429cdd95c67c56fe5",
       "structural_validation": "PASS",
       "runtime_validation": "PENDING",
       "simulation": "UNSUPPORTED",
@@ -166,7 +178,7 @@
       "package": "fcc_generic_cfr_25jb_52_1k_functional_v1.fzpz",
       "status": "READY",
       "connectors": 2,
-      "sha256": "a3e010d42e44de12c5cabe88b0f309c2bad419978973c43991599f1e31c84ed6",
+      "sha256": "974ef32c0e0399c942f7fbfc78993c6ffed56db564708ba680b2330cdf3ba0e2",
       "structural_validation": "PASS",
       "runtime_validation": "PENDING",
       "simulation": "UNSUPPORTED",
@@ -184,7 +196,7 @@
     {
       "moduleId": "fcc.panasonic.eeu_fr1a102_functional.v1",
       "package": "fcc_generic_eeu_fr1a102_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 2,
       "sha256": "9296a35b08d904dc0070b0355381bb89010417341dd9f4cae2104741b9d5de39",
       "structural_validation": "PASS",
@@ -203,7 +215,7 @@
     {
       "moduleId": "fcc.bourns.mf_r025_functional.v1",
       "package": "fcc_generic_mf_r025_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 2,
       "sha256": "6af3df7a3845d731021f35f84d005e6ec000f72f6faea34e9853983fd4c16953",
       "structural_validation": "PASS",
@@ -225,7 +237,7 @@
       "package": "fcc_generic_1n5408g_functional_v1.fzpz",
       "status": "READY",
       "connectors": 2,
-      "sha256": "54ce8ee3c4ff5ed90c9b3082ef1fe515504385be3f20c1806af46babafb6d208",
+      "sha256": "cdbbca5437d0d662a9c44d0d9a9acfee444c1cf0ef8a3e4f6578ce90d8467251",
       "structural_validation": "PASS",
       "runtime_validation": "PENDING",
       "simulation": "UNSUPPORTED",
@@ -238,12 +250,18 @@
         "status": "ACQUIRED",
         "bytes": 161098,
         "sha256": "567b491285c6375338483622f415365324e0fbded88f0d2583b3e99985ea035e"
+      },
+      "semiconductor_qualification": {
+        "part": "1n5400-series",
+        "scope": "Forward DC at 25 C",
+        "status": "PASS_FORWARD_DC",
+        "runtime_validation": "PENDING"
       }
     },
     {
       "moduleId": "fcc.vetco.ces_32_1018_disconnect_functional.v1",
       "package": "fcc_generic_ces_32_1018_disconnect_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 4,
       "sha256": "03a3e0bb6f0a41f30684abd1c89ee1b1fafadb031f838e0361e38d5c1254412b",
       "structural_validation": "PASS",
@@ -263,7 +281,7 @@
     {
       "moduleId": "fcc.northeastdirect.sealed_4way_lighting_disconnect_functional.v1",
       "package": "fcc_generic_sealed_4way_lighting_disconnect_functional_v1.fzpz",
-      "status": "READY",
+      "status": "UNCHANGED",
       "connectors": 8,
       "sha256": "d28cd749f2a2107fb2b24946221ba23025792bb3e94672b4a8ad0b54c4d272b4",
       "structural_validation": "PASS",

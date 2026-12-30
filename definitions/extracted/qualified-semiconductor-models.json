@@ -1,0 +1,564 @@
+{
+  "schema_version": 1,
+  "scope": "Forward DC at 25 C",
+  "manufacturer_issued_models": false,
+  "simulator": {
+    "path": "C:\\Program Files\\KiCad\\11.0\\bin\\ngspice.dll",
+    "sha256": "8a9a0f52a59de9764dcf1d9fbd7ea07340f488d75c43fddd69600751a289d131"
+  },
+  "models": [
+    {
+      "part": "APT1608LSECK-J3-PRV",
+      "manufacturer": "Kingbright",
+      "model_origin": "Datasheet-derived numerical fit",
+      "source": "sources\\semiconductors\\kingbright-APT1608LSECK-J3-PRV.pdf",
+      "source_sha256": "f97765d59768c15b2156b757a917b95d38c7e099540f9c92df552dea266896ce",
+      "source_page": 3,
+      "source_trace_paths": [
+        44,
+        45,
+        46
+      ],
+      "graph_bounds": [
+        52.8,
+        296.5,
+        148.9,
+        385.8
+      ],
+      "temperature_C": 25,
+      "temperature_basis": "ambient",
+      "parameters": {
+        "IS": 6.546118244915021e-27,
+        "N": 1.2687664693460725,
+        "RS": 19.878415205031462,
+        "TNOM": 25
+      },
+      "spice_model": ".model SG_APT1608LSECK_J3_PRV D(IS=6.54611824491502e-27 N=1.26876646934607 RS=19.8784152050315 TNOM=25)",
+      "fit_current_range_A": [
+        0.00025159470578457825,
+        0.009997806015100084
+      ],
+      "test_current_A": 0.002,
+      "predicted_test_voltage_V": 1.8025302852647267,
+      "qualification": {
+        "part": "APT1608LSECK-J3-PRV",
+        "parameters": {
+          "IS": 6.546118244915021e-27,
+          "N": 1.2687664693460725,
+          "RS": 19.878415205031462,
+          "TNOM": 25
+        },
+        "spice_model": ".model SG_APT1608LSECK_J3_PRV D(IS=6.54611824491502e-27 N=1.26876646934607 RS=19.8784152050315 TNOM=25)",
+        "simulation_points": 200,
+        "successful_points": 200,
+        "fit_current_range_A": [
+          0.00025159470578457825,
+          0.009997806015100084
+        ],
+        "temperature_C": 25,
+        "errors": [],
+        "diagnostics": [],
+        "exit_events": [],
+        "simulator_max_error_V": 6.161324592746098e-07,
+        "source_rmse_V": 0.0060200457160722,
+        "source_max_error_V": 0.013762132655950943,
+        "rmse_limit_V": 0.015,
+        "max_error_limit_V": 0.04,
+        "flags": [],
+        "ngspice_qualified": true,
+        "status": "PASS_FORWARD_DC"
+      },
+      "status": "PASS_FORWARD_DC"
+    },
+    {
+      "part": "APT1608QWF-D",
+      "manufacturer": "Kingbright",
+      "model_origin": "Datasheet-derived numerical fit",
+      "source": "sources\\semiconductors\\kingbright-APT1608QWF-D.pdf",
+      "source_sha256": "10cb4c2598095b3a51c050241b6df9f3c746a8bcb57593bcda2dcd88df3d00b2",
+      "source_page": 3,
+      "source_trace_paths": [
+        37,
+        38
+      ],
+      "graph_bounds": [
+        56.63999938964844,
+        296.2200012207031,
+        153.17999267578125,
+        384.6000061035156
+      ],
+      "temperature_C": 25,
+      "temperature_basis": "ambient",
+      "parameters": {
+        "IS": 4.812726087757268e-14,
+        "N": 4.151668896353111,
+        "RS": 21.439772349256135,
+        "TNOM": 25
+      },
+      "spice_model": ".model SG_APT1608QWF_D D(IS=4.81272608775727e-14 N=4.15166889635311 RS=21.4397723492561 TNOM=25)",
+      "fit_current_range_A": [
+        0.0012600180039198151,
+        0.030006792042640354
+      ],
+      "test_current_A": 0.02,
+      "predicted_test_voltage_V": 3.2824497070953997,
+      "qualification": {
+        "part": "APT1608QWF-D",
+        "parameters": {
+          "IS": 4.812726087757268e-14,
+          "N": 4.151668896353111,
+          "RS": 21.439772349256135,
+          "TNOM": 25
+        },
+        "spice_model": ".model SG_APT1608QWF_D D(IS=4.81272608775727e-14 N=4.15166889635311 RS=21.4397723492561 TNOM=25)",
+        "simulation_points": 200,
+        "successful_points": 200,
+        "fit_current_range_A": [
+          0.0012600180039198151,
+          0.030006792042640354
+        ],
+        "temperature_C": 25,
+        "errors": [],
+        "diagnostics": [],
+        "exit_events": [],
+        "simulator_max_error_V": 9.83286372768788e-07,
+        "source_rmse_V": 0.010529327275662716,
+        "source_max_error_V": 0.034983028879212785,
+        "rmse_limit_V": 0.019805262832422794,
+        "max_error_limit_V": 0.04,
+        "flags": [],
+        "ngspice_qualified": true,
+        "status": "PASS_FORWARD_DC"
+      },
+      "status": "PASS_FORWARD_DC"
+    },
+    {
+      "part": "WP7104QWC-D",
+      "manufacturer": "Kingbright",
+      "model_origin": "Datasheet-derived numerical fit",
+      "source": "sources\\semiconductors\\kingbright-WP7104QWC-D.pdf",
+      "source_sha256": "530e032aa3907058eaa3a1848598397a068c1fa5f73a44f5994020e67428b60b",
+      "source_page": 3,
+      "source_trace_paths": [
+        67,
+        68
+      ],
+      "graph_bounds": [
+        53.880001068115234,
+        274.08001708984375,
+        150.4199981689453,
+        362.52001953125
+      ],
+      "temperature_C": 25,
+      "temperature_basis": "ambient",
+      "parameters": {
+        "IS": 4.5176391157518966e-14,
+        "N": 4.140983457244537,
+        "RS": 21.461844060159557,
+        "TNOM": 25
+      },
+      "spice_model": ".model SG_WP7104QWC_D D(IS=4.5176391157519e-14 N=4.14098345724454 RS=21.4618440601596 TNOM=25)",
+      "fit_current_range_A": [
+        0.0012591632096872003,
+        0.030020355403481438
+      ],
+      "test_current_A": 0.02,
+      "predicted_test_voltage_V": 3.282278389575163,
+      "qualification": {
+        "part": "WP7104QWC-D",
+        "parameters": {
+          "IS": 4.5176391157518966e-14,
+          "N": 4.140983457244537,
+          "RS": 21.461844060159557,
+          "TNOM": 25
+        },
+        "spice_model": ".model SG_WP7104QWC_D D(IS=4.5176391157519e-14 N=4.14098345724454 RS=21.4618440601596 TNOM=25)",
+        "simulation_points": 200,
+        "successful_points": 200,
+        "fit_current_range_A": [
+          0.0012591632096872003,
+          0.030020355403481438
+        ],
+        "temperature_C": 25,
+        "errors": [],
+        "diagnostics": [],
+        "exit_events": [],
+        "simulator_max_error_V": 9.830569007718282e-07,
+        "source_rmse_V": 0.010640984155631514,
+        "source_max_error_V": 0.03526067239005304,
+        "rmse_limit_V": 0.019805262049834394,
+        "max_error_limit_V": 0.04,
+        "flags": [],
+        "ngspice_qualified": true,
+        "status": "PASS_FORWARD_DC"
+      },
+      "status": "PASS_FORWARD_DC"
+    },
+    {
+      "part": "WP710A10ID",
+      "manufacturer": "Kingbright",
+      "model_origin": "Datasheet-derived numerical fit",
+      "source": "sources\\semiconductors\\kingbright-WP710A10ID.pdf",
+      "source_sha256": "42d464fbfd8d3ddef65fa6f9226d298547cdb25d5369aff0c47e5f896595c4bd",
+      "source_page": 3,
+      "source_trace_paths": [
+        66,
+        67,
+        68
+      ],
+      "graph_bounds": [
+        56.040000915527344,
+        276.29998779296875,
+        152.10000610351562,
+        365.6399841308594
+      ],
+      "temperature_C": 25,
+      "temperature_basis": "ambient",
+      "parameters": {
+        "IS": 2.6792099269109335e-13,
+        "N": 2.8961554661010367,
+        "RS": 7.739409925727026,
+        "TNOM": 25
+      },
+      "spice_model": ".model SG_WP710A10ID D(IS=2.67920992691093e-13 N=2.89615546610104 RS=7.73940992572703 TNOM=25)",
+      "fit_current_range_A": [
+        0.0005001948083223417,
+        0.02
+      ],
+      "test_current_A": 0.01,
+      "predicted_test_voltage_V": 1.888743116946355,
+      "qualification": {
+        "part": "WP710A10ID",
+        "parameters": {
+          "IS": 2.6792099269109335e-13,
+          "N": 2.8961554661010367,
+          "RS": 7.739409925727026,
+          "TNOM": 25
+        },
+        "spice_model": ".model SG_WP710A10ID D(IS=2.67920992691093e-13 N=2.89615546610104 RS=7.73940992572703 TNOM=25)",
+        "simulation_points": 200,
+        "successful_points": 200,
+        "fit_current_range_A": [
+          0.0005001948083223417,
+          0.02
+        ],
+        "temperature_C": 25,
+        "errors": [],
+        "diagnostics": [],
+        "exit_events": [],
+        "simulator_max_error_V": 6.323213828096641e-07,
+        "source_rmse_V": 0.009140032310915874,
+        "source_max_error_V": 0.01627684496922921,
+        "rmse_limit_V": 0.015,
+        "max_error_limit_V": 0.04,
+        "flags": [],
+        "ngspice_qualified": true,
+        "status": "PASS_FORWARD_DC"
+      },
+      "status": "PASS_FORWARD_DC"
+    },
+    {
+      "part": "WP7113QWC-D",
+      "manufacturer": "Kingbright",
+      "model_origin": "Datasheet-derived numerical fit",
+      "source": "sources\\semiconductors\\kingbright-WP7113QWC-D.pdf",
+      "source_sha256": "ed173dbae5d58e84338e421458efe8789e0e5f8aaa3191920534036efd0e0120",
+      "source_page": 3,
+      "source_trace_paths": [
+        66,
+        67
+      ],
+      "graph_bounds": [
+        53.880001068115234,
+        274.08001708984375,
+        150.4199981689453,
+        362.52001953125
+      ],
+      "temperature_C": 25,
+      "temperature_basis": "ambient",
+      "parameters": {
+        "IS": 4.5176391157518966e-14,
+        "N": 4.140983457244537,
+        "RS": 21.461844060159557,
+        "TNOM": 25
+      },
+      "spice_model": ".model SG_WP7113QWC_D D(IS=4.5176391157519e-14 N=4.14098345724454 RS=21.4618440601596 TNOM=25)",
+      "fit_current_range_A": [
+        0.0012591632096872003,
+        0.030020355403481438
+      ],
+      "test_current_A": 0.02,
+      "predicted_test_voltage_V": 3.282278389575163,
+      "qualification": {
+        "part": "WP7113QWC-D",
+        "parameters": {
+          "IS": 4.5176391157518966e-14,
+          "N": 4.140983457244537,
+          "RS": 21.461844060159557,
+          "TNOM": 25
+        },
+        "spice_model": ".model SG_WP7113QWC_D D(IS=4.5176391157519e-14 N=4.14098345724454 RS=21.4618440601596 TNOM=25)",
+        "simulation_points": 200,
+        "successful_points": 200,
+        "fit_current_range_A": [
+          0.0012591632096872003,
+          0.030020355403481438
+        ],
+        "temperature_C": 25,
+        "errors": [],
+        "diagnostics": [],
+        "exit_events": [],
+        "simulator_max_error_V": 9.830569007718282e-07,
+        "source_rmse_V": 0.010640984155631514,
+        "source_max_error_V": 0.03526067239005304,
+        "rmse_limit_V": 0.019805262049834394,
+        "max_error_limit_V": 0.04,
+        "flags": [],
+        "ngspice_qualified": true,
+        "status": "PASS_FORWARD_DC"
+      },
+      "status": "PASS_FORWARD_DC"
+    },
+    {
+      "part": "1n5400-series",
+      "manufacturer": "onsemi",
+      "model_origin": "Datasheet-derived numerical fit",
+      "source": "sources\\semiconductors\\onsemi-1n5400-series.pdf",
+      "source_sha256": "567b491285c6375338483622f415365324e0fbded88f0d2583b3e99985ea035e",
+      "source_page": 4,
+      "source_trace_paths": [
+        50
+      ],
+      "graph_bounds": [
+        87.6,
+        62.249,
+        294.1,
+        432.227
+      ],
+      "temperature_C": 25,
+      "temperature_basis": "junction",
+      "parameters": {
+        "IS": 1.7099253925497624e-09,
+        "N": 1.6294196019643628,
+        "RS": 0.0036654712648170372,
+        "TNOM": 25
+      },
+      "spice_model": ".model SG_1N5400_SERIES D(IS=1.70992539254976e-09 N=1.62941960196436 RS=0.00366547126481704 TNOM=25)",
+      "fit_current_range_A": [
+        0.21877140979447746,
+        2.961583565595832
+      ],
+      "test_current_A": 3.0,
+      "predicted_test_voltage_V": 0.9020894184483068,
+      "qualification": {
+        "part": "1n5400-series",
+        "parameters": {
+          "IS": 1.7099253925497624e-09,
+          "N": 1.6294196019643628,
+          "RS": 0.0036654712648170372,
+          "TNOM": 25
+        },
+        "spice_model": ".model SG_1N5400_SERIES D(IS=1.70992539254976e-09 N=1.62941960196436 RS=0.00366547126481704 TNOM=25)",
+        "simulation_points": 200,
+        "successful_points": 200,
+        "fit_current_range_A": [
+          0.21877140979447746,
+          2.961583565595832
+        ],
+        "temperature_C": 25,
+        "errors": [],
+        "diagnostics": [],
+        "exit_events": [],
+        "simulator_max_error_V": 3.0227503478030826e-07,
+        "source_rmse_V": 0.0003548103765533041,
+        "source_max_error_V": 0.0009556902210985374,
+        "rmse_limit_V": 0.019213560072042172,
+        "max_error_limit_V": 0.04,
+        "flags": [],
+        "ngspice_qualified": true,
+        "status": "PASS_FORWARD_DC"
+      },
+      "status": "PASS_FORWARD_DC"
+    },
+    {
+      "part": "WP710A10YD",
+      "manufacturer": "Kingbright",
+      "model_origin": "Datasheet-derived numerical fit",
+      "source": "sources\\semiconductors\\kingbright-WP710A10YD.pdf",
+      "source_sha256": "b56cac901984bb8d5d59724ca31d1204cab4fc562a3119b2a404a53a09f9d0ef",
+      "source_page": 3,
+      "source_trace_paths": [
+        66,
+        67,
+        68
+      ],
+      "graph_bounds": [
+        55.2599983215332,
+        273.1199951171875,
+        151.3199920654297,
+        362.4599914550781
+      ],
+      "temperature_C": 25,
+      "temperature_basis": "ambient",
+      "parameters": {
+        "IS": 1.0000000000000117e-28,
+        "N": 1.2144989547410012,
+        "RS": 8.883561618565723,
+        "TNOM": 25.0
+      },
+      "spice_model": ".model SG_WP710A10YD D(IS=1.00000000000001e-28 N=1.214498954741 RS=8.88356161856572 TNOM=25)",
+      "fit_current_range_A": [
+        0.0005023451806716634,
+        0.02
+      ],
+      "test_current_A": 0.01,
+      "predicted_test_voltage_V": 1.9569087934240816,
+      "qualification": {
+        "part": "WP710A10YD",
+        "model_name": "SG_WP710A10YD",
+        "parameters": {
+          "IS": 1.0000000000000117e-28,
+          "N": 1.2144989547410012,
+          "RS": 8.883561618565723,
+          "TNOM": 25.0
+        },
+        "spice_model": ".model SG_WP710A10YD D(IS=1.00000000000001e-28 N=1.214498954741 RS=8.88356161856572 TNOM=25)",
+        "minimum_IS_A": 1e-28,
+        "floor_multiplier": 1.0,
+        "rmse_V": 0.014519584993026914,
+        "maximum_error_V": 0.03475060926531626,
+        "rmse_limit_V": 0.015,
+        "maximum_limit_V": 0.04,
+        "jacobian_condition": 6315.31249762979,
+        "active_bounds": [
+          -1,
+          0,
+          0
+        ],
+        "fit_current_range_A": [
+          0.0005023451806716634,
+          0.02
+        ],
+        "graph_voltage_resolution_V": 0.009952113602930971,
+        "flags": [],
+        "status": "PASS_FORWARD_DC",
+        "ngspice_qualified": true,
+        "assumptions": [
+          "Empirical forward DC model at 25 C",
+          "IS constrained by observed simulator behavior",
+          "Parameters are not independently measured"
+        ],
+        "simulation_points": 200,
+        "successful_points": 200,
+        "diagnostics": [],
+        "errors": [],
+        "exit_events": [],
+        "simulator_max_error_V": 6.414097875051539e-07,
+        "source_rmse_V": 0.014519585006367292,
+        "source_max_error_V": 0.03475125067510376
+      },
+      "status": "PASS_FORWARD_DC"
+    }
+  ],
+  "exceptions": [
+    {
+      "part": "APTD1608LZGCK",
+      "status": "UNQUALIFIED",
+      "reason": "Original and extended models exceed residual tolerances",
+      "original_fit": {
+        "part": "APTD1608LZGCK",
+        "source": "kingbright-APTD1608LZGCK.pdf",
+        "sha256": "0c4f8cefb73e2d122531eafcc4ab9d28a0b80f447940c679903d971f01719880",
+        "page": 3,
+        "paths": [
+          37,
+          38,
+          39
+        ],
+        "graph_bounds": [
+          55.2599983215332,
+          296.1600036621094,
+          151.3199920654297,
+          385.5
+        ],
+        "temperature_C": 25,
+        "temperature_basis": "ambient",
+        "model_scope": "forward_dc",
+        "parameters": {
+          "IS": 7.281364625745243e-13,
+          "N": 4.670240848015248,
+          "RS": 22.96364679603491,
+          "TNOM": 25
+        },
+        "fit_current_range_A": [
+          0.0002503709487947535,
+          0.009993085995423387
+        ],
+        "test_current_A": 0.002,
+        "predicted_test_voltage_V": 2.6537631081410105,
+        "trace_test_voltage_V": 2.650451052513009,
+        "rmse_V": 0.01829206930719301,
+        "maximum_error_V": 0.040559697216405066,
+        "graph_voltage_resolution_V": 0.009952113602930971,
+        "jacobian_condition": 564.7625826675868,
+        "flags": [
+          "RMSE_EXCEEDS_LIMIT",
+          "MAX_ERROR_EXCEEDS_LIMIT"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "ngspice_qualified": false
+      },
+      "extended_fit": {
+        "part": "APTD1608LZGCK",
+        "model_type": "extended_diode_candidate",
+        "parameters": {
+          "IS": 1.3294961136681102e-49,
+          "N": 1.0000002427902221,
+          "ISR": 3.8722220418599197e-13,
+          "NR": 4.522477041513608,
+          "RS": 28.259976894779943,
+          "TNOM": 25.0
+        },
+        "assumptions": [
+          "Additional exponential conduction mechanism",
+          "Empirical forward DC fit",
+          "Recombination mechanism not independently characterized",
+          "Simulator implementation requires verification"
+        ],
+        "rmse_V": 0.016933240208758162,
+        "maximum_error_V": 0.04048033010824126,
+        "rmse_limit_V": 0.015,
+        "maximum_limit_V": 0.04,
+        "fit_current_range_A": [
+          0.0002503709487947535,
+          0.009993085995423387
+        ],
+        "status": "REVIEW_REQUIRED",
+        "ngspice_qualified": false,
+        "jacobian_condition": 27301.523749564247,
+        "active_bounds": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parameter_identification_review": false
+      }
+    }
+  ],
+  "unsupported_characteristics": [
+    "Reverse breakdown",
+    "Reverse leakage characterization",
+    "Junction capacitance",
+    "Reverse recovery",
+    "Temperature dependence",
+    "Self-heating"
+  ],
+  "limitations": [
+    "Graph-derived source data",
+    "Interpolated regression points are not independent measurements",
+    "No reverse, transient or thermal qualification",
+    "Yellow LED model constrained by simulator saturation-current floor"
+  ]
+}

@@ -15,6 +15,8 @@ from shared_generation_engine import (
     publish_hardware,
 )
 
+from physical_geometry import axial_positions
+
 def main(root):
     batch = GenerationBatch(
         root,
@@ -43,10 +45,27 @@ def main(root):
         key, slug, title, family, art, w, h,
         names, props, label
     ):
+
+        positions = [(2, h/2, 2, 2), (w-2, h/2, 2, 2)]
+
+        if slug.startswith(("cfr_25jb", "1n5408g")):
+            positions = axial_positions(w, h)
+            left, right = positions
+
+            art += line(
+                left[0], h/2, 2, h/2,
+                "#bbbbbb", 0.5
+            )
+
+            art += line(
+                w-2, h/2, right[0], h/2,
+                "#bbbbbb", 0.5
+            )
+
         simple(
             key, slug, title, family,
             names, art,
-            [(2, h/2, 2, 2), (w-2, h/2, 2, 2)],
+            positions,
             w, h, props, label=label
         )
 

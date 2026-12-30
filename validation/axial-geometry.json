@@ -1,0 +1,46 @@
+{
+  "scope": "Formable axial breadboard lead geometry",
+  "grid_pitch_mm": 2.54,
+  "tolerance_mm": 0.02,
+  "manufacturer_body_dimensions_verified": false,
+  "runtime_placement_verified": false,
+  "semiconductor_models_preserved": 7,
+  "results": [
+    {
+      "module_id": "fcc.yageo.cfr_25jb_52_330r_functional.v1",
+      "package": "canonical-library/parts/electrical/resistors/yageo/fcc.yageo.cfr_25jb_52_330r_functional.v1.fzpz",
+      "previous_pitch_mm": 16.0,
+      "corrected_pitch_mm": 17.78,
+      "expected_pitch_mm": 17.78,
+      "vertical_offset_mm": 0.0,
+      "spice_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "277de0048990e981cbc5c41d3b5ecbf0f30d98666cc6538d5e0cc3d1d45816ba",
+      "status": "PASS"
+    },
+    {
+      "module_id": "fcc.yageo.cfr_25jb_52_1k_functional.v1",
+      "package": "canonical-library/parts/electrical/resistors/yageo/fcc.yageo.cfr_25jb_52_1k_functional.v1.fzpz",
+      "previous_pitch_mm": 16.0,
+      "corrected_pitch_mm": 17.78,
+      "expected_pitch_mm": 17.78,
+      "vertical_offset_mm": 0.0,
+      "spice_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "aa755b1cf42ea75f64673901449720696c1130db3d8077221c30810f37866fb0",
+      "status": "PASS"
+    },
+    {
+      "module_id": "fcc.onsemi.1n5408g_functional.v1",
+      "package": "canonical-library/parts/electrical/rectifier-diodes/onsemi/fcc.onsemi.1n5408g_functional.v1.fzpz",
+      "previous_pitch_mm": 20.0,
+      "corrected_pitch_mm": 20.32,
+      "expected_pitch_mm": 20.32,
+      "vertical_offset_mm": 0.0,
+      "spice_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "d6948da2c008131381e36016ad2f7ea50354475c50e17b87d2eabc6cdc8135bc",
+      "status": "PASS"
+    }
+  ]
+}

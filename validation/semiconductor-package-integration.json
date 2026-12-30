@@ -1,0 +1,306 @@
+{
+  "qualified_models": 7,
+  "packages_processed": 14,
+  "packages_updated": 0,
+  "scope": "Forward DC at 25 C",
+  "runtime_qualification": "PENDING",
+  "exceptions": [
+    {
+      "part": "APTD1608LZGCK",
+      "status": "UNQUALIFIED",
+      "reason": "Original and extended models exceed residual tolerances",
+      "original_fit": {
+        "part": "APTD1608LZGCK",
+        "source": "kingbright-APTD1608LZGCK.pdf",
+        "sha256": "0c4f8cefb73e2d122531eafcc4ab9d28a0b80f447940c679903d971f01719880",
+        "page": 3,
+        "paths": [
+          37,
+          38,
+          39
+        ],
+        "graph_bounds": [
+          55.2599983215332,
+          296.1600036621094,
+          151.3199920654297,
+          385.5
+        ],
+        "temperature_C": 25,
+        "temperature_basis": "ambient",
+        "model_scope": "forward_dc",
+        "parameters": {
+          "IS": 7.281364625745243e-13,
+          "N": 4.670240848015248,
+          "RS": 22.96364679603491,
+          "TNOM": 25
+        },
+        "fit_current_range_A": [
+          0.0002503709487947535,
+          0.009993085995423387
+        ],
+        "test_current_A": 0.002,
+        "predicted_test_voltage_V": 2.6537631081410105,
+        "trace_test_voltage_V": 2.650451052513009,
+        "rmse_V": 0.01829206930719301,
+        "maximum_error_V": 0.040559697216405066,
+        "graph_voltage_resolution_V": 0.009952113602930971,
+        "jacobian_condition": 564.7625826675868,
+        "flags": [
+          "RMSE_EXCEEDS_LIMIT",
+          "MAX_ERROR_EXCEEDS_LIMIT"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "ngspice_qualified": false
+      },
+      "extended_fit": {
+        "part": "APTD1608LZGCK",
+        "model_type": "extended_diode_candidate",
+        "parameters": {
+          "IS": 1.3294961136681102e-49,
+          "N": 1.0000002427902221,
+          "ISR": 3.8722220418599197e-13,
+          "NR": 4.522477041513608,
+          "RS": 28.259976894779943,
+          "TNOM": 25.0
+        },
+        "assumptions": [
+          "Additional exponential conduction mechanism",
+          "Empirical forward DC fit",
+          "Recombination mechanism not independently characterized",
+          "Simulator implementation requires verification"
+        ],
+        "rmse_V": 0.016933240208758162,
+        "maximum_error_V": 0.04048033010824126,
+        "rmse_limit_V": 0.015,
+        "maximum_limit_V": 0.04,
+        "fit_current_range_A": [
+          0.0002503709487947535,
+          0.009993085995423387
+        ],
+        "status": "REVIEW_REQUIRED",
+        "ngspice_qualified": false,
+        "jacobian_condition": 27301.523749564247,
+        "active_bounds": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parameter_identification_review": false
+      }
+    }
+  ],
+  "results": [
+    {
+      "module_id": "fcc.onsemi.1n5408g_functional.v1",
+      "part": "1n5400-series",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_1N5400_SERIES",
+      "spice_model": ".model SG_1N5400_SERIES D(IS=1.70992539254976e-09 N=1.62941960196436 RS=0.00366547126481704 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "3a108da50122cdc2c2b608f5bb8b73b4a98b8ab6b06bec484c2db58b2dd992ce",
+      "package": "parts/system-candidates/fcc_generic_1n5408g_functional_v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.apt1608lseck_j3_prv_functional.v1",
+      "part": "APT1608LSECK-J3-PRV",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_APT1608LSECK_J3_PRV",
+      "spice_model": ".model SG_APT1608LSECK_J3_PRV D(IS=6.54611824491502e-27 N=1.26876646934607 RS=19.8784152050315 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "069913a81547a1a0f50e391719ca924a962a5a4c03eec8b1ebec20bd32186b83",
+      "package": "parts/system-candidates/fcc_generic_apt1608lseck_j3_prv_functional_v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.apt1608qwf_d_functional.v1",
+      "part": "APT1608QWF-D",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_APT1608QWF_D",
+      "spice_model": ".model SG_APT1608QWF_D D(IS=4.81272608775727e-14 N=4.15166889635311 RS=21.4397723492561 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "d05ded133f6672da8b64d7a78050c77ed513253f9a721d0f3d8065096eb7c675",
+      "package": "parts/system-candidates/fcc_generic_apt1608qwf_d_functional_v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.wp7104qwc_d_functional.v1",
+      "part": "WP7104QWC-D",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_WP7104QWC_D",
+      "spice_model": ".model SG_WP7104QWC_D D(IS=4.5176391157519e-14 N=4.14098345724454 RS=21.4618440601596 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "435963dfe20215130bd38e606e24114b863dc331be5fb075c526d71fd2a5a674",
+      "package": "parts/system-candidates/fcc_generic_wp7104qwc_d_functional_v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.wp710a10id_functional.v1",
+      "part": "WP710A10ID",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_WP710A10ID",
+      "spice_model": ".model SG_WP710A10ID D(IS=2.67920992691093e-13 N=2.89615546610104 RS=7.73940992572703 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "7097c2955d38251a21221ee91b438eb04cd169cacb695d76f62fb719e98ef3c2",
+      "package": "parts/system-candidates/fcc_generic_wp710a10id_functional_v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.wp710a10yd_functional.v1",
+      "part": "WP710A10YD",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_WP710A10YD",
+      "spice_model": ".model SG_WP710A10YD D(IS=1.00000000000001e-28 N=1.214498954741 RS=8.88356161856572 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "421402da4b06d49fbce2b4c6044b33dcc0fca04f87094572eb72df2758c30d5e",
+      "package": "parts/system-candidates/fcc_generic_wp710a10yd_functional_v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.wp7113qwc_d_functional.v1",
+      "part": "WP7113QWC-D",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_WP7113QWC_D",
+      "spice_model": ".model SG_WP7113QWC_D D(IS=4.5176391157519e-14 N=4.14098345724454 RS=21.4618440601596 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "a470996e4a318f72d7987ee7ecd6bda25f28169e3dc41b815b58af4829ac8de4",
+      "package": "parts/system-candidates/fcc_generic_wp7113qwc_d_functional_v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.onsemi.1n5408g_functional.v1",
+      "part": "1n5400-series",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_1N5400_SERIES",
+      "spice_model": ".model SG_1N5400_SERIES D(IS=1.70992539254976e-09 N=1.62941960196436 RS=0.00366547126481704 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "3a108da50122cdc2c2b608f5bb8b73b4a98b8ab6b06bec484c2db58b2dd992ce",
+      "package": "canonical-library/parts/electrical/rectifier-diodes/onsemi/fcc.onsemi.1n5408g_functional.v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.apt1608lseck_j3_prv_functional.v1",
+      "part": "APT1608LSECK-J3-PRV",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_APT1608LSECK_J3_PRV",
+      "spice_model": ".model SG_APT1608LSECK_J3_PRV D(IS=6.54611824491502e-27 N=1.26876646934607 RS=19.8784152050315 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "069913a81547a1a0f50e391719ca924a962a5a4c03eec8b1ebec20bd32186b83",
+      "package": "canonical-library/parts/electrical/surface-mount-leds/kingbright/fcc.kingbright.apt1608lseck_j3_prv_functional.v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.apt1608qwf_d_functional.v1",
+      "part": "APT1608QWF-D",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_APT1608QWF_D",
+      "spice_model": ".model SG_APT1608QWF_D D(IS=4.81272608775727e-14 N=4.15166889635311 RS=21.4397723492561 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "d05ded133f6672da8b64d7a78050c77ed513253f9a721d0f3d8065096eb7c675",
+      "package": "canonical-library/parts/electrical/surface-mount-leds/kingbright/fcc.kingbright.apt1608qwf_d_functional.v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.wp7104qwc_d_functional.v1",
+      "part": "WP7104QWC-D",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_WP7104QWC_D",
+      "spice_model": ".model SG_WP7104QWC_D D(IS=4.5176391157519e-14 N=4.14098345724454 RS=21.4618440601596 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "dc32b3e5f6deeefba657eb52ab89f89dd438bbf29d1c1944faa8e7101c169bba",
+      "package": "canonical-library/parts/electrical/through-hole-leds/kingbright/fcc.kingbright.wp7104qwc_d_functional.v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.wp710a10id_functional.v1",
+      "part": "WP710A10ID",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_WP710A10ID",
+      "spice_model": ".model SG_WP710A10ID D(IS=2.67920992691093e-13 N=2.89615546610104 RS=7.73940992572703 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "35162dad43da1ca1fcc724809023bf09110170525fffefd1f81f0f272ef10f22",
+      "package": "canonical-library/parts/electrical/through-hole-leds/kingbright/fcc.kingbright.wp710a10id_functional.v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.wp710a10yd_functional.v1",
+      "part": "WP710A10YD",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_WP710A10YD",
+      "spice_model": ".model SG_WP710A10YD D(IS=1.00000000000001e-28 N=1.214498954741 RS=8.88356161856572 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "75ea4e4a48d737f1d100548a07abdbeeed68807f602bd207dae3b2f52711979e",
+      "package": "canonical-library/parts/electrical/through-hole-leds/kingbright/fcc.kingbright.wp710a10yd_functional.v1.fzpz",
+      "status": "UNCHANGED"
+    },
+    {
+      "module_id": "fcc.kingbright.wp7113qwc_d_functional.v1",
+      "part": "WP7113QWC-D",
+      "polarity": {
+        "anode": "connector0",
+        "cathode": "connector1"
+      },
+      "spice_line": "D{instanceTitle} {net connector0} {net connector1} SG_WP7113QWC_D",
+      "spice_model": ".model SG_WP7113QWC_D D(IS=4.5176391157519e-14 N=4.14098345724454 RS=21.4618440601596 TNOM=25)",
+      "artwork_preserved": true,
+      "connector_contract_preserved": true,
+      "sha256": "15fc98dbc7aa5ae23f871468f502ea02d39d39926575f683d710746cc37e832c",
+      "package": "canonical-library/parts/electrical/through-hole-leds/kingbright/fcc.kingbright.wp7113qwc_d_functional.v1.fzpz",
+      "status": "UNCHANGED"
+    }
+  ]
+}

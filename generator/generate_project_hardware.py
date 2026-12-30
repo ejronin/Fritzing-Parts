@@ -16,6 +16,8 @@ from shared_generation_engine import (
     publish_hardware,
 )
 
+from physical_geometry import radial_led_positions
+
 def main(root):
     batch = GenerationBatch(
         root,
@@ -481,7 +483,7 @@ def main(root):
         )
 
         art += line(
-            7.27, 10.5, 7.27, 16,
+            7.27, 10.5, 7.27, 18,
             "#bbbbbb", 0.5
         )
 
@@ -492,7 +494,7 @@ def main(root):
             f"Kingbright {mpn} - {diameter} mm {color_name} LED",
             "Through-Hole LEDs",
             ["Anode", "Cathode"],
-            art, [(4.73, 18, 1.2, 2), (7.27, 16, 1.2, 2)],
+            art, radial_led_positions(x, 18),
             w, h,
             {
                 "BOM lens diameter": f"{diameter} mm",
